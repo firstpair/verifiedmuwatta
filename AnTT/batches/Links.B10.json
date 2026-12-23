@@ -1,0 +1,289 @@
+{
+ "label": "Links.B10",
+ "modules": [
+  "VerifiedMuwatta.Links.B10"
+ ],
+ "targets": [
+  "Muwatta.Links.B10.r2_link1",
+  "Muwatta.Links.B10.r3_link1",
+  "Muwatta.Links.B10.r5_link1",
+  "Muwatta.Links.B10.r5_link2",
+  "Muwatta.Links.B10.r6_link1",
+  "Muwatta.Links.B10.r6_link2",
+  "Muwatta.Links.B10.r7_link1",
+  "Muwatta.Links.B10.r7_link2",
+  "Muwatta.Links.B10.r8_link1",
+  "Muwatta.Links.B10.r8_link2",
+  "Muwatta.Links.B10.r9_link1",
+  "Muwatta.Links.B10.r10_link1",
+  "Muwatta.Links.B10.r11_link1",
+  "Muwatta.Links.B10.r12_link1",
+  "Muwatta.Links.B10.r12_link2"
+ ],
+ "sources": {
+  "VerifiedMuwatta/Chain.lean": "9a21f46793bd0f94b03f18616fc5c07e3794c58f63fda19446410f00192b7b66",
+  "VerifiedMuwatta/Links/B10.lean": "55fdbb0a3ac3cb568a36b2f0a0f365d49ab74f0e7889dd80cbd771a988b7c1a6",
+  "VerifiedMuwatta/Text/B10.lean": "6d218f9f7187d22813d50faf9dba07d4e6ad74d27d7bb06e2a2c770e49ca7da4"
+ },
+ "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+ "tools": {
+  "antt": "61008ed2c260628a2a73fdce1643d9cdcaeb02d94f9e0acd66c128da80c577f8",
+  "antt-core": "388fc89b22a125f72d275cb5bb737d1a2d8ff206ea02c2fe69ac8119aa8a3be7",
+  "lean-to-antt": "4c67ff130b4a2bb061be8011d046f460e32e463fbafc94175593e7642bbab001",
+  "lean-dump": "929c66aa54412536544258750c0c8330d0122f1a6aaf49c6efc5ebcd65c6b87a",
+  "overrides.dump": "4f5be2cda73d4d05290e71de9851d7da61cc2fe26fd100baf6d910046aff78fa",
+  "readable.py": "2a4fc779aad64b3b8807f4f99db667d191ff56c9663fc2f7525e28cdf5ab2798",
+  "Notation.antt": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed"
+ },
+ "extensions": [
+  "nat",
+  "char",
+  "string"
+ ],
+ "allowed_axioms": [
+  "Prim.Axiom.ac",
+  "Prim.Axiom.lem",
+  "ml.Base.Choice.eps"
+ ],
+ "items": 4683,
+ "parallel": true,
+ "kernels": {
+  "new": {
+   "items": 4683,
+   "exit": 0,
+   "threads": 1
+  },
+  "proved": {
+   "items": 4683,
+   "exit": 0,
+   "threads": 1
+  }
+ },
+ "verdict": "PASSED: 15 of 15 targets; each kernel checked 4683 items.",
+ "translated": {
+  "manifest": "translated/Links.B10.json",
+  "items": 4628,
+  "archive_sha256": "38c957969efd4f7526bf5be881df4845b9e1e22df4c43e4122ec6d9c2b4680e8"
+ },
+ "elaborations_tried": 1,
+ "files": {
+  "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
+  "reading/src/VerifiedMuwatta.antt.in": "2926ace873a7c346b1a8dd42cbc2bfc27d529b2b46446d2378595c6dabac4705",
+  "reading/src/VerifiedMuwatta/Chain.antt.in": "3f633e32735a54eb426b2c21b3c2a9f4d35ddaffc8d3e267fa30cf5d3b6a8834",
+  "reading/src/VerifiedMuwatta/Links.antt.in": "282097639b321c01dc09d295732a8987b43dc3536ae8fc3e74a27c3e7fe9797d",
+  "reading/src/VerifiedMuwatta/Links/B10.antt.in": "978e992a6690ef60439753eeb3cb1619caddc848d00508eab936879fd997bdd2",
+  "reading/src/VerifiedMuwatta/Notation.antt.in": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed",
+  "reading/src/VerifiedMuwatta/Text.antt.in": "282097639b321c01dc09d295732a8987b43dc3536ae8fc3e74a27c3e7fe9797d",
+  "reading/src/VerifiedMuwatta/Text/B10.antt.in": "732dba9c00e177888a63d127323494f211fea24a5b00b2710028d00c7f81e05b",
+  "reading/src/VerifiedMuwatta/Translated.antt.in": "14ab5a1716f3fdd7883bc895a9fddcd5c10bc879bef45aa9ab94099729ec0f81",
+  "reading/src/VerifiedMuwatta/Translated/Links.antt.in": "282097639b321c01dc09d295732a8987b43dc3536ae8fc3e74a27c3e7fe9797d",
+  "reading/src/VerifiedMuwatta/Translated/Links/B10.antt.in": "840a24599914e09ff49850303ba0c6d7b1411addbb5b29f9b9e29130ce236972",
+  "src/Base.antt": "f7da1911e6076fd9dde31176e915eda9ccd31f634ac12325c2c650f085852c42",
+  "src/Base/Cases.antt": "7a669432e8e430db17617bed12417590e2e99f5e0c7d55bcebc36e8a0e4c31ed",
+  "src/Base/Choice.antt": "d1d18435a7db7dd2095db71e1bd8788d763a52e225454085b86bf359cff4beed",
+  "src/Base/Classes.antt": "5d5d802cba8960b163ac057ce73af456c6d40e246d86ded4d21d4c1a95c95412",
+  "src/Base/Codes.antt": "e2301f2098501a3bc06c0af4f17bc667fa9c61e7018611e904c51856ad3f1157",
+  "src/Base/Data.antt": "1dcd8e043ab03c4af2bf97412f9aed201ae3f6eebe6b225706f368dede49d5bb",
+  "src/Base/Explicit.antt": "19fa99a227e292d23cd7e82374e02363a2a305760c9719f2f6c37d999162edc9",
+  "src/Base/HEq.antt": "8aabbf74409e680e5b2353a46ee2cc57e0ddc6973425aa952ae6cdac20da278d",
+  "src/Base/Inductive.antt": "830befddcb71e4e03bfd488a2eb6acc37df0afc08c62738689f86536868456c5",
+  "src/Base/Int.antt": "2bc69215908bdef95330adc9fd97b3bb4e69f097a6c5ccc671ef40100bf54666",
+  "src/Base/Iter.antt": "9912471a91ba0aaeda5bf7f9f7050db5ac8fb6419123c8417eeacd99f3c8ed4a",
+  "src/Base/Lemmas.antt": "ddeb5e01111974786c47ca2458fd578d6ed8e4d67ec45263803d254b83602790",
+  "src/Base/Logic.antt": "160b4f2224a38205708a0855f1d41eff3bbc419c9bab9503f35f5e7bf849562f",
+  "src/Base/Nat.antt": "ba1fd89175c7ed959665838cad98f45f1c635dd95c1c16e9c106d10927d72d1d",
+  "src/Base/NatLaws.antt": "82728ef94c342c54ab0f06bb4db4dc360b7cfafeea22c3b974520a58575517ee",
+  "src/Base/Notation.antt": "550b783ecae9b94dee7127795c722eb9e1a8c5a4eb6ee52aca9d22629f4bb7ce",
+  "src/Base/Pair.antt": "29eb916eddfadcab61128404ee0b6ed95abb22370126a209f015b81c988f73ed",
+  "src/Base/Paths.antt": "881134635d4e9119febdc707ed1fa6267a5070ec1e26e2921b49f34b1059d4e1",
+  "src/Base/Primitives.antt": "b264b87953e30d3fca80a0787734ceb403798e5d7d918edd8b970e218f620e93",
+  "src/Base/Prop.antt": "a0be8e981065c9515e1f5dd9a77e14cbae9f42f25cb99dd27ad854d859700e10",
+  "src/Base/Quot.antt": "1d278c720fd571e103b5ba0a4ce33f880ed180aee7845636b9ccac6a4280777b",
+  "src/Base/Short.antt": "3018f1a1ef1c839c80fed15c667967ed3397f86e001bee6b2bb17b4d06ffcfb5",
+  "src/Base/Tests.antt": "fc94a977368d7f42a19546bfe8e639dfe1953811c3794de107f55c66e6c5d0c2",
+  "src/Init.antt": "85c01df3c958c85a06fb22877c12268809b57244e0a21d37155ed075babfe8ee",
+  "src/Init/Data.antt": "a9d2e481778a0722dcbe3a8d3e1db121ac4d27527aea9308c2bf753a62941fcd",
+  "src/Init/Data/List.antt": "80124e396e677dcfeca8abd3e42df93adb48e1c7fe87af42066075f2e88420d2",
+  "src/Init/Data/List/Basic.antt": "1bd223ea269fa58fdaace24838c0508e12c52f16738cb5ec89e4e181b93ad0be",
+  "src/Init/Prelude.antt": "4c3b4485ce183c98c0b7f224bb80e14d80fd83e8346ed875341fe455f0897314",
+  "src/LeanText.antt": "21f8654f3a38b49174d1ee2b2a72109493b4458ed6efce8a77431aff05647645",
+  "src/Lib.antt": "66cdffc0cf2f510204689cdc310a88fa28671b80235c5624bec1e4d75c05d314",
+  "src/VerifiedMuwatta.antt": "2926ace873a7c346b1a8dd42cbc2bfc27d529b2b46446d2378595c6dabac4705",
+  "src/VerifiedMuwatta/Chain.antt": "3f633e32735a54eb426b2c21b3c2a9f4d35ddaffc8d3e267fa30cf5d3b6a8834",
+  "src/VerifiedMuwatta/Links.antt": "282097639b321c01dc09d295732a8987b43dc3536ae8fc3e74a27c3e7fe9797d",
+  "src/VerifiedMuwatta/Links/B10.antt": "4f927519a1d38067b2413f4ed2b2014f1d5751b448b44a2055e2c6e21b6f59e1",
+  "src/VerifiedMuwatta/Notation.antt": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed",
+  "src/VerifiedMuwatta/Text.antt": "282097639b321c01dc09d295732a8987b43dc3536ae8fc3e74a27c3e7fe9797d",
+  "src/VerifiedMuwatta/Text/B10.antt": "02380f4a4b0f288f2c8af042c09cecfd10e7f6854843a5b447d31428f2f4ea52",
+  "src/VerifiedMuwatta/Translated.antt": "14ab5a1716f3fdd7883bc895a9fddcd5c10bc879bef45aa9ab94099729ec0f81",
+  "src/VerifiedMuwatta/Translated/Links.antt": "282097639b321c01dc09d295732a8987b43dc3536ae8fc3e74a27c3e7fe9797d",
+  "src/VerifiedMuwatta/Translated/Links/B10.antt": "d60b576d6bf16f1837c04cf459fd1aea3ae1876f9a68182e60c1dd2059de9ece"
+ },
+ "theorems": {
+  "Muwatta.Links.B10.r2_link1": {
+   "batch": "Links.B10",
+   "symbol": "r2_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 53,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 53,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 44,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r3_link1": {
+   "batch": "Links.B10",
+   "symbol": "r3_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 38,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 38,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 35,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r5_link1": {
+   "batch": "Links.B10",
+   "symbol": "r5_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 33,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 33,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 32,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r5_link2": {
+   "batch": "Links.B10",
+   "symbol": "r5_link2",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 58,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 58,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 47,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r6_link1": {
+   "batch": "Links.B10",
+   "symbol": "r6_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 43,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 43,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 38,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r6_link2": {
+   "batch": "Links.B10",
+   "symbol": "r6_link2",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 20,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 20,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 23,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r7_link1": {
+   "batch": "Links.B10",
+   "symbol": "r7_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 63,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 63,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 50,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r7_link2": {
+   "batch": "Links.B10",
+   "symbol": "r7_link2",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 10,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 10,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 15,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r8_link1": {
+   "batch": "Links.B10",
+   "symbol": "r8_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 15,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 15,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 19,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r8_link2": {
+   "batch": "Links.B10",
+   "symbol": "r8_link2",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 25,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 25,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 26,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r9_link1": {
+   "batch": "Links.B10",
+   "symbol": "r9_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 48,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 48,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 41,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r10_link1": {
+   "batch": "Links.B10",
+   "symbol": "r10_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 68,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 68,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 53,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r11_link1": {
+   "batch": "Links.B10",
+   "symbol": "r11_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 83,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 83,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 62,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r12_link1": {
+   "batch": "Links.B10",
+   "symbol": "r12_link1",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 73,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 73,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 56,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Links.B10.r12_link2": {
+   "batch": "Links.B10",
+   "symbol": "r12_link2",
+   "file": "src/VerifiedMuwatta/Links/B10.antt",
+   "line": 78,
+   "reading": "reading/src/VerifiedMuwatta/Links/B10.antt.in",
+   "reading_line": 78,
+   "translated": "src/VerifiedMuwatta/Translated/Links/B10.antt",
+   "translated_line": 59,
+   "axioms": "Prim.Axiom.lem"
+  }
+ }
+}

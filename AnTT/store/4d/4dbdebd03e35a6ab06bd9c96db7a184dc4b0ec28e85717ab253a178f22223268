@@ -1,0 +1,14 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B39 use Muwatta-B39-r1, Muwatta-B39-r3
+from ml.VerifiedMuwatta.Links.B39 use r3_link1 as r3_link1′, r1_link1 as r1_link1′
+
+pub r3_link1 : Muwatta-Link Muwatta-B39-r3 3 [ "حميد", "بن", "قيس",
+       "المكي،" ]
+r3_link1 = r3_link1′
+
+pub r1_link1 : Muwatta-Link Muwatta-B39-r1 4 [ "نافع،" ]
+r1_link1 = r1_link1′

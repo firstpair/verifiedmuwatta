@@ -1,0 +1,102 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B46 use Muwatta-B46-r1, Muwatta-B46-r2, Muwatta-B46-r4, Muwatta-B46-r5,
+    Muwatta-B46-r6, Muwatta-B46-r7, Muwatta-B46-r8
+
+pub r6_link1 : Muwatta-Link Muwatta-B46-r6 4 [ "عمه", "أبي", "سهيل", "بن", "مالك،" ]
+r6_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r6 4 [ "عمه", "أبي", "سهيل", "بن", "مالك،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r5_link2 : Muwatta-Link Muwatta-B46-r5 7 [ "عمرو", "بن", "دينار،" ]
+r5_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r5 7 [ "عمرو", "بن", "دينار،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r7_link1 : Muwatta-Link Muwatta-B46-r7 4 [ "أبي", "الزناد،" ]
+r7_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r7 4 [ "أبي", "الزناد،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r2_link1 : Muwatta-Link Muwatta-B46-r2 5 [ "زيد", "بن", "أبي", "أنيسة،" ]
+r2_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B46-r2 5 [ "زيد", "بن", "أبي", "أنيسة،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r7_link3 : Muwatta-Link Muwatta-B46-r7 9 [ "أبي", "هريرة،" ]
+r7_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r7 9 [ "أبي", "هريرة،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r2_link2 : Muwatta-Link Muwatta-B46-r2 10 [ "عبد", "الحميد", "بن", "عبد", "الرحمن", "بن", "زيد", "بن", "الخطاب،" ]
+r2_link2 =
+  let s1 = List {0} String in
+  let s8 : s1 = words_at Muwatta-B46-r2 10 [ "عبد", "الحميد", "بن", "عبد", "الرحمن", "بن", "زيد", "بن", "الخطاب،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s8 s8 (rfl {0} {α = s1} {a = s8}) }
+
+pub r1_link3 : Muwatta-Link Muwatta-B46-r1 9 [ "أبي", "هريرة،" ]
+r1_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r1 9 [ "أبي", "هريرة،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r4_link1 : Muwatta-Link Muwatta-B46-r4 5 [ "زياد", "بن", "سعد،" ]
+r4_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r4 5 [ "زياد", "بن", "سعد،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r8_link1 : Muwatta-Link Muwatta-B46-r8 4 [ "يزيد", "بن", "زياد،" ]
+r8_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B46-r8 4 [ "يزيد", "بن", "زياد،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r4_link2 : Muwatta-Link Muwatta-B46-r4 9 [ "عمرو", "بن", "مسلم،" ]
+r4_link2 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B46-r4 9 [ "عمرو", "بن", "مسلم،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r7_link2 : Muwatta-Link Muwatta-B46-r7 7 [ "الأعرج،" ]
+r7_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r7 7 [ "الأعرج،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r5_link1 : Muwatta-Link Muwatta-B46-r5 3 [ "زياد", "بن", "سعد،" ]
+r5_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r5 3 [ "زياد", "بن", "سعد،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r8_link2 : Muwatta-Link Muwatta-B46-r8 8 [ "محمد", "بن", "كعب", "القرظي" ]
+r8_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r8 8 [ "محمد", "بن", "كعب", "القرظي" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r4_link3 : Muwatta-Link Muwatta-B46-r4 13 [ "طاوس", "اليماني،" ]
+r4_link3 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B46-r4 13 [ "طاوس", "اليماني،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r1_link1 : Muwatta-Link Muwatta-B46-r1 4 [ "أبي", "الزناد،" ]
+r1_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r1 4 [ "أبي", "الزناد،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r1_link2 : Muwatta-Link Muwatta-B46-r1 7 [ "الأعرج،" ]
+r1_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B46-r1 7 [ "الأعرج،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

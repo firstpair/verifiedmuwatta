@@ -1,0 +1,1 @@
+{"name": "ml", "mounts": {"std": "/opt/antt/lib", "native": "/opt/antt/lib/native"}, "native-extensions": ["nat", "char", "string"], "axioms": ["Prim.Axiom.ac", "Prim.Axiom.lem", "ml.Base.Choice.eps"]}

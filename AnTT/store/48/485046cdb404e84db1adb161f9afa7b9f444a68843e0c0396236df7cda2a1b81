@@ -1,0 +1,41 @@
+from ml.Base.Cases use void
+from ml.Base.Explicit use Eqᵖ, Falseᵖ, ≡ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-symm, no_confusion_of_nat
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-get_last
+from ml.Init.Prelude use List, List-cons-con, List-ctor_idx, List-nil-con, List-rec
+from std.Path use ◌≡◌
+
+abbrev pub List-cons-ne-nil-match_1_1 {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (a : α) → (l : s1) → (motive : El (Eqᵖ {ℓu_1} s1 (List-cons-con a l) List-nil-con) → Ω) → (a' : ◌≡◌ {ℓu_1}
+    {A = s1} (List-cons-con a l) List-nil-con) →
+    let s2 = El (motive (≡ᵖ_intro {ℓu_1} s1 (List-cons-con a l) List-nil-con a')) in
+    s2
+List-cons-ne-nil-match_1_1 = λ α.
+  let s1 = List {ℓu_1} α in
+  λ a. λ l. λ motive. λ a'.
+  let s2 = El (motive (≡ᵖ_intro {ℓu_1} s1 (List-cons-con a l) List-nil-con a')) in
+  void {0} s2 (⊥ᵖ_elim (no_confusion_of_nat {ℓu_1} {α = s1} (List-ctor_idx {ℓu_1} {α = α}) {a = List-nil-con}
+  {b = List-cons-con a l} (Eq-symm {ℓu_1} {α = s1} {a = List-cons-con a l} {b = List-nil-con} a')))
+
+abbrev pub List-cons-ne-nil {ℓu_1} : (α : Type ℓu_1) (a : α) (l : List {ℓu_1} α) → ◌≡◌ {ℓu_1}
+    {A = List {ℓu_1} α} (List-cons-con a l) List-nil-con → ⊥
+List-cons-ne-nil α a l = λ a1. ⊥ᵖ_elim (List-cons-ne-nil-match_1_1 {ℓu_1} α a l (λ _. Falseᵖ) a1)
+
+abbrev pub List-get_last-cons {ℓu_1} : (α : Type ℓu_1) →
+    let s1 = List {ℓu_1} α in
+    (cα : Coded {ℓu_1} α) →
+    let s2 = List-get_last {ℓu_1} {α = α} ⦃cα = cα⦄ in
+    (a : α) → (l : s1) → (h : ◌≡◌ {ℓu_1} {A = s1} l List-nil-con → ⊥) → ◌≡◌ {ℓu_1} {A = α}
+    (s2 (List-cons-con a l) (List-cons-ne-nil {ℓu_1} α a l)) (s2 l h)
+List-get_last-cons = λ α.
+  let s1 = List {ℓu_1} α in
+  λ cα.
+  let s2 = List-get_last {ℓu_1} {α = α} ⦃cα = cα⦄ in
+  λ a. λ l. λ h. List-rec {ℓu_1, ℓu_1} {α = α} {motive = λ l1. (h1 : ◌≡◌ {ℓu_1} {A = s1} l1 List-nil-con →
+  ⊥) → ◌≡◌ {ℓu_1} {A = α} (s2 (List-cons-con a l1) (List-cons-ne-nil {ℓu_1} α a l1)) (s2 l1 h1)}
+  (λ h1. void {ℓu_1} (◌≡◌ {ℓu_1} {A = α} (s2 (List-cons-con a List-nil-con) (List-cons-ne-nil {ℓu_1}
+  α a List-nil-con)) (s2 List-nil-con h1)) (h1 (λ _. List-nil-con))) (λ head tail _ _ _. s2 (List-cons-con a
+  (List-cons-con head tail)) (List-cons-ne-nil {ℓu_1} α a (List-cons-con head tail))) l h

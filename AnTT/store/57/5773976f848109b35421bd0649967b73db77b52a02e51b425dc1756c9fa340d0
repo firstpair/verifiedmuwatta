@@ -1,0 +1,65 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedMuwatta.Text.B04 use Muwatta-B04-r1, Muwatta-B04-r2, Muwatta-B04-r3, units, r2_text
+    as r2_text′, r1_text as r1_text′, Muwatta-B04-count as Muwatta-B04-count′, r3_text as r3_text′
+
+pub r2_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 1) (Option-some-con [ "وحدثني", "عن",
+       "مالك", "أنه", "بلغه",
+       "أن", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "قال:", "«إني",
+       "لأنسى", "أو", "أنسى",
+       "لأسن»" ])
+r2_text = r2_text′
+
+pub r1_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "حدثني", "يحيى،",
+       "عن", "مالك،", "عن",
+       "ابن", "شهاب", "عن",
+       "أبي", "سلمة", "بن",
+       "عبد", "الرحمن", "بن",
+       "عوف", "عن", "أبي",
+       "هريرة", "أن", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "قال:",
+       "«إن", "أحدكم", "إذا",
+       "قام", "يصلي،",
+       "جاءه",
+       "الشيطان،",
+       "فلبس", "عليه.", "حتى",
+       "لا", "يدري", "كم",
+       "صلى؟", "فإذا", "وجد",
+       "ذلك", "أحدكم،",
+       "فليسجد",
+       "سجدتين", "وهو",
+       "جالس»" ])
+r1_text = r1_text′
+
+pub Muwatta-B04-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 3
+Muwatta-B04-count = Muwatta-B04-count′
+
+pub r3_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 2) (Option-some-con [ "وحدثني", "عن",
+       "مالك", "أنه", "بلغه",
+       "أن", "رجلا", "سأل",
+       "القاسم", "بن",
+       "محمد", "فقال:", "إني",
+       "أهم", "في", "صلاتي.",
+       "فيكثر", "ذلك", "علي.",
+       "فقال", "القاسم",
+       "بن", "محمد", "\"", "امض",
+       "في", "صلاتك.", "فإنه",
+       "لن", "يذهب", "عنك،",
+       "حتى", "تنصرف",
+       "وأنت", "تقول:", "ما",
+       "أتممت", "صلاتي", "\"" ])
+r3_text = r3_text′

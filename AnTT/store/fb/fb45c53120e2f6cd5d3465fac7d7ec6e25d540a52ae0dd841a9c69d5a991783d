@@ -1,0 +1,116 @@
+from ml.Base.Cases use or_rec, path-prop
+from ml.Base.Explicit use Andᵖ, Eqᵖ, Falseᵖ, Notᵖ, Trueᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro, ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-mpr⁰, Eq-symm, Eq-trans, False-elim⁰, congr_arg, eq_self, eq_true, of_eq_true
+from ml.Base.Logic use Allᵖ
+from ml.Base.Primitives use And-intro, Eq-ndrec⁰, Eq-refl, propext
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use Decidable-em, inst_decidable_false, inst_decidable_true, ite-eq_left, ite-eq_right
+from ml.Init.Prelude use Decidable, Decidable-false_true_cases, Decidable-is_false, Decidable-is_true, id, ite
+from std.Path use ◌≡◌
+
+abbrev pub ite_congr {ℓu_1} : (α : Type ℓu_1) → (cα : Coded {ℓu_1} α) → (b : Ω) → (c : Ω) → (x : α) →
+    (y : α) → (u : α) → (v : α) → (s : Decidable b) →
+    let s2 : α = ite {ℓu_1} {α = α} b ⦃h = s⦄ x y in
+    (i1 : Decidable c) →
+    let s3 : α = ite {ℓu_1} {α = α} c ⦃h = i1⦄ u v in
+    let s4 = ◌≡◌ {ℓu_1} {A = α} s2 s3 in
+    (h₁ : ◌≡◌ {0} {A = Ω} b c) → (h₂ : El c → ◌≡◌ {ℓu_1} {A = α} x u) → (h₃ : (El c →
+    ⊥) → ◌≡◌ {ℓu_1} {A = α} y v) → s4
+ite_congr = λ α. λ cα. λ b. λ c. λ x. λ y. λ u. λ v. λ s.
+  let s2 : α = ite {ℓu_1} {α = α} b ⦃h = s⦄ x y in
+  λ i1.
+  let s3 : α = ite {ℓu_1} {α = α} c ⦃h = i1⦄ u v in
+  let s4 = ◌≡◌ {ℓu_1} {A = α} s2 s3 in
+  λ h₁. λ h₂. λ h₃.
+  let s5 = λ (α1 : Ω) (b1 : Ω). Eq-mpr⁰ {α = α1} {β = b1} in
+  let s6 = λ (a₁ : α) (a₂ : α). congr_arg {ℓu_1, 0} {α = α} {β = Ω} {a₁ = a₁} {a₂ = a₂} in
+  let s7 : α → Ω = Eqᵖ {ℓu_1} α s2 in
+  let s8 : Ω = Eqᵖ {ℓu_1} α s2 s3 in
+  let s9 : ◌≡◌ {0} {A = Ω} c b = Eq-symm {0} {α = Ω} {a = b} {b = c} h₁ in
+  or_rec {0, 0, ℓu_1} (El c) (El c → ⊥) s4 (path-prop {ℓu_1} α cα s2 s3) (Decidable-em c i1) (λ h. ≡ᵖ_elim {ℓu_1}
+  α cα s2 s3 (s5 s8 (Eqᵖ {ℓu_1} α s2 u) (s6 s3 u s7 (ite-eq_left {ℓu_1} c i1 h α cα u v)) (∀ᵖ_elim {0}
+  (Decidable b) (λ s10. Eqᵖ {ℓu_1} α (ite {ℓu_1} {α = α} b ⦃h = s10⦄ x y) u) (Eq-ndrec⁰ {0} {α = Ω}
+  {a = c} {motive = λ b1. Allᵖ {0} (Decidable b1) (λ s10. Eqᵖ {ℓu_1} α (ite {ℓu_1} {α = α} b1 ⦃h = s10⦄
+  x y) u)} (∀ᵖ_intro {0} (Decidable c) (λ s10. Eqᵖ {ℓu_1} α (ite {ℓu_1} {α = α} c ⦃h = s10⦄ x
+  y) u) (λ s10.
+  let s11 : α = ite {ℓu_1} {α = α} c ⦃h = s10⦄ x y in
+  s5 (Eqᵖ {ℓu_1} α s11 u) (Eqᵖ {ℓu_1} α x u) (s6 s11 x (λ v1. Eqᵖ {ℓu_1} α v1 u) (ite-eq_left {ℓu_1}
+  c s10 h α cα x y)) (≡ᵖ_intro {ℓu_1} α x u (h₂ h)))) {b = b} s9) s))) (λ h. ≡ᵖ_elim {ℓu_1} α
+  cα s2 s3 (s5 s8 (Eqᵖ {ℓu_1} α s2 v) (s6 s3 v s7 (ite-eq_right {ℓu_1} c i1 h α cα u v)) (∀ᵖ_elim {0}
+  (Decidable b) (λ s10. Eqᵖ {ℓu_1} α (ite {ℓu_1} {α = α} b ⦃h = s10⦄ x y) v) (Eq-ndrec⁰ {0} {α = Ω}
+  {a = c} {motive = λ b1. Allᵖ {0} (Decidable b1) (λ s10. Eqᵖ {ℓu_1} α (ite {ℓu_1} {α = α} b1 ⦃h = s10⦄
+  x y) v)} (∀ᵖ_intro {0} (Decidable c) (λ s10. Eqᵖ {ℓu_1} α (ite {ℓu_1} {α = α} c ⦃h = s10⦄ x
+  y) v) (λ s10.
+  let s11 : α = ite {ℓu_1} {α = α} c ⦃h = s10⦄ x y in
+  s5 (Eqᵖ {ℓu_1} α s11 v) (Eqᵖ {ℓu_1} α y v) (s6 s11 y (λ x1. Eqᵖ {ℓu_1} α x1 v) (ite-eq_right {ℓu_1}
+  c s10 h α cα x y)) (≡ᵖ_intro {ℓu_1} α y v (h₃ h)))) {b = b} s9) s)))
+
+abbrev pub ite_true {ℓu_1} : (α : Type ℓu_1) (cα : Coded {ℓu_1} α) (x : Decidable Trueᵖ) (a b : α) →
+    ◌≡◌ {ℓu_1} {A = α} (ite {ℓu_1} {α = α} Trueᵖ ⦃h = x⦄ a b) a
+ite_true α cα x a b = ite-eq_left {ℓu_1} Trueᵖ x ⊤ᵖ_intro α cα a b
+
+abbrev pub ite-eq_left_of_eq_true {ℓu} : (α : Type ℓu) → (cα : Coded {ℓu} α) → (c : Ω) → (x : Decidable
+    c) → (a : α) → (b : α) →
+    let s1 : α = ite {ℓu} {α = α} c ⦃h = x⦄ a b in
+    (h : ◌≡◌ {0} {A = Ω} c Trueᵖ) → ◌≡◌ {ℓu} {A = α} s1 a
+ite-eq_left_of_eq_true = λ α. λ cα. λ c. λ x. λ a. λ b.
+  let s1 : α = ite {ℓu} {α = α} c ⦃h = x⦄ a b in
+  λ h.
+  let s2 : Ω = Eqᵖ {ℓu} α s1 a in
+  ≡ᵖ_elim {ℓu} α cα s1 a (of_eq_true {p = s2} (Eq-trans {0} {α = Ω} {a = s2} {b = Eqᵖ {ℓu} α a a}
+  {c = Trueᵖ} (λ i. Eqᵖ {ℓu} α (Eq-trans {ℓu} {α = α} {a = s1} {b = ite {ℓu} {α = α} Trueᵖ ⦃h = inst_decidable_true⦄
+  a b} {c = a} (ite_congr {ℓu} α cα c Trueᵖ a b a b x inst_decidable_true h (λ _. Eq-refl {ℓu} {α = α}
+  a) (λ _. Eq-refl {ℓu} {α = α} b)) (ite_true {ℓu} α cα inst_decidable_true a b) i) a) (eq_self {ℓu}
+  {α = α} a)))
+
+abbrev pub ite_self {ℓu} : (α : Type ℓu) → (cα : Coded {ℓu} α) → (c : Ω) →
+    let s1 = Decidable c in
+    (d : s1) → (a : α) →
+    let s2 : α = ite {ℓu} {α = α} c ⦃h = d⦄ a a in
+    let s3 = ◌≡◌ {ℓu} {A = α} s2 a in
+    s3
+ite_self = λ α. λ cα. λ c.
+  let s1 = Decidable c in
+  λ d. λ a.
+  let s2 : α = ite {ℓu} {α = α} c ⦃h = d⦄ a a in
+  let s3 = ◌≡◌ {ℓu} {A = α} s2 a in
+  let s4 : s1 → Ω = λ a1. Eqᵖ {ℓu} α (ite {ℓu} {α = α} c ⦃h = a1⦄ a a) a in
+  Decidable-false_true_cases {ℓu} {p = c} {motive = λ a1. ◌≡◌ {0} {A = s1} d a1 → s3} (λ h h1.
+  let s5 : s1 = Decidable-is_false {p = c} (¬ᵖ_elim c h) in
+  let s6 : α = ite {ℓu} {α = α} c ⦃h = s5⦄ a a in
+  ≡ᵖ_elim {ℓu} α cα s2 a (Eq-ndrec⁰ {0} {α = s1} {a = s5} {motive = s4} (≡ᵖ_intro {ℓu} α s6 s6
+  (Eq-refl {ℓu} {α = α} s6)) {b = d} (Eq-symm {0} {α = s1} {a = d} {b = s5} h1))) (λ h h1.
+  let s5 : s1 = Decidable-is_true {p = c} h in
+  let s6 : α = ite {ℓu} {α = α} c ⦃h = s5⦄ a a in
+  ≡ᵖ_elim {ℓu} α cα s2 a (Eq-ndrec⁰ {0} {α = s1} {a = s5} {motive = s4} (≡ᵖ_intro {ℓu} α s6 s6
+  (Eq-refl {ℓu} {α = α} s6)) {b = d} (Eq-symm {0} {α = s1} {a = d} {b = s5} h1))) d (Eq-refl {0} {α = s1}
+  d)
+
+abbrev pub ite_false {ℓu_1} : (α : Type ℓu_1) (cα : Coded {ℓu_1} α) (x : Decidable Falseᵖ) (a b : α) →
+    ◌≡◌ {ℓu_1} {A = α} (ite {ℓu_1} {α = α} Falseᵖ ⦃h = x⦄ a b) b
+ite_false α cα x a b = ite-eq_right {ℓu_1} Falseᵖ x (λ a1. id {0} {α = ⊥} (⊥ᵖ_elim a1)) α cα a b
+
+abbrev pub ite-eq_right_of_eq_false {ℓu} : (α : Type ℓu) → (cα : Coded {ℓu} α) → (c : Ω) → (x : Decidable
+    c) → (a : α) → (b : α) →
+    let s1 : α = ite {ℓu} {α = α} c ⦃h = x⦄ a b in
+    (h : ◌≡◌ {0} {A = Ω} c Falseᵖ) → ◌≡◌ {ℓu} {A = α} s1 b
+ite-eq_right_of_eq_false = λ α. λ cα. λ c. λ x. λ a. λ b.
+  let s1 : α = ite {ℓu} {α = α} c ⦃h = x⦄ a b in
+  λ h.
+  let s2 : Ω = Eqᵖ {ℓu} α s1 b in
+  ≡ᵖ_elim {ℓu} α cα s1 b (of_eq_true {p = s2} (Eq-trans {0} {α = Ω} {a = s2} {b = Eqᵖ {ℓu} α b b}
+  {c = Trueᵖ} (λ i. Eqᵖ {ℓu} α (Eq-trans {ℓu} {α = α} {a = s1} {b = ite {ℓu} {α = α} Falseᵖ ⦃h = inst_decidable_false⦄
+  a b} {c = b} (ite_congr {ℓu} α cα c Falseᵖ a b a b x inst_decidable_false h (λ _. Eq-refl {ℓu} {α = α}
+  a) (λ _. Eq-refl {ℓu} {α = α} b)) (ite_false {ℓu} α cα inst_decidable_false a b) i) b) (eq_self {ℓu}
+  {α = α} b)))
+
+abbrev pub not_false_eq_true : ◌≡◌ {0} {A = Ω} (Notᵖ Falseᵖ) Trueᵖ
+not_false_eq_true = eq_true {p = Notᵖ Falseᵖ} (∀ᵖ_intro {0} (El Falseᵖ) (λ _. Falseᵖ) (λ a. False-elim⁰
+  {C = Falseᵖ} (⊥ᵖ_elim a)))
+
+abbrev pub and_self : (p : Ω) → ◌≡◌ {0} {A = Ω} (Andᵖ p p) p
+and_self = λ p. propext {a = Andᵖ p p} {b = p} (λ self. (let a : ((El p) × El p) → El p = λ self1. self1.0 in a)
+  (∧ᵖ_left p p self, ∧ᵖ_right p p self), λ h.
+  let s1 : (El p) × El p = And-intro {a = p} {b = p} h h in
+  ∧ᵖ_intro p p s1.0 s1.1)

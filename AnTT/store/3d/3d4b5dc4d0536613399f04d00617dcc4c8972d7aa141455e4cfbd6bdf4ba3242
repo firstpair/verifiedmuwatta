@@ -1,0 +1,9 @@
+from ml.Base.Explicit use Falseᵖ, Trueᵖ, ∀ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Lemmas use False-elim⁰, eq_true
+from ml.Base.Logic use Allᵖ
+from ml.Base.Prop use El, Ω
+from std.Path use ◌≡◌
+
+abbrev pub false_implies : (p : Ω) → ◌≡◌ {0} {A = Ω} (Allᵖ {0} (El Falseᵖ) (λ _. p)) Trueᵖ
+false_implies p = eq_true {p = Allᵖ {0} (El Falseᵖ) (λ _. p)} (∀ᵖ_intro {0} (El Falseᵖ) (λ _. p) (λ a. False-elim⁰
+  {C = p} (⊥ᵖ_elim a)))

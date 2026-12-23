@@ -1,0 +1,147 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B47 use Muwatta-B47-r10, Muwatta-B47-r11, Muwatta-B47-r12,
+    Muwatta-B47-r13, Muwatta-B47-r14, Muwatta-B47-r15, Muwatta-B47-r16, Muwatta-B47-r17,
+    Muwatta-B47-r18, Muwatta-B47-r2, Muwatta-B47-r3, Muwatta-B47-r5, Muwatta-B47-r6, Muwatta-B47-r7,
+    Muwatta-B47-r9
+from ml.VerifiedMuwatta.Links.B47 use r5_link3 as r5_link3′, r17_link2 as r17_link2′, r10_link3 as
+    r10_link3′, r17_link3 as r17_link3′, r18_link1 as r18_link1′, r5_link1 as r5_link1′, r18_link3
+    as r18_link3′, r13_link3 as r13_link3′, r16_link1 as r16_link1′, r2_link3 as r2_link3′, r3_link1
+    as r3_link1′, r9_link2 as r9_link2′, r13_link1 as r13_link1′, r14_link2 as r14_link2′, r6_link1
+    as r6_link1′, r9_link1 as r9_link1′, r14_link1 as r14_link1′, r2_link1 as r2_link1′, r3_link2 as
+    r3_link2′, r5_link2 as r5_link2′, r7_link1 as r7_link1′, r11_link2 as r11_link2′, r10_link1 as
+    r10_link1′, r12_link1 as r12_link1′, r12_link2 as r12_link2′, r13_link2 as r13_link2′, r11_link1
+    as r11_link1′, r18_link2 as r18_link2′, r2_link2 as r2_link2′, r15_link2 as r15_link2′,
+    r15_link3 as r15_link3′, r10_link2 as r10_link2′, r12_link3 as r12_link3′, r15_link1 as
+    r15_link1′, r17_link1 as r17_link1′
+
+pub r5_link3 : Muwatta-Link Muwatta-B47-r5 12 [ "\u{643}\u{639}\u{628}", "\u{627}\u{644}\u{623}\u{62d}\u{628}\u{627}\u{631}\u{60c}" ]
+r5_link3 = r5_link3′
+
+pub r17_link2 : Muwatta-Link Muwatta-B47-r17 9 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r17_link2 = r17_link2′
+
+pub r10_link3 : Muwatta-Link Muwatta-B47-r10 12 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{645}\u{631}\u{60c}" ]
+r10_link3 = r10_link3′
+
+pub r17_link3 : Muwatta-Link Muwatta-B47-r17 11 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r17_link3 = r17_link3′
+
+pub r18_link1 : Muwatta-Link Muwatta-B47-r18 4 [ "\u{645}\u{633}\u{644}\u{645}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{645}\u{631}\u{64a}\u{645}\u{60c}" ]
+r18_link1 = r18_link1′
+
+pub r5_link1 : Muwatta-Link Muwatta-B47-r5 4 [ "\u{639}\u{645}\u{647}", "\u{623}\u{628}\u{64a}", "\u{633}\u{647}\u{64a}\u{644}",
+       "\u{628}\u{646}", "\u{645}\u{627}\u{644}\u{643}\u{60c}" ]
+r5_link1 = r5_link1′
+
+pub r18_link3 : Muwatta-Link Muwatta-B47-r18 13 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r18_link3 = r18_link3′
+
+pub r13_link3 : Muwatta-Link Muwatta-B47-r13 12 [ "\u{623}\u{628}\u{64a}", "\u{623}\u{64a}\u{648}\u{628}",
+       "\u{627}\u{644}\u{623}\u{646}\u{635}\u{627}\u{631}\u{64a}\u{60c}" ]
+r13_link3 = r13_link3′
+
+pub r16_link1 : Muwatta-Link Muwatta-B47-r16 4 [ "\u{639}\u{637}\u{627}\u{621}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{645}\u{633}\u{644}\u{645}", "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}",
+       "\u{627}\u{644}\u{62e}\u{631}\u{627}\u{633}\u{627}\u{646}\u{64a}" ]
+r16_link1 = r16_link1′
+
+pub r2_link3 : Muwatta-Link Muwatta-B47-r2 11 [ "\u{639}\u{627}\u{626}\u{634}\u{629}" ]
+r2_link3 = r2_link3′
+
+pub r3_link1 : Muwatta-Link Muwatta-B47-r3 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r3_link1 = r3_link1′
+
+pub r9_link2 : Muwatta-Link Muwatta-B47-r9 11 [ "\u{64a}\u{632}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{637}\u{644}\u{62d}\u{629}",
+       "\u{628}\u{646}", "\u{631}\u{643}\u{627}\u{646}\u{629}\u{60c}",
+       "\u{64a}\u{631}\u{641}\u{639}\u{647}", "\u{625}\u{644}\u{649}",
+       "\u{627}\u{644}\u{646}\u{628}\u{64a}", "\u{635}\u{644}\u{649}",
+       "\u{627}\u{644}\u{644}\u{647}", "\u{639}\u{644}\u{64a}\u{647}",
+       "\u{648}\u{633}\u{644}\u{645}" ]
+r9_link2 = r9_link2′
+
+pub r13_link1 : Muwatta-Link Muwatta-B47-r13 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r13_link1 = r13_link1′
+
+pub r14_link2 : Muwatta-Link Muwatta-B47-r14 7 [ "\u{623}\u{646}\u{633}", "\u{628}\u{646}", "\u{645}\u{627}\u{644}\u{643}\u{60c}" ]
+r14_link2 = r14_link2′
+
+pub r6_link1 : Muwatta-Link Muwatta-B47-r6 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ]
+r6_link1 = r6_link1′
+
+pub r9_link1 : Muwatta-Link Muwatta-B47-r9 4 [ "\u{633}\u{644}\u{645}\u{629}", "\u{628}\u{646}", "\u{635}\u{641}\u{648}\u{627}\u{646}",
+       "\u{628}\u{646}", "\u{633}\u{644}\u{645}\u{629}",
+       "\u{627}\u{644}\u{632}\u{631}\u{642}\u{64a}\u{60c}" ]
+r9_link1 = r9_link1′
+
+pub r14_link1 : Muwatta-Link Muwatta-B47-r14 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r14_link1 = r14_link1′
+
+pub r2_link1 : Muwatta-Link Muwatta-B47-r2 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r2_link1 = r2_link1′
+
+pub r3_link2 : Muwatta-Link Muwatta-B47-r3 7 [ "\u{639}\u{644}\u{64a}", "\u{628}\u{646}", "\u{62d}\u{633}\u{64a}\u{646}", "\u{628}\u{646}",
+       "\u{639}\u{644}\u{64a}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{637}\u{627}\u{644}\u{628}\u{60c}" ]
+r3_link2 = r3_link2′
+
+pub r5_link2 : Muwatta-Link Muwatta-B47-r5 10 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r5_link2 = r5_link2′
+
+pub r7_link1 : Muwatta-Link Muwatta-B47-r7 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}" ]
+r7_link1 = r7_link1′
+
+pub r11_link2 : Muwatta-Link Muwatta-B47-r11 7 [ "\u{62d}\u{645}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}", "\u{628}\u{646}",
+       "\u{639}\u{648}\u{641}\u{60c}" ]
+r11_link2 = r11_link2′
+
+pub r10_link1 : Muwatta-Link Muwatta-B47-r10 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r10_link1 = r10_link1′
+
+pub r12_link1 : Muwatta-Link Muwatta-B47-r12 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r12_link1 = r12_link1′
+
+pub r12_link2 : Muwatta-Link Muwatta-B47-r12 7 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{645}\u{633}\u{64a}\u{628}\u{60c}" ]
+r12_link2 = r12_link2′
+
+pub r13_link2 : Muwatta-Link Muwatta-B47-r13 7 [ "\u{639}\u{637}\u{627}\u{621}", "\u{628}\u{646}", "\u{64a}\u{632}\u{64a}\u{62f}",
+       "\u{627}\u{644}\u{644}\u{64a}\u{62b}\u{64a}\u{60c}" ]
+r13_link2 = r13_link2′
+
+pub r11_link1 : Muwatta-Link Muwatta-B47-r11 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r11_link1 = r11_link1′
+
+pub r18_link2 : Muwatta-Link Muwatta-B47-r18 9 [ "\u{623}\u{628}\u{64a}", "\u{635}\u{627}\u{644}\u{62d}",
+       "\u{627}\u{644}\u{633}\u{645}\u{627}\u{646}\u{60c}" ]
+r18_link2 = r18_link2′
+
+pub r2_link2 : Muwatta-Link Muwatta-B47-r2 7 [ "\u{639}\u{631}\u{648}\u{629}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{632}\u{628}\u{64a}\u{631}\u{60c}" ]
+r2_link2 = r2_link2′
+
+pub r15_link2 : Muwatta-Link Muwatta-B47-r15 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ]
+r15_link2 = r15_link2′
+
+pub r15_link3 : Muwatta-Link Muwatta-B47-r15 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r15_link3 = r15_link3′
+
+pub r10_link2 : Muwatta-Link Muwatta-B47-r10 7 [ "\u{633}\u{627}\u{644}\u{645}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{644}\u{647}\u{60c}" ]
+r10_link2 = r10_link2′
+
+pub r12_link3 : Muwatta-Link Muwatta-B47-r12 11 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r12_link3 = r12_link3′
+
+pub r15_link1 : Muwatta-Link Muwatta-B47-r15 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ]
+r15_link1 = r15_link1′
+
+pub r17_link1 : Muwatta-Link Muwatta-B47-r17 4 [ "\u{633}\u{647}\u{64a}\u{644}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{635}\u{627}\u{644}\u{62d}\u{60c}" ]
+r17_link1 = r17_link1′

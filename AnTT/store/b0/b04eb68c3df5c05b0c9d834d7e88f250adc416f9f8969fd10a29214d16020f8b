@@ -1,0 +1,25 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedMuwatta.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Muwatta-B61-r1 : List String
+Muwatta-B61-r1 =
+  [ "حدثني", "مالك،", "عن", "ابن", "شهاب،", "عن", "محمد", "بن", "جبير", "بن", "مطعم،", "أن",
+  "النبي", "صلى", "الله", "عليه", "وسلم", "قال:", "\"", "لي", "خمسة", "أسماء:", "أنا", "محمد،",
+  "وأنا", "أحمد،", "وأنا", "الماحي،", "الذي", "يمحو", "الله", "بي", "الكفر،", "وأنا", "الحاشر",
+  "الذي", "يحشر", "الناس", "على", "قدمي،", "وأنا", "العاقب", "\"" ]
+
+abbrev pub units : List (List String)
+units = [ Muwatta-B61-r1 ]
+
+pub r1_text :
+  get? units 0 ≡ some [ "حدثني", "مالك،", "عن", "ابن", "شهاب،", "عن", "محمد", "بن", "جبير", "بن",
+    "مطعم،", "أن", "النبي", "صلى", "الله", "عليه", "وسلم", "قال:", "\"", "لي", "خمسة", "أسماء:",
+    "أنا", "محمد،", "وأنا", "أحمد،", "وأنا", "الماحي،", "الذي", "يمحو", "الله", "بي", "الكفر،",
+    "وأنا", "الحاشر", "الذي", "يحشر", "الناس", "على", "قدمي،", "وأنا", "العاقب", "\"" ]
+r1_text = rfl
+
+pub Muwatta-B61-count : length units ≡ 1
+Muwatta-B61-count = rfl

@@ -1,0 +1,42 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B13 use Muwatta-B13-r1, Muwatta-B13-r2, Muwatta-B13-r3, Muwatta-B13-r4
+from ml.VerifiedMuwatta.Links.B13 use r2_link2 as r2_link2′, r2_link1 as r2_link1′, r3_link2 as
+    r3_link2′, r4_link3 as r4_link3′, r1_link1 as r1_link1′, r3_link1 as r3_link1′, r4_link2 as
+    r4_link2′, r4_link1 as r4_link1′
+
+pub r2_link2 : Muwatta-Link Muwatta-B13-r2 9 [ "\u{639}\u{645}\u{631}\u{648}", "\u{628}\u{646}", "\u{634}\u{639}\u{64a}\u{628}\u{60c}" ]
+r2_link2 = r2_link2′
+
+pub r2_link1 : Muwatta-Link Muwatta-B13-r2 5 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ]
+r2_link1 = r2_link1′
+
+pub r3_link2 : Muwatta-Link Muwatta-B13-r3 12 [ "\u{623}\u{646}\u{633}", "\u{628}\u{646}", "\u{645}\u{627}\u{644}\u{643}\u{60c}" ]
+r3_link2 = r3_link2′
+
+pub r4_link3 : Muwatta-Link Muwatta-B13-r4 19 [ "\u{632}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{62e}\u{627}\u{644}\u{62f}",
+       "\u{627}\u{644}\u{62c}\u{647}\u{646}\u{64a}" ]
+r4_link3 = r4_link3′
+
+pub r1_link1 : Muwatta-Link Muwatta-B13-r1 5 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{623}\u{628}\u{64a}", "\u{628}\u{643}\u{631}", "\u{628}\u{646}",
+       "\u{639}\u{645}\u{631}\u{648}", "\u{628}\u{646}", "\u{62d}\u{632}\u{645}\u{60c}" ]
+r1_link1 = r1_link1′
+
+pub r3_link1 : Muwatta-Link Muwatta-B13-r3 4 [ "\u{634}\u{631}\u{64a}\u{643}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{646}\u{645}\u{631}\u{60c}" ]
+r3_link1 = r3_link1′
+
+pub r4_link2 : Muwatta-Link Muwatta-B13-r4 9 [ "\u{639}\u{628}\u{64a}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{62a}\u{628}\u{629}", "\u{628}\u{646}",
+       "\u{645}\u{633}\u{639}\u{648}\u{62f}\u{60c}" ]
+r4_link2 = r4_link2′
+
+pub r4_link1 : Muwatta-Link Muwatta-B13-r4 5 [ "\u{635}\u{627}\u{644}\u{62d}", "\u{628}\u{646}",
+       "\u{643}\u{64a}\u{633}\u{627}\u{646}\u{60c}" ]
+r4_link1 = r4_link1′

@@ -1,0 +1,5 @@
+name = "VerifiedMuwatta"
+defaultTargets = ["VerifiedMuwatta"]
+
+[[lean_lib]]
+name = "VerifiedMuwatta"

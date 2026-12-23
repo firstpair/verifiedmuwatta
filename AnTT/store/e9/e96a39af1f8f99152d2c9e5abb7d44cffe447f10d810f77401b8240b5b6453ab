@@ -1,0 +1,472 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedMuwatta.Text.B28 use Muwatta-B28-r1, Muwatta-B28-r10, Muwatta-B28-r12,
+    Muwatta-B28-r13, Muwatta-B28-r14, Muwatta-B28-r15, Muwatta-B28-r17, Muwatta-B28-r18,
+    Muwatta-B28-r2, Muwatta-B28-r20, Muwatta-B28-r21, Muwatta-B28-r22, Muwatta-B28-r23,
+    Muwatta-B28-r24, Muwatta-B28-r25, Muwatta-B28-r26, Muwatta-B28-r27, Muwatta-B28-r29,
+    Muwatta-B28-r3, Muwatta-B28-r30, Muwatta-B28-r33, Muwatta-B28-r34, Muwatta-B28-r37,
+    Muwatta-B28-r38, Muwatta-B28-r39, Muwatta-B28-r4, Muwatta-B28-r40, Muwatta-B28-r41,
+    Muwatta-B28-r42, Muwatta-B28-r44, Muwatta-B28-r45, Muwatta-B28-r46, Muwatta-B28-r47,
+    Muwatta-B28-r48, Muwatta-B28-r49, Muwatta-B28-r50, Muwatta-B28-r51, Muwatta-B28-r52,
+    Muwatta-B28-r53, Muwatta-B28-r54, Muwatta-B28-r55, Muwatta-B28-r56, Muwatta-B28-r57,
+    Muwatta-B28-r8, Muwatta-B28-r9
+
+pub r4_link2 : Muwatta-Link Muwatta-B28-r4 8 [ "نافع", "بن", "جبير", "بن", "مطعم،" ]
+r4_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r4 8 [ "نافع", "بن", "جبير", "بن",
+  "مطعم،" ]) (words_at Muwatta-B28-r4 8 [ "نافع", "بن", "جبير", "بن", "مطعم،" ]) (rfl) }
+
+pub r37_link1 : Muwatta-Link Muwatta-B28-r37 4 [ "يحيى", "بن", "سعيد،" ]
+r37_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r37 4 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B28-r37 4 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r14_link1 :
+  Muwatta-Link Muwatta-B28-r14 5 [ "عبد", "الله", "بن", "أبي", "بكر", "بن", "محمد", "بن", "عمرو",
+    "بن", "حزم،" ]
+r14_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r14 5 [ "عبد", "الله", "بن", "أبي",
+  "بكر", "بن", "محمد", "بن", "عمرو", "بن", "حزم،" ]) (words_at Muwatta-B28-r14 5 [ "عبد", "الله",
+  "بن", "أبي", "بكر", "بن", "محمد", "بن", "عمرو", "بن", "حزم،" ]) (rfl) }
+
+pub r27_link2 :
+  Muwatta-Link Muwatta-B28-r27 7 [ "سعيد", "بن", "المسيب،", "وعن", "سليمان", "بن", "يسار،" ]
+r27_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r27 7 [ "سعيد", "بن", "المسيب،",
+  "وعن", "سليمان", "بن", "يسار،" ]) (words_at Muwatta-B28-r27 7 [ "سعيد", "بن", "المسيب،", "وعن",
+  "سليمان", "بن", "يسار،" ]) (rfl) }
+
+pub r39_link1 : Muwatta-Link Muwatta-B28-r39 5 [ "ابن", "شهاب،" ]
+r39_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r39 5 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r39 5 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r22_link1 : Muwatta-Link Muwatta-B28-r22 5 [ "يحيى", "بن", "سعيد" ]
+r22_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r22 5 [ "يحيى", "بن", "سعيد" ])
+  (words_at Muwatta-B28-r22 5 [ "يحيى", "بن", "سعيد" ]) (rfl) }
+
+pub r34_link2 : Muwatta-Link Muwatta-B28-r34 7 [ "قبيصة", "بن", "ذؤيب،" ]
+r34_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r34 7 [ "قبيصة", "بن", "ذؤيب،" ])
+  (words_at Muwatta-B28-r34 7 [ "قبيصة", "بن", "ذؤيب،" ]) (rfl) }
+
+pub r56_link1 : Muwatta-Link Muwatta-B28-r56 4 [ "يحيى", "بن", "سعيد،" ]
+r56_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r56 4 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B28-r56 4 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r1_link3 : Muwatta-Link Muwatta-B28-r1 13 [ "أبي", "هريرة" ]
+r1_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r1 13 [ "أبي", "هريرة" ]) (words_at
+  Muwatta-B28-r1 13 [ "أبي", "هريرة" ]) (rfl) }
+
+pub r20_link2 : Muwatta-Link Muwatta-B28-r20 8 [ "الأعرج،" ]
+r20_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r20 8 [ "الأعرج،" ]) (words_at
+  Muwatta-B28-r20 8 [ "الأعرج،" ]) (rfl) }
+
+pub r17_link2 : Muwatta-Link Muwatta-B28-r17 10 [ "الزبير", "بن", "عبد", "الرحمن", "بن", "الزبير،" ]
+r17_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r17 10 [ "الزبير", "بن", "عبد",
+  "الرحمن", "بن", "الزبير،" ]) (words_at Muwatta-B28-r17 10 [ "الزبير", "بن", "عبد", "الرحمن", "بن",
+  "الزبير،" ]) (rfl) }
+
+pub r24_link1 : Muwatta-Link Muwatta-B28-r24 5 [ "نافع،" ]
+r24_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r24 5 [ "نافع،" ]) (words_at
+  Muwatta-B28-r24 5 [ "نافع،" ]) (rfl) }
+
+pub r17_link1 : Muwatta-Link Muwatta-B28-r17 5 [ "المسور", "بن", "رفاعة", "القرظي،" ]
+r17_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r17 5 [ "المسور", "بن", "رفاعة",
+  "القرظي،" ]) (words_at Muwatta-B28-r17 5 [ "المسور", "بن", "رفاعة", "القرظي،" ]) (rfl) }
+
+pub r20_link3 : Muwatta-Link Muwatta-B28-r20 10 [ "أبي", "هريرة،" ]
+r20_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r20 10 [ "أبي", "هريرة،" ]) (words_at
+  Muwatta-B28-r20 10 [ "أبي", "هريرة،" ]) (rfl) }
+
+pub r15_link1 : Muwatta-Link Muwatta-B28-r15 4 [ "حميد", "الطويل،" ]
+r15_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r15 4 [ "حميد", "الطويل،" ]) (words_at
+  Muwatta-B28-r15 4 [ "حميد", "الطويل،" ]) (rfl) }
+
+pub r21_link1 : Muwatta-Link Muwatta-B28-r21 4 [ "يحيى", "بن", "سعيد،" ]
+r21_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r21 4 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B28-r21 4 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r25_link3 :
+  Muwatta-Link Muwatta-B28-r25 11 [ "عبد", "الرحمن", "ومجمع", "ابني", "يزيد", "بن", "جارية",
+    "الأنصاري،" ]
+r25_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r25 11 [ "عبد", "الرحمن", "ومجمع",
+  "ابني", "يزيد", "بن", "جارية", "الأنصاري،" ]) (words_at Muwatta-B28-r25 11 [ "عبد", "الرحمن",
+  "ومجمع", "ابني", "يزيد", "بن", "جارية", "الأنصاري،" ]) (rfl) }
+
+pub r3_link1 : Muwatta-Link Muwatta-B28-r3 4 [ "عبد", "الرحمن", "بن", "القاسم،" ]
+r3_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r3 4 [ "عبد", "الرحمن", "بن",
+  "القاسم،" ]) (words_at Muwatta-B28-r3 4 [ "عبد", "الرحمن", "بن", "القاسم،" ]) (rfl) }
+
+pub r9_link2 : Muwatta-Link Muwatta-B28-r9 8 [ "سعيد", "بن", "المسيب" ]
+r9_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r9 8 [ "سعيد", "بن", "المسيب" ])
+  (words_at Muwatta-B28-r9 8 [ "سعيد", "بن", "المسيب" ]) (rfl) }
+
+pub r1_link1 : Muwatta-Link Muwatta-B28-r1 5 [ "محمد", "بن", "يحيى", "بن", "حبان،" ]
+r1_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r1 5 [ "محمد", "بن", "يحيى", "بن",
+  "حبان،" ]) (words_at Muwatta-B28-r1 5 [ "محمد", "بن", "يحيى", "بن", "حبان،" ]) (rfl) }
+
+pub r34_link1 : Muwatta-Link Muwatta-B28-r34 4 [ "ابن", "شهاب،" ]
+r34_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r34 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r34 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r33_link2 :
+  Muwatta-Link Muwatta-B28-r33 8 [ "عبيد", "الله", "بن", "عبد", "الله", "بن", "عتبة", "بن", "مسعود،"
+    ]
+r33_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r33 8 [ "عبيد", "الله", "بن", "عبد",
+  "الله", "بن", "عتبة", "بن", "مسعود،" ]) (words_at Muwatta-B28-r33 8 [ "عبيد", "الله", "بن", "عبد",
+  "الله", "بن", "عتبة", "بن", "مسعود،" ]) (rfl) }
+
+pub r45_link1 : Muwatta-Link Muwatta-B28-r45 4 [ "ابن", "شهاب،" ]
+r45_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r45 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r45 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r50_link2 : Muwatta-Link Muwatta-B28-r50 7 [ "الأعرج،" ]
+r50_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r50 7 [ "الأعرج،" ]) (words_at
+  Muwatta-B28-r50 7 [ "الأعرج،" ]) (rfl) }
+
+pub r48_link1 : Muwatta-Link Muwatta-B28-r48 5 [ "يحيى", "بن", "سعيد" ]
+r48_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r48 5 [ "يحيى", "بن", "سعيد" ])
+  (words_at Muwatta-B28-r48 5 [ "يحيى", "بن", "سعيد" ]) (rfl) }
+
+pub r1_link2 : Muwatta-Link Muwatta-B28-r1 11 [ "الأعرج،" ]
+r1_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r1 11 [ "الأعرج،" ]) (words_at
+  Muwatta-B28-r1 11 [ "الأعرج،" ]) (rfl) }
+
+pub r42_link1 : Muwatta-Link Muwatta-B28-r42 4 [ "ابن", "شهاب،" ]
+r42_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r42 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r42 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r46_link1 : Muwatta-Link Muwatta-B28-r46 4 [ "ابن", "شهاب،" ]
+r46_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r46 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r46 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r12_link2 : Muwatta-Link Muwatta-B28-r12 9 [ "سعيد", "بن", "المسيب،" ]
+r12_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r12 9 [ "سعيد", "بن", "المسيب،" ])
+  (words_at Muwatta-B28-r12 9 [ "سعيد", "بن", "المسيب،" ]) (rfl) }
+
+pub r41_link3 : Muwatta-Link Muwatta-B28-r41 19 [ "أبيهما،" ]
+r41_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r41 19 [ "أبيهما،" ]) (words_at
+  Muwatta-B28-r41 19 [ "أبيهما،" ]) (rfl) }
+
+pub r38_link1 : Muwatta-Link Muwatta-B28-r38 4 [ "إبراهيم", "بن", "أبي", "عبلة،" ]
+r38_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r38 4 [ "إبراهيم", "بن", "أبي",
+  "عبلة،" ]) (words_at Muwatta-B28-r38 4 [ "إبراهيم", "بن", "أبي", "عبلة،" ]) (rfl) }
+
+pub r52_link1 : Muwatta-Link Muwatta-B28-r52 5 [ "زيد", "بن", "أسلم،" ]
+r52_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r52 5 [ "زيد", "بن", "أسلم،" ])
+  (words_at Muwatta-B28-r52 5 [ "زيد", "بن", "أسلم،" ]) (rfl) }
+
+pub r8_link2 : Muwatta-Link Muwatta-B28-r8 10 [ "سهل", "بن", "سعد", "الساعدي" ]
+r8_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r8 10 [ "سهل", "بن", "سعد", "الساعدي"
+  ]) (words_at Muwatta-B28-r8 10 [ "سهل", "بن", "سعد", "الساعدي" ]) (rfl) }
+
+pub r55_link1 : Muwatta-Link Muwatta-B28-r55 4 [ "ربيعة", "بن", "أبي", "عبد", "الرحمن،" ]
+r55_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r55 4 [ "ربيعة", "بن", "أبي", "عبد",
+  "الرحمن،" ]) (words_at Muwatta-B28-r55 4 [ "ربيعة", "بن", "أبي", "عبد", "الرحمن،" ]) (rfl) }
+
+pub r29_link2 : Muwatta-Link Muwatta-B28-r29 8 [ "سعيد", "بن", "المسيب" ]
+r29_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r29 8 [ "سعيد", "بن", "المسيب" ])
+  (words_at Muwatta-B28-r29 8 [ "سعيد", "بن", "المسيب" ]) (rfl) }
+
+pub r4_link3 : Muwatta-Link Muwatta-B28-r4 14 [ "عبد", "الله", "بن", "عباس" ]
+r4_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r4 14 [ "عبد", "الله", "بن", "عباس" ])
+  (words_at Muwatta-B28-r4 14 [ "عبد", "الله", "بن", "عباس" ]) (rfl) }
+
+pub r27_link1 : Muwatta-Link Muwatta-B28-r27 4 [ "ابن", "شهاب،" ]
+r27_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r27 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r27 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r30_link2 : Muwatta-Link Muwatta-B28-r30 8 [ "أبي", "عبد", "الرحمن،" ]
+r30_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r30 8 [ "أبي", "عبد", "الرحمن،" ])
+  (words_at Muwatta-B28-r30 8 [ "أبي", "عبد", "الرحمن،" ]) (rfl) }
+
+pub r49_link1 : Muwatta-Link Muwatta-B28-r49 4 [ "نافع،" ]
+r49_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r49 4 [ "نافع،" ]) (words_at
+  Muwatta-B28-r49 4 [ "نافع،" ]) (rfl) }
+
+pub r3_link2 : Muwatta-Link Muwatta-B28-r3 9 [ "أبيه" ]
+r3_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r3 9 [ "أبيه" ]) (words_at
+  Muwatta-B28-r3 9 [ "أبيه" ]) (rfl) }
+
+pub r50_link3 : Muwatta-Link Muwatta-B28-r50 9 [ "أبي", "هريرة،" ]
+r50_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r50 9 [ "أبي", "هريرة،" ]) (words_at
+  Muwatta-B28-r50 9 [ "أبي", "هريرة،" ]) (rfl) }
+
+pub r30_link1 : Muwatta-Link Muwatta-B28-r30 5 [ "ابن", "شهاب،" ]
+r30_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r30 5 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r30 5 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r56_link2 : Muwatta-Link Muwatta-B28-r56 8 [ "سعيد", "بن", "المسيب" ]
+r56_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r56 8 [ "سعيد", "بن", "المسيب" ])
+  (words_at Muwatta-B28-r56 8 [ "سعيد", "بن", "المسيب" ]) (rfl) }
+
+pub r2_link1 : Muwatta-Link Muwatta-B28-r2 4 [ "نافع،" ]
+r2_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r2 4 [ "نافع،" ]) (words_at
+  Muwatta-B28-r2 4 [ "نافع،" ]) (rfl) }
+
+pub r47_link2 : Muwatta-Link Muwatta-B28-r47 8 [ "أنس", "بن", "مالك،" ]
+r47_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r47 8 [ "أنس", "بن", "مالك،" ])
+  (words_at Muwatta-B28-r47 8 [ "أنس", "بن", "مالك،" ]) (rfl) }
+
+pub r33_link3 : Muwatta-Link Muwatta-B28-r33 18 [ "أبيه،" ]
+r33_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r33 18 [ "أبيه،" ]) (words_at
+  Muwatta-B28-r33 18 [ "أبيه،" ]) (rfl) }
+
+pub r40_link2 : Muwatta-Link Muwatta-B28-r40 8 [ "القاسم", "بن", "محمد" ]
+r40_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r40 8 [ "القاسم", "بن", "محمد" ])
+  (words_at Muwatta-B28-r40 8 [ "القاسم", "بن", "محمد" ]) (rfl) }
+
+pub r33_link1 : Muwatta-Link Muwatta-B28-r33 5 [ "ابن", "شهاب،" ]
+r33_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r33 5 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r33 5 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r54_link1 : Muwatta-Link Muwatta-B28-r54 4 [ "ربيعة", "بن", "أبي", "عبد", "الرحمن،" ]
+r54_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r54 4 [ "ربيعة", "بن", "أبي", "عبد",
+  "الرحمن،" ]) (words_at Muwatta-B28-r54 4 [ "ربيعة", "بن", "أبي", "عبد", "الرحمن،" ]) (rfl) }
+
+pub r51_link1 :
+  Muwatta-Link Muwatta-B28-r51 4 [ "إسحاق", "بن", "عبد", "الله", "بن", "أبي", "طلحة،" ]
+r51_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r51 4 [ "إسحاق", "بن", "عبد", "الله",
+  "بن", "أبي", "طلحة،" ]) (words_at Muwatta-B28-r51 4 [ "إسحاق", "بن", "عبد", "الله", "بن", "أبي",
+  "طلحة،" ]) (rfl) }
+
+pub r38_link2 : Muwatta-Link Muwatta-B28-r38 9 [ "عبد", "الملك", "بن", "مروان" ]
+r38_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r38 9 [ "عبد", "الملك", "بن", "مروان"
+  ]) (words_at Muwatta-B28-r38 9 [ "عبد", "الملك", "بن", "مروان" ]) (rfl) }
+
+pub r9_link1 : Muwatta-Link Muwatta-B28-r9 4 [ "يحيى", "بن", "سعيد،" ]
+r9_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r9 4 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B28-r9 4 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r26_link1 : Muwatta-Link Muwatta-B28-r26 4 [ "أبي", "الزبير", "المكي،" ]
+r26_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r26 4 [ "أبي", "الزبير", "المكي،" ])
+  (words_at Muwatta-B28-r26 4 [ "أبي", "الزبير", "المكي،" ]) (rfl) }
+
+pub r41_link4 : Muwatta-Link Muwatta-B28-r41 21 [ "علي", "بن", "أبي", "طالب", "رضي", "الله", "عنه" ]
+r41_link4 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r41 21 [ "علي", "بن", "أبي", "طالب",
+  "رضي", "الله", "عنه" ]) (words_at Muwatta-B28-r41 21 [ "علي", "بن", "أبي", "طالب", "رضي", "الله",
+  "عنه" ]) (rfl) }
+
+pub r14_link2 :
+  Muwatta-Link Muwatta-B28-r14 17 [ "عبد", "الملك", "بن", "أبي", "بكر", "بن", "عبد", "الرحمن", "بن",
+    "الحارث", "بن", "هشام", "المخزومي،" ]
+r14_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r14 17 [ "عبد", "الملك", "بن", "أبي",
+  "بكر", "بن", "عبد", "الرحمن", "بن", "الحارث", "بن", "هشام", "المخزومي،" ]) (words_at
+  Muwatta-B28-r14 17 [ "عبد", "الملك", "بن", "أبي", "بكر", "بن", "عبد", "الرحمن", "بن", "الحارث",
+  "بن", "هشام", "المخزومي،" ]) (rfl) }
+
+pub r13_link1 : Muwatta-Link Muwatta-B28-r13 4 [ "ابن", "شهاب،" ]
+r13_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r13 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r13 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r14_link3 : Muwatta-Link Muwatta-B28-r14 31 [ "أبيه،" ]
+r14_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r14 31 [ "أبيه،" ]) (words_at
+  Muwatta-B28-r14 31 [ "أبيه،" ]) (rfl) }
+
+pub r44_link1 : Muwatta-Link Muwatta-B28-r44 3 [ "ابن", "شهاب،" ]
+r44_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r44 3 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r44 3 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r21_link2 : Muwatta-Link Muwatta-B28-r21 8 [ "سعيد", "بن", "المسيب،" ]
+r21_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r21 8 [ "سعيد", "بن", "المسيب،" ])
+  (words_at Muwatta-B28-r21 8 [ "سعيد", "بن", "المسيب،" ]) (rfl) }
+
+pub r49_link2 : Muwatta-Link Muwatta-B28-r49 6 [ "عبد", "الله", "بن", "عمر،" ]
+r49_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r49 6 [ "عبد", "الله", "بن", "عمر،" ])
+  (words_at Muwatta-B28-r49 6 [ "عبد", "الله", "بن", "عمر،" ]) (rfl) }
+
+pub r15_link2 : Muwatta-Link Muwatta-B28-r15 7 [ "أنس", "بن", "مالك" ]
+r15_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r15 7 [ "أنس", "بن", "مالك" ])
+  (words_at Muwatta-B28-r15 7 [ "أنس", "بن", "مالك" ]) (rfl) }
+
+pub r24_link2 : Muwatta-Link Muwatta-B28-r24 7 [ "عبد", "الله", "بن", "عمر،" ]
+r24_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r24 7 [ "عبد", "الله", "بن", "عمر،" ])
+  (words_at Muwatta-B28-r24 7 [ "عبد", "الله", "بن", "عمر،" ]) (rfl) }
+
+pub r2_link2 : Muwatta-Link Muwatta-B28-r2 6 [ "عبد", "الله", "بن", "عمر" ]
+r2_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r2 6 [ "عبد", "الله", "بن", "عمر" ])
+  (words_at Muwatta-B28-r2 6 [ "عبد", "الله", "بن", "عمر" ]) (rfl) }
+
+pub r29_link1 : Muwatta-Link Muwatta-B28-r29 4 [ "يحيى", "بن", "سعيد،" ]
+r29_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r29 4 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B28-r29 4 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r18_link2 : Muwatta-Link Muwatta-B28-r18 8 [ "القاسم", "بن", "محمد،" ]
+r18_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r18 8 [ "القاسم", "بن", "محمد،" ])
+  (words_at Muwatta-B28-r18 8 [ "القاسم", "بن", "محمد،" ]) (rfl) }
+
+pub r41_link2 :
+  Muwatta-Link Muwatta-B28-r41 8 [ "عبد", "الله", "والحسن", "ابني", "محمد", "بن", "علي", "بن",
+    "أبي", "طالب،" ]
+r41_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r41 8 [ "عبد", "الله", "والحسن",
+  "ابني", "محمد", "بن", "علي", "بن", "أبي", "طالب،" ]) (words_at Muwatta-B28-r41 8 [ "عبد", "الله",
+  "والحسن", "ابني", "محمد", "بن", "علي", "بن", "أبي", "طالب،" ]) (rfl) }
+
+pub r47_link1 : Muwatta-Link Muwatta-B28-r47 5 [ "حميد", "الطويل،" ]
+r47_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r47 5 [ "حميد", "الطويل،" ]) (words_at
+  Muwatta-B28-r47 5 [ "حميد", "الطويل،" ]) (rfl) }
+
+pub r30_link3 : Muwatta-Link Muwatta-B28-r30 12 [ "زيد", "بن", "ثابت" ]
+r30_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r30 12 [ "زيد", "بن", "ثابت" ])
+  (words_at Muwatta-B28-r30 12 [ "زيد", "بن", "ثابت" ]) (rfl) }
+
+pub r18_link3 : Muwatta-Link Muwatta-B28-r18 12 [ "عائشة" ]
+r18_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r18 12 [ "عائشة" ]) (words_at
+  Muwatta-B28-r18 12 [ "عائشة" ]) (rfl) }
+
+pub r25_link1 : Muwatta-Link Muwatta-B28-r25 4 [ "عبد", "الرحمن", "بن", "القاسم،" ]
+r25_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r25 4 [ "عبد", "الرحمن", "بن",
+  "القاسم،" ]) (words_at Muwatta-B28-r25 4 [ "عبد", "الرحمن", "بن", "القاسم،" ]) (rfl) }
+
+pub r20_link1 : Muwatta-Link Muwatta-B28-r20 5 [ "أبي", "الزناد،" ]
+r20_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r20 5 [ "أبي", "الزناد،" ]) (words_at
+  Muwatta-B28-r20 5 [ "أبي", "الزناد،" ]) (rfl) }
+
+pub r40_link1 : Muwatta-Link Muwatta-B28-r40 4 [ "ابن", "شهاب،", "وبلغه" ]
+r40_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r40 4 [ "ابن", "شهاب،", "وبلغه" ])
+  (words_at Muwatta-B28-r40 4 [ "ابن", "شهاب،", "وبلغه" ]) (rfl) }
+
+pub r50_link1 : Muwatta-Link Muwatta-B28-r50 4 [ "ابن", "شهاب،" ]
+r50_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r50 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r50 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r25_link2 : Muwatta-Link Muwatta-B28-r25 9 [ "أبيه،" ]
+r25_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r25 9 [ "أبيه،" ]) (words_at
+  Muwatta-B28-r25 9 [ "أبيه،" ]) (rfl) }
+
+pub r25_link4 : Muwatta-Link Muwatta-B28-r25 20 [ "خنساء", "بنت", "خدام", "الأنصارية:" ]
+r25_link4 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r25 20 [ "خنساء", "بنت", "خدام",
+  "الأنصارية:" ]) (words_at Muwatta-B28-r25 20 [ "خنساء", "بنت", "خدام", "الأنصارية:" ]) (rfl) }
+
+pub r12_link1 : Muwatta-Link Muwatta-B28-r12 5 [ "يحيى", "بن", "سعيد،" ]
+r12_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r12 5 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B28-r12 5 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r23_link1 : Muwatta-Link Muwatta-B28-r23 4 [ "غير", "واحد،" ]
+r23_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r23 4 [ "غير", "واحد،" ]) (words_at
+  Muwatta-B28-r23 4 [ "غير", "واحد،" ]) (rfl) }
+
+pub r57_link1 : Muwatta-Link Muwatta-B28-r57 4 [ "ابن", "شهاب،" ]
+r57_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r57 4 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r57 4 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r10_link1 : Muwatta-Link Muwatta-B28-r10 4 [ "نافع،" ]
+r10_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r10 4 [ "نافع،" ]) (words_at
+  Muwatta-B28-r10 4 [ "نافع،" ]) (rfl) }
+
+pub r42_link2 : Muwatta-Link Muwatta-B28-r42 7 [ "عروة", "بن", "الزبير" ]
+r42_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r42 7 [ "عروة", "بن", "الزبير" ])
+  (words_at Muwatta-B28-r42 7 [ "عروة", "بن", "الزبير" ]) (rfl) }
+
+pub r57_link2 : Muwatta-Link Muwatta-B28-r57 7 [ "رافع", "بن", "خديج،" ]
+r57_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r57 7 [ "رافع", "بن", "خديج،" ])
+  (words_at Muwatta-B28-r57 7 [ "رافع", "بن", "خديج،" ]) (rfl) }
+
+pub r18_link1 : Muwatta-Link Muwatta-B28-r18 4 [ "يحيى", "بن", "سعيد،" ]
+r18_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r18 4 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B28-r18 4 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r41_link1 : Muwatta-Link Muwatta-B28-r41 5 [ "ابن", "شهاب،" ]
+r41_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r41 5 [ "ابن", "شهاب،" ]) (words_at
+  Muwatta-B28-r41 5 [ "ابن", "شهاب،" ]) (rfl) }
+
+pub r53_link1 : Muwatta-Link Muwatta-B28-r53 4 [ "أبي", "الزبير", "المكي،" ]
+r53_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r53 4 [ "أبي", "الزبير", "المكي،" ])
+  (words_at Muwatta-B28-r53 4 [ "أبي", "الزبير", "المكي،" ]) (rfl) }
+
+pub r4_link1 : Muwatta-Link Muwatta-B28-r4 3 [ "عبد", "الله", "بن", "الفضل،" ]
+r4_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r4 3 [ "عبد", "الله", "بن", "الفضل،"
+  ]) (words_at Muwatta-B28-r4 3 [ "عبد", "الله", "بن", "الفضل،" ]) (rfl) }
+
+pub r8_link1 : Muwatta-Link Muwatta-B28-r8 5 [ "أبي", "حازم", "بن", "دينار،" ]
+r8_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r8 5 [ "أبي", "حازم", "بن", "دينار،"
+  ]) (words_at Muwatta-B28-r8 5 [ "أبي", "حازم", "بن", "دينار،" ]) (rfl) }
+
+pub r39_link2 : Muwatta-Link Muwatta-B28-r39 8 [ "سعيد", "بن", "المسيب" ]
+r39_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B28-r39 8 [ "سعيد", "بن", "المسيب" ])
+  (words_at Muwatta-B28-r39 8 [ "سعيد", "بن", "المسيب" ]) (rfl) }

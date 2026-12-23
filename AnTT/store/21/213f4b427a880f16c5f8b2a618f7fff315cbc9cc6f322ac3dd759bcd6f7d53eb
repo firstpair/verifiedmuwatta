@@ -1,0 +1,34 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedMuwatta.Text.B61 use Muwatta-B61-r1, units, r1_text as r1_text′, Muwatta-B61-count
+    as Muwatta-B61-count′
+
+pub r1_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "حدثني", "مالك،",
+       "عن", "ابن", "شهاب،",
+       "عن", "محمد", "بن",
+       "جبير", "بن", "مطعم،",
+       "أن", "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "\"", "لي",
+       "خمسة", "أسماء:",
+       "أنا", "محمد،",
+       "وأنا", "أحمد،",
+       "وأنا", "الماحي،",
+       "الذي", "يمحو",
+       "الله", "بي",
+       "الكفر،", "وأنا",
+       "الحاشر", "الذي",
+       "يحشر", "الناس",
+       "على", "قدمي،",
+       "وأنا", "العاقب", "\"" ])
+r1_text = r1_text′
+
+pub Muwatta-B61-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 1
+Muwatta-B61-count = Muwatta-B61-count′

@@ -1,0 +1,25 @@
+-- Library instances this batch passes by name, declared so that AnTT finds them.
+
+from ml.Base.Classes use Membership-mem
+from ml.Base.Notation use Membership
+from ml.Init.Core use LawfulBEq, inst_lawful_b_eq_string
+from ml.Init.Data.List.Basic use List-inst_membership
+from ml.Init.Prelude use BEq, DecidableEq, List, String, inst_b_eq_of_decidable_eq,
+    inst_decidable_eq_string
+
+instance abbrev pub string-eq : DecidableEq {0} String
+string-eq = inst_decidable_eq_string
+
+instance abbrev pub string-beq : BEq {0} String
+string-beq = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄
+
+instance abbrev pub string-lawful : LawfulBEq {0} String ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄
+string-lawful = inst_lawful_b_eq_string
+
+instance abbrev pub word-in-list : Membership {0, 0} String (List {0} String)
+word-in-list = List-inst_membership {0} {α = String}
+
+-- x ∈ xs, for a word and a list of words.
+infix 30 ◌∈◌
+abbrev pub ◌∈◌ : String → List {0} String → Type 0
+x ∈ xs = Membership-mem {0, 0} {α = String} {γ = List {0} String} ⦃i = word-in-list⦄ xs x

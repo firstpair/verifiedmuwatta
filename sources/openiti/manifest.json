@@ -1,0 +1,68 @@
+{
+ "retrieved": "2026-12-22 (America/Los_Angeles)",
+ "corpus": "OpenITI: a Machine-Readable Corpus of Islamicate Texts",
+ "attribution": "Nigst, Romanov, Savant, Seydi, Verkinderen and others. OpenITI, release 2025.1.9. doi:10.5281/zenodo.17767721",
+ "license": "CC BY-NC-SA 4.0, as stated on the Zenodo record of release 2025.1.9. The GitHub repository carries no licence file of its own.",
+ "license_effect": "Non-commercial and share-alike. Anything derived from these files, the parsed reports and the Lean text modules included, carries the same terms and the attribution. Keep it apart from the Quran witnesses, which have different terms.",
+ "terms_url": "https://zenodo.org/records/17767721",
+ "repository": "https://github.com/OpenITI/0200AH",
+ "revision": "2ed08acc15faa3f8211023528b4d9732b4483db3",
+ "not_checked": [
+  "Whether these files at the pinned Git revision are byte-identical to those inside the Zenodo release archive (5.9 GB, not downloaded).",
+  "The transcription against the page scans."
+ ],
+ "witnesses": [
+  {
+   "id": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+   "work": "al-Muwatta, Malik ibn Anas (d. 179 AH / 795 CE)",
+   "language": "ar",
+   "transmission": "Yahya ibn Yahya al-Laythi",
+   "printed_edition": "http://www.worldcat.org/oclc/1103834751",
+   "scan": "https://archive.org/details/waq5776_906/mode/2up",
+   "note": "Working witness. Two volumes, per-book numbering, printed page numbers kept. No vowel marks.",
+   "file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed",
+   "sha256": "1402840d20bf094e127d75450d0e77df82ca2f056c9c426300f6758a3ca1d3fb",
+   "metadata_file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.yml",
+   "import": "curl -sSf -A quran-reader/0.1 'https://raw.githubusercontent.com/OpenITI/0200AH/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed' -o 'sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed'"
+  },
+  {
+   "id": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+   "work": "al-Muwatta, Malik ibn Anas (d. 179 AH / 795 CE)",
+   "language": "ar",
+   "transmission": "Yahya ibn Yahya al-Laythi",
+   "printed_edition": "http://www.worldcat.org/oclc/1006303916",
+   "scan": "https://archive.org/details/Muata3Zayid/mode/1up",
+   "note": "Marked by OpenITI as its primary version. Eight volumes with editorial footnote marks in the text and no page numbers. Kept for comparison.",
+   "file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed",
+   "sha256": "1304b951c657f5f69b66051fd9d60be0faafed9d47a9c49da650c7ae629ca34b",
+   "metadata_file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.yml",
+   "import": "curl -sSf -A quran-reader/0.1 'https://raw.githubusercontent.com/OpenITI/0200AH/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed' -o 'sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed'"
+  },
+  {
+   "id": "openiti-0179MalikIbnAnas.Muwatta.Shamela0008140-ara1",
+   "work": "al-Muwatta, Malik ibn Anas (d. 179 AH / 795 CE)",
+   "language": "ar",
+   "transmission": "Abu Mus'ab al-Zuhri",
+   "printed_edition": "http://www.worldcat.org/oclc/235998709",
+   "scan": "https://www.almeshkat.net/book/6951",
+   "note": "Another transmission. Not parsed yet.",
+   "file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0008140-ara1.completed",
+   "sha256": "6a2eeea73fcaaff727c9aba1c888805f8b8074f8ea998f269bfed2684bf47a9a",
+   "metadata_file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0008140-ara1.yml",
+   "import": "curl -sSf -A quran-reader/0.1 'https://raw.githubusercontent.com/OpenITI/0200AH/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0008140-ara1.completed' -o 'sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0008140-ara1.completed'"
+  },
+  {
+   "id": "openiti-0179MalikIbnAnas.Muwatta.Shamela0016050-ara1",
+   "work": "al-Muwatta, Malik ibn Anas (d. 179 AH / 795 CE)",
+   "language": "ar",
+   "transmission": "Muhammad ibn al-Hasan al-Shaybani",
+   "printed_edition": "http://www.worldcat.org/oclc/4771133648",
+   "scan": null,
+   "note": "Another transmission. OpenITI notes missing and reordered numbers. Not parsed yet.",
+   "file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0016050-ara1.completed",
+   "sha256": "db80edfb8b6b67809f1f574953adad06a0c3824aecd40d190244bdf644aec9f6",
+   "metadata_file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0016050-ara1.yml",
+   "import": "curl -sSf -A quran-reader/0.1 'https://raw.githubusercontent.com/OpenITI/0200AH/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0016050-ara1.completed' -o 'sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0016050-ara1.completed'"
+  }
+ ]
+}

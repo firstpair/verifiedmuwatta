@@ -1,0 +1,39 @@
+from ml.Base.Data use Bool, false, suc, zero, ℕ, ℕ_coded
+from ml.Base.Explicit use Eqᵖ, ¬ᵖ_intro, Π_coded', ≡ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Nat use Nat-shift_right
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El
+from ml.Init.Data.Nat.Bitwise.Basic use Nat-HasNotBitᵖ, Nat-bitwise, Nat-land
+from ml.Init.Prelude use List, List-Below, List-cons-con, List-ctor_idx, List-nil-con, Nat-ne_of_beq-eq_false, Option, Option-coded, Option-none-con, Option-some-con, PProd, PUnit-unit
+
+pub List-get?internal-sparse_cases_on_1-aux1 {ℓu_1 ℓu} : (α : Type ℓu) → El (Nat-HasNotBitᵖ 2 (List-ctor_idx {ℓu}
+    {α = α} List-nil-con))
+unfolding Nat-bitwise
+List-get?internal-sparse_cases_on_1-aux1 α = ¬ᵖ_intro (Eqᵖ {0} ℕ (Nat-land 1 (Nat-shift_right 2 0)) 1) (λ x. Nat-ne_of_beq-eq_false
+  (Nat-land 1 (Nat-shift_right 2 0)) 1 (Eq-refl {0} {α = Bool} false) (≡ᵖ_elim {0} ℕ ℕ_coded (Nat-land
+  1 (Nat-shift_right 2 0)) 1 x))
+
+abbrev pub List-get?internal-sparse_cases_on_1 {ℓu_1 ℓu} : {α : Type ℓu} {motive : List {ℓu} α → Type ℓu_1}
+    (t : List {ℓu} α) (cons' : (head : α) → (tail : List {ℓu} α) → motive (List-cons-con head tail))
+    (else : El (Nat-HasNotBitᵖ 2 (List-ctor_idx {ℓu} {α = α} t)) → motive t) → motive t
+List-get?internal-sparse_cases_on_1 {α} {motive} t cons' else = (elim t as (λ t1. (El (Nat-HasNotBitᵖ 2 (List-ctor_idx {ℓu}
+  {α = α} t1)) → motive t1) → motive t1) [ List-nil-con ↦ λ else1. else1 (List-get?internal-sparse_cases_on_1-aux1 {ℓu_1, ℓu}
+  α) | List-cons-con head tail ↦ λ _. cons' head tail ]) else
+
+abbrev pub List-get?internal {ℓu_1} : {α : Type ℓu_1} ⦃cα : Coded {ℓu_1} α⦄ (as' : List {ℓu_1} α)
+    (i : ℕ) → Option {ℓu_1} α
+List-get?internal {α} ⦃cα⦄ as' i =
+  let s1 = Option {ℓu_1} α in
+  let s2 = ℕ → s1 in
+  let s3 = Π_coded' {0, ℓu_1} ℕ (λ _. s1) ℕ_coded (λ _. Option-coded {ℓu_1} {α = α} ⦃cα = cα⦄) in
+  (elim as' as (λ t. PProd {ℓu_1, ℓu_1} s2 (List-Below {ℓu_1, ℓu_1} {α = α} {motive = λ _. s2} ⦃cmotive = λ _. s3⦄
+  t)) [ List-nil-con ↦ record { fst = λ x. List-get?internal-sparse_cases_on_1 {ℓu_1, ℓu_1} {α = α} {motive = λ as'1. List-Below {ℓu_1, ℓu_1}
+  {α = α} {motive = λ _. s2} ⦃cmotive = λ _. s3⦄ as'1 → s1} List-nil-con (λ head tail. elim x as (λ _. List-Below {ℓu_1, ℓu_1}
+  {α = α} {motive = λ _. s2} ⦃cmotive = λ _. s3⦄ (List-cons-con head tail) → s1) [ zero ↦ λ _. Option-some-con
+  head | suc x1 ↦ λ x2. x2.fst x1 ]) (λ _ _. Option-none-con) (PUnit-unit {ℓu_1}); snd = PUnit-unit {ℓu_1} }
+  | List-cons-con head (tail → tail_ih) ↦ record { fst = λ x. List-get?internal-sparse_cases_on_1 {ℓu_1, ℓu_1}
+  {α = α} {motive = λ as'1. List-Below {ℓu_1, ℓu_1} {α = α} {motive = λ _. s2} ⦃cmotive = λ _. s3⦄
+  as'1 → s1} (List-cons-con head tail) (λ head1 tail1. elim x as (λ _. List-Below {ℓu_1, ℓu_1} {α = α}
+  {motive = λ _. s2} ⦃cmotive = λ _. s3⦄ (List-cons-con head1 tail1) → s1) [ zero ↦ λ _. Option-some-con
+  head1 | suc x1 ↦ λ x2. x2.fst x1 ]) (λ _ _. Option-none-con) tail_ih; snd = tail_ih } ]).fst i

@@ -1,0 +1,86 @@
+from ml.Base.Cases use by_cases, void
+from ml.Base.Data use false, true
+from ml.Base.Explicit use Eqᵖ, Falseᵖ, Notᵖ, Trueᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ∨ᵖ_elim, ∨ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use rfl
+from ml.Base.Primitives use Or-inl, Or-inr
+from ml.Base.Prop use El, Ω
+from ml.Init.Prelude use Bool-Reflects, Bool-cases_on, Decidable, Decidable-is_false, Decidable-is_true, id, ite
+from std.Logic use ◌∨₁◌
+from std.Path use ◌≡◌
+
+abbrev pub decidable_of_decidable_of_iff-match_1 : (p : Ω) → (motive : Decidable p → Ω) → (dp : Decidable
+    p) → (h_1 : (hp : El p) → El (motive (record { decide = true; reflects_decide = record { out = hp } }))) →
+    (h_2 : (hp : El p → ⊥) → El (motive (record { decide = false; reflects_decide = record { out = ¬ᵖ_intro
+    p hp } }))) → El (motive dp)
+decidable_of_decidable_of_iff-match_1 = λ p. λ motive. λ dp. λ h_1. λ h_2. Bool-cases_on {0} {motive = λ x. (reflects_decide : Bool-Reflects
+  x p) → El (motive (record { decide = x; reflects_decide = reflects_decide }))} dp.decide (λ reflects_decide. h_2
+  (¬ᵖ_elim p reflects_decide.out)) (λ reflects_decide. h_1 reflects_decide.out) dp.reflects_decide
+
+abbrev pub ite-eq_left {ℓu} : (c : Ω) → (h : Decidable c) → (hc : El c) → (α : Type ℓu) → (cα : Coded {ℓu}
+    α) → (t : α) → (e : α) →
+    let s1 : α = ite {ℓu} {α = α} c ⦃h = h⦄ t e in
+    ◌≡◌ {ℓu} {A = α} s1 t
+ite-eq_left = λ c. λ h. λ hc. λ α. λ cα. λ t. λ e.
+  let s1 : α = ite {ℓu} {α = α} c ⦃h = h⦄ t e in
+  ≡ᵖ_elim {ℓu} α cα s1 t (decidable_of_decidable_of_iff-match_1 c (λ h1. Eqᵖ {ℓu} α (ite {ℓu} {α = α}
+  c ⦃h = h1⦄ t e) t) h (λ reflects_decide.
+  let s2 : α = ite {ℓu} {α = α} c ⦃h = Decidable-is_true {p = c} reflects_decide⦄ t e in
+  ≡ᵖ_intro {ℓu} α s2 s2 (rfl {ℓu} {α = α} {a = s2})) (λ hnc. void {0} (El (Eqᵖ {ℓu} α (ite {ℓu}
+  {α = α} c ⦃h = record { decide = false; reflects_decide = record { out = ¬ᵖ_intro c hnc } }⦄ t e) t))
+  (hnc hc)))
+
+pub record PSigma {ℓu ℓv} {α : Type ℓu} (β : α → Type ℓv) : Type (ℓu ⊔ ℓv) where
+  pub fst : α
+  pub snd : β fst
+
+abbrev pub PSigma-rec {ℓu_1 ℓu ℓv} : {α : Type ℓu} {β : α → Type ℓv} {motive : PSigma {ℓu, ℓv}
+    {α = α} β → Type ℓu_1} (mk : (fst : α) → (snd : β fst) → motive (record { fst = fst; snd = snd }))
+    (t : PSigma {ℓu, ℓv} {α = α} β) → motive t
+PSigma-rec {α} {β} {motive} mk t = mk t.fst t.snd
+
+abbrev pub PSigma-cases_on {ℓu_1 ℓu ℓv} : {α : Type ℓu} {β : α → Type ℓv} {motive : PSigma {ℓu, ℓv}
+    {α = α} β → Type ℓu_1} (t : PSigma {ℓu, ℓv} {α = α} β) (mk : (fst : α) → (snd : β fst) →
+    motive (record { fst = fst; snd = snd })) → motive t
+PSigma-cases_on {α} {β} {motive} t mk = PSigma-rec {ℓu_1, ℓu, ℓv} {α = α} {β = β} {motive = motive}
+  (λ fst snd. mk fst snd) t
+
+abbrev pub Decidable-em : (p : Ω) →
+    let s1 = El p → ⊥ in
+    let s2 = ◌∨₁◌ {0, 0} (El p) s1 in
+    (i1 : Decidable p) → s2
+Decidable-em = λ p.
+  let s1 = El p → ⊥ in
+  let s2 = ◌∨₁◌ {0, 0} (El p) s1 in
+  λ i1. by_cases {0, 0} (El p) (λ x _ _. x) s2 (λ x. ∨ᵖ_elim {0, 0} p (Notᵖ p) (El p) s1 (λ x1. x1) (¬ᵖ_elim
+  p) (∨ᵖ_intro {0, 0} p (Notᵖ p) (El p) (El (Notᵖ p)) (λ x1. x1) (λ x1. x1) (Or-inl {a = p} {b = Notᵖ
+  p} x))) (λ x. ∨ᵖ_elim {0, 0} p (Notᵖ p) (El p) s1 (λ x1. x1) (¬ᵖ_elim p) (∨ᵖ_intro {0, 0} p (Notᵖ
+  p) (El p) (El (Notᵖ p)) (λ x1. x1) (λ x1. x1) (Or-inr {a = p} {b = Notᵖ p} (¬ᵖ_intro p x))))
+
+abbrev pub InvImageᵖ {ℓu ℓv} : {α : Type ℓu} {β : Type ℓv} (r : β → β → Ω) (f : α → β) (a a' : α) →
+    Ω
+InvImageᵖ {α} {β} r f a a' = r (f a) (f a')
+
+pub record InvImage {ℓu ℓv} {α : Type ℓu} {β : Type ℓv} (r : β → β → Ω) (f : α → β) (a a' : α) : Type 0 where
+  pub out : El (InvImageᵖ {ℓu, ℓv} {α = α} {β = β} r f a a')
+
+abbrev pub inst_decidable_true : Decidable Trueᵖ
+inst_decidable_true = Decidable-is_true {p = Trueᵖ} ⊤ᵖ_intro
+
+abbrev pub not_false : ⊥ → ⊥
+not_false = id {0} {α = ⊥}
+
+abbrev pub inst_decidable_false : Decidable Falseᵖ
+inst_decidable_false = Decidable-is_false {p = Falseᵖ} (λ a. not_false (⊥ᵖ_elim a))
+
+abbrev pub ite-eq_right {ℓu} : (c : Ω) → (h : Decidable c) → (hnc : El c → ⊥) → (α : Type ℓu) →
+    (cα : Coded {ℓu} α) → (t : α) → (e : α) →
+    let s1 : α = ite {ℓu} {α = α} c ⦃h = h⦄ t e in
+    ◌≡◌ {ℓu} {A = α} s1 e
+ite-eq_right = λ c. λ h. λ hnc. λ α. λ cα. λ t. λ e.
+  let s1 : α = ite {ℓu} {α = α} c ⦃h = h⦄ t e in
+  ≡ᵖ_elim {ℓu} α cα s1 e (decidable_of_decidable_of_iff-match_1 c (λ h1. Eqᵖ {ℓu} α (ite {ℓu} {α = α}
+  c ⦃h = h1⦄ t e) e) h (λ hc. void {0} (El (Eqᵖ {ℓu} α (ite {ℓu} {α = α} c ⦃h = record { decide = true;
+  reflects_decide = record { out = hc } }⦄ t e) e)) (hnc hc)) (λ reflects_decide.
+  let s2 : α = ite {ℓu} {α = α} c ⦃h = Decidable-is_false {p = c} reflects_decide⦄ t e in
+  ≡ᵖ_intro {ℓu} α s2 s2 (rfl {ℓu} {α = α} {a = s2})))

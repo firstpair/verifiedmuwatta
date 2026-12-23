@@ -1,0 +1,695 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B16 use Muwatta-B16-r1, Muwatta-B16-r10, Muwatta-B16-r11,
+    Muwatta-B16-r12, Muwatta-B16-r13, Muwatta-B16-r14, Muwatta-B16-r15, Muwatta-B16-r17,
+    Muwatta-B16-r18, Muwatta-B16-r19, Muwatta-B16-r2, Muwatta-B16-r20, Muwatta-B16-r21,
+    Muwatta-B16-r22, Muwatta-B16-r23, Muwatta-B16-r25, Muwatta-B16-r26, Muwatta-B16-r28,
+    Muwatta-B16-r3, Muwatta-B16-r30, Muwatta-B16-r31, Muwatta-B16-r32, Muwatta-B16-r33,
+    Muwatta-B16-r35, Muwatta-B16-r36, Muwatta-B16-r37, Muwatta-B16-r38, Muwatta-B16-r39,
+    Muwatta-B16-r41, Muwatta-B16-r42, Muwatta-B16-r43, Muwatta-B16-r44, Muwatta-B16-r46,
+    Muwatta-B16-r47, Muwatta-B16-r48, Muwatta-B16-r49, Muwatta-B16-r5, Muwatta-B16-r50,
+    Muwatta-B16-r51, Muwatta-B16-r52, Muwatta-B16-r53, Muwatta-B16-r54, Muwatta-B16-r55,
+    Muwatta-B16-r56, Muwatta-B16-r6, Muwatta-B16-r7, Muwatta-B16-r8, Muwatta-B16-r9
+
+pub r5_link1 : Muwatta-Link Muwatta-B16-r5 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ]
+r5_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r5 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r38_link1 : Muwatta-Link Muwatta-B16-r38 5 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r38_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r38 5 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r52_link1 : Muwatta-Link Muwatta-B16-r52 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ]
+r52_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r52 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r42_link1 : Muwatta-Link Muwatta-B16-r42 4 [ "\u{631}\u{628}\u{64a}\u{639}\u{629}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ]
+r42_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r42 4 [ "\u{631}\u{628}\u{64a}\u{639}\u{629}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r46_link1 : Muwatta-Link Muwatta-B16-r46 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ]
+r46_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r46 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r13_link2 : Muwatta-Link Muwatta-B16-r13 10 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}" ]
+r13_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r13 10 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r1_link2 : Muwatta-Link Muwatta-B16-r1 9 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r1_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r1 9 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r12_link2 : Muwatta-Link Muwatta-B16-r12 9 [ "\u{623}\u{633}\u{645}\u{627}\u{621}", "\u{628}\u{646}\u{62a}", "\u{623}\u{628}\u{64a}",
+       "\u{628}\u{643}\u{631}" ]
+r12_link2 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r12 9 [ "\u{623}\u{633}\u{645}\u{627}\u{621}", "\u{628}\u{646}\u{62a}", "\u{623}\u{628}\u{64a}",
+       "\u{628}\u{643}\u{631}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r48_link1 : Muwatta-Link Muwatta-B16-r48 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ]
+r48_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r48 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r11_link1 : Muwatta-Link Muwatta-B16-r11 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r11_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r11 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r19_link1 : Muwatta-Link Muwatta-B16-r19 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ]
+r19_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r19 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r50_link2 : Muwatta-Link Muwatta-B16-r50 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ]
+r50_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r50 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r53_link2 : Muwatta-Link Muwatta-B16-r53 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ]
+r53_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r53 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r54_link2 : Muwatta-Link Muwatta-B16-r54 11 [ "\u{645}\u{639}\u{628}\u{62f}", "\u{628}\u{646}", "\u{643}\u{639}\u{628}", "\u{628}\u{646}",
+       "\u{645}\u{627}\u{644}\u{643}\u{60c}" ]
+r54_link2 =
+  let s1 = List {0} String in
+  let s4 : s1 = words_at Muwatta-B16-r54 11 [ "\u{645}\u{639}\u{628}\u{62f}", "\u{628}\u{646}", "\u{643}\u{639}\u{628}", "\u{628}\u{646}",
+       "\u{645}\u{627}\u{644}\u{643}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s4 s4 (rfl {0} {α = s1} {a = s4}) }
+
+pub r33_link2 : Muwatta-Link Muwatta-B16-r33 9 [ "\u{648}\u{627}\u{642}\u{62f}", "\u{628}\u{646}", "\u{639}\u{645}\u{631}\u{648}",
+       "\u{628}\u{646}", "\u{633}\u{639}\u{62f}", "\u{628}\u{646}",
+       "\u{645}\u{639}\u{627}\u{630}\u{60c}" ]
+r33_link2 =
+  let s1 = List {0} String in
+  let s4 : s1 = words_at Muwatta-B16-r33 9 [ "\u{648}\u{627}\u{642}\u{62f}", "\u{628}\u{646}", "\u{639}\u{645}\u{631}\u{648}",
+       "\u{628}\u{646}", "\u{633}\u{639}\u{62f}", "\u{628}\u{646}",
+       "\u{645}\u{639}\u{627}\u{630}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s4 s4 (rfl {0} {α = s1} {a = s4}) }
+
+pub r46_link2 : Muwatta-Link Muwatta-B16-r46 9 [ "\u{639}\u{628}\u{627}\u{62f}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{632}\u{628}\u{64a}\u{631}\u{60c}" ]
+r46_link2 =
+  let s1 = List {0} String in
+  let s6 : s1 = words_at Muwatta-B16-r46 9 [ "\u{639}\u{628}\u{627}\u{62f}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{632}\u{628}\u{64a}\u{631}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s6 s6 (rfl {0} {α = s1} {a = s6}) }
+
+pub r1_link1 : Muwatta-Link Muwatta-B16-r1 5 [ "\u{62c}\u{639}\u{641}\u{631}", "\u{628}\u{646}", "\u{645}\u{62d}\u{645}\u{62f}\u{60c}" ]
+r1_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r1 5 [ "\u{62c}\u{639}\u{641}\u{631}", "\u{628}\u{646}", "\u{645}\u{62d}\u{645}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r9_link2 : Muwatta-Link Muwatta-B16-r9 8 [ "\u{631}\u{628}\u{64a}\u{639}\u{629}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{647}\u{62f}\u{64a}\u{631}" ]
+r9_link2 =
+  let s1 = List {0} String in
+  let s5 : s1 = words_at Muwatta-B16-r9 8 [ "\u{631}\u{628}\u{64a}\u{639}\u{629}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{647}\u{62f}\u{64a}\u{631}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s5 s5 (rfl {0} {α = s1} {a = s5}) }
+
+pub r3_link1 : Muwatta-Link Muwatta-B16-r3 4 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{623}\u{628}\u{64a}", "\u{628}\u{643}\u{631}\u{60c}" ]
+r3_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r3 4 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{623}\u{628}\u{64a}", "\u{628}\u{643}\u{631}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r51_link3 : Muwatta-Link Muwatta-B16-r51 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r51_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r51 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r2_link3 : Muwatta-Link Muwatta-B16-r2 14 [ "\u{623}\u{645}", "\u{639}\u{637}\u{64a}\u{629}",
+       "\u{627}\u{644}\u{623}\u{646}\u{635}\u{627}\u{631}\u{64a}\u{629}" ]
+r2_link3 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r2 14 [ "\u{623}\u{645}", "\u{639}\u{637}\u{64a}\u{629}",
+       "\u{627}\u{644}\u{623}\u{646}\u{635}\u{627}\u{631}\u{64a}\u{629}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r15_link1 : Muwatta-Link Muwatta-B16-r15 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r15_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r15 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r21_link1 : Muwatta-Link Muwatta-B16-r21 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ]
+r21_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r21 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r17_link1 : Muwatta-Link Muwatta-B16-r17 5 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{633}\u{639}\u{64a}\u{62f}",
+       "\u{627}\u{644}\u{645}\u{642}\u{628}\u{631}\u{64a}\u{60c}" ]
+r17_link1 =
+  let s1 = List {0} String in
+  let s5 : s1 = words_at Muwatta-B16-r17 5 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{633}\u{639}\u{64a}\u{62f}",
+       "\u{627}\u{644}\u{645}\u{642}\u{628}\u{631}\u{64a}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s5 s5 (rfl {0} {α = s1} {a = s5}) }
+
+pub r39_link3 : Muwatta-Link Muwatta-B16-r39 15 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{646}\u{636}\u{631}",
+       "\u{627}\u{644}\u{633}\u{644}\u{645}\u{64a}" ]
+r39_link3 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r39 15 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{646}\u{636}\u{631}",
+       "\u{627}\u{644}\u{633}\u{644}\u{645}\u{64a}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r5_link3 : Muwatta-Link Muwatta-B16-r5 11 [ "\u{639}\u{627}\u{626}\u{634}\u{629}" ]
+r5_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r5 11 [ "\u{639}\u{627}\u{626}\u{634}\u{629}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r17_link2 : Muwatta-Link Muwatta-B16-r17 11 [ "\u{623}\u{628}\u{64a}\u{647}" ]
+r17_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r17 11 [ "\u{623}\u{628}\u{64a}\u{647}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r54_link3 : Muwatta-Link Muwatta-B16-r54 17 [ "\u{623}\u{628}\u{64a}", "\u{642}\u{62a}\u{627}\u{62f}\u{629}", "\u{628}\u{646}",
+       "\u{631}\u{628}\u{639}\u{64a}" ]
+r54_link3 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r54 17 [ "\u{623}\u{628}\u{64a}", "\u{642}\u{62a}\u{627}\u{62f}\u{629}", "\u{628}\u{646}",
+       "\u{631}\u{628}\u{639}\u{64a}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r22_link1 : Muwatta-Link Muwatta-B16-r22 5 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{646}\u{636}\u{631}" ]
+r22_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r22 5 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{646}\u{636}\u{631}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r36_link1 : Muwatta-Link Muwatta-B16-r36 5 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{62c}\u{627}\u{628}\u{631}", "\u{628}\u{646}", "\u{639}\u{62a}\u{64a}\u{643}\u{60c}" ]
+r36_link1 =
+  let s1 = List {0} String in
+  let s6 : s1 = words_at Muwatta-B16-r36 5 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{62c}\u{627}\u{628}\u{631}", "\u{628}\u{646}", "\u{639}\u{62a}\u{64a}\u{643}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s6 s6 (rfl {0} {α = s1} {a = s6}) }
+
+pub r56_link1 : Muwatta-Link Muwatta-B16-r56 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ]
+r56_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r56 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r14_link1 : Muwatta-Link Muwatta-B16-r14 5 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r14_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r14 5 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r39_link1 : Muwatta-Link Muwatta-B16-r39 4 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{628}\u{643}\u{631}", "\u{628}\u{646}", "\u{639}\u{645}\u{631}\u{648}",
+       "\u{628}\u{646}", "\u{62d}\u{632}\u{645}\u{60c}" ]
+r39_link1 =
+  let s1 = List {0} String in
+  let s5 : s1 = words_at Muwatta-B16-r39 4 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{628}\u{643}\u{631}", "\u{628}\u{646}", "\u{639}\u{645}\u{631}\u{648}",
+       "\u{628}\u{646}", "\u{62d}\u{632}\u{645}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s5 s5 (rfl {0} {α = s1} {a = s5}) }
+
+pub r43_link1 : Muwatta-Link Muwatta-B16-r43 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ]
+r43_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r43 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r7_link2 : Muwatta-Link Muwatta-B16-r7 7 [ "\u{62d}\u{645}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}", "\u{628}\u{646}",
+       "\u{639}\u{648}\u{641}\u{60c}" ]
+r7_link2 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r7 7 [ "\u{62d}\u{645}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}", "\u{628}\u{646}",
+       "\u{639}\u{648}\u{641}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r37_link1 : Muwatta-Link Muwatta-B16-r37 4 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{623}\u{628}\u{64a}", "\u{628}\u{643}\u{631}\u{60c}" ]
+r37_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r37 4 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{623}\u{628}\u{64a}", "\u{628}\u{643}\u{631}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r39_link2 : Muwatta-Link Muwatta-B16-r39 13 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r39_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r39 13 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r48_link3 : Muwatta-Link Muwatta-B16-r48 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}" ]
+r48_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r48 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r8_link1 : Muwatta-Link Muwatta-B16-r8 5 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r8_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r8 5 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r52_link3 : Muwatta-Link Muwatta-B16-r52 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r52_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r52 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r37_link2 : Muwatta-Link Muwatta-B16-r37 10 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r37_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r37 10 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r18_link1 : Muwatta-Link Muwatta-B16-r18 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}" ]
+r18_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r18 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r41_link1 : Muwatta-Link Muwatta-B16-r41 5 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{642}\u{627}\u{633}\u{645}", "\u{628}\u{646}",
+       "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{628}\u{643}\u{631}\u{60c}" ]
+r41_link1 =
+  let s1 = List {0} String in
+  let s6 : s1 = words_at Muwatta-B16-r41 5 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{642}\u{627}\u{633}\u{645}", "\u{628}\u{646}",
+       "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{628}\u{643}\u{631}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s6 s6 (rfl {0} {α = s1} {a = s6}) }
+
+pub r53_link1 : Muwatta-Link Muwatta-B16-r53 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ]
+r53_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r53 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r10_link1 : Muwatta-Link Muwatta-B16-r10 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}" ]
+r10_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r10 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r36_link2 : Muwatta-Link Muwatta-B16-r36 15 [ "\u{639}\u{62a}\u{64a}\u{643}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{62d}\u{627}\u{631}\u{62b}\u{60c}", "\u{648}\u{647}\u{648}",
+       "\u{62c}\u{62f}", "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}",
+       "\u{628}\u{646}", "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}",
+       "\u{628}\u{646}", "\u{62c}\u{627}\u{628}\u{631}", "\u{623}\u{628}\u{648}",
+       "\u{623}\u{645}\u{647}\u{60c}" ]
+r36_link2 =
+  let s1 = List {0} String in
+  let s10 : s1 = words_at Muwatta-B16-r36 15 [ "\u{639}\u{62a}\u{64a}\u{643}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{62d}\u{627}\u{631}\u{62b}\u{60c}", "\u{648}\u{647}\u{648}",
+       "\u{62c}\u{62f}", "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}",
+       "\u{628}\u{646}", "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}",
+       "\u{628}\u{646}", "\u{62c}\u{627}\u{628}\u{631}", "\u{623}\u{628}\u{648}",
+       "\u{623}\u{645}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s10 s10 (rfl {0} {α = s1} {a = s10}) }
+
+pub r42_link2 : Muwatta-Link Muwatta-B16-r42 10 [ "\u{623}\u{645}", "\u{633}\u{644}\u{645}\u{629}" ]
+r42_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r42 10 [ "\u{623}\u{645}", "\u{633}\u{644}\u{645}\u{629}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r12_link1 : Muwatta-Link Muwatta-B16-r12 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ]
+r12_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r12 5 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r23_link1 : Muwatta-Link Muwatta-B16-r23 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ]
+r23_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r23 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r20_link1 : Muwatta-Link Muwatta-B16-r20 5 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{62d}\u{631}\u{645}\u{644}\u{629}" ]
+r20_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r20 5 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{62d}\u{631}\u{645}\u{644}\u{629}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r35_link1 : Muwatta-Link Muwatta-B16-r35 4 [ "\u{623}\u{628}\u{64a}", "\u{628}\u{643}\u{631}", "\u{628}\u{646}",
+       "\u{639}\u{62b}\u{645}\u{627}\u{646}", "\u{628}\u{646}", "\u{633}\u{647}\u{644}",
+       "\u{628}\u{646}", "\u{62d}\u{646}\u{64a}\u{641}\u{60c}" ]
+r35_link1 =
+  let s1 = List {0} String in
+  let s5 : s1 = words_at Muwatta-B16-r35 4 [ "\u{623}\u{628}\u{64a}", "\u{628}\u{643}\u{631}", "\u{628}\u{646}",
+       "\u{639}\u{62b}\u{645}\u{627}\u{646}", "\u{628}\u{646}", "\u{633}\u{647}\u{644}",
+       "\u{628}\u{646}", "\u{62d}\u{646}\u{64a}\u{641}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s5 s5 (rfl {0} {α = s1} {a = s5}) }
+
+pub r50_link1 : Muwatta-Link Muwatta-B16-r50 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ]
+r50_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r50 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r25_link1 : Muwatta-Link Muwatta-B16-r25 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ]
+r25_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r25 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r38_link3 : Muwatta-Link Muwatta-B16-r38 12 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r38_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r38 12 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r43_link2 : Muwatta-Link Muwatta-B16-r43 8 [ "\u{627}\u{644}\u{642}\u{627}\u{633}\u{645}", "\u{628}\u{646}",
+       "\u{645}\u{62d}\u{645}\u{62f}\u{60c}" ]
+r43_link2 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r43 8 [ "\u{627}\u{644}\u{642}\u{627}\u{633}\u{645}", "\u{628}\u{646}",
+       "\u{645}\u{62d}\u{645}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r47_link1 : Muwatta-Link Muwatta-B16-r47 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ]
+r47_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r47 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r2_link2 : Muwatta-Link Muwatta-B16-r2 10 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}",
+       "\u{633}\u{64a}\u{631}\u{64a}\u{646}\u{60c}" ]
+r2_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r2 10 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}",
+       "\u{633}\u{64a}\u{631}\u{64a}\u{646}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r32_link1 : Muwatta-Link Muwatta-B16-r32 4 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ]
+r32_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r32 4 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r15_link2 : Muwatta-Link Muwatta-B16-r15 7 [ "\u{623}\u{628}\u{64a}", "\u{623}\u{645}\u{627}\u{645}\u{629}", "\u{628}\u{646}",
+       "\u{633}\u{647}\u{644}", "\u{628}\u{646}", "\u{62d}\u{646}\u{64a}\u{641}" ]
+r15_link2 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r15 7 [ "\u{623}\u{628}\u{64a}", "\u{623}\u{645}\u{627}\u{645}\u{629}", "\u{628}\u{646}",
+       "\u{633}\u{647}\u{644}", "\u{628}\u{646}", "\u{62d}\u{646}\u{64a}\u{641}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r49_link2 : Muwatta-Link Muwatta-B16-r49 7 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}", "\u{628}\u{646}",
+       "\u{643}\u{639}\u{628}", "\u{628}\u{646}", "\u{645}\u{627}\u{644}\u{643}",
+       "\u{627}\u{644}\u{623}\u{646}\u{635}\u{627}\u{631}\u{64a}" ]
+r49_link2 =
+  let s1 = List {0} String in
+  let s7 : s1 = words_at Muwatta-B16-r49 7 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}", "\u{628}\u{646}",
+       "\u{643}\u{639}\u{628}", "\u{628}\u{646}", "\u{645}\u{627}\u{644}\u{643}",
+       "\u{627}\u{644}\u{623}\u{646}\u{635}\u{627}\u{631}\u{64a}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s7 s7 (rfl {0} {α = s1} {a = s7}) }
+
+pub r7_link3 : Muwatta-Link Muwatta-B16-r7 14 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{645}\u{631}\u{648}", "\u{628}\u{646}", "\u{627}\u{644}\u{639}\u{627}\u{635}" ]
+r7_link3 =
+  let s1 = List {0} String in
+  let s6 : s1 = words_at Muwatta-B16-r7 14 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{645}\u{631}\u{648}", "\u{628}\u{646}", "\u{627}\u{644}\u{639}\u{627}\u{635}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s6 s6 (rfl {0} {α = s1} {a = s6}) }
+
+pub r14_link2 : Muwatta-Link Muwatta-B16-r14 8 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{645}\u{633}\u{64a}\u{628}\u{60c}" ]
+r14_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r14 8 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{645}\u{633}\u{64a}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r28_link1 : Muwatta-Link Muwatta-B16-r28 4 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ]
+r28_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r28 4 [ "\u{647}\u{634}\u{627}\u{645}", "\u{628}\u{646}", "\u{639}\u{631}\u{648}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r44_link1 : Muwatta-Link Muwatta-B16-r44 5 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{631}\u{62c}\u{627}\u{644}",
+       "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ]
+r44_link1 =
+  let s1 = List {0} String in
+  let s6 : s1 = words_at Muwatta-B16-r44 5 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{631}\u{62c}\u{627}\u{644}",
+       "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s6 s6 (rfl {0} {α = s1} {a = s6}) }
+
+pub r13_link1 : Muwatta-Link Muwatta-B16-r13 4 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{633}\u{639}\u{64a}\u{62f}",
+       "\u{627}\u{644}\u{645}\u{642}\u{628}\u{631}\u{64a}\u{60c}" ]
+r13_link1 =
+  let s1 = List {0} String in
+  let s5 : s1 = words_at Muwatta-B16-r13 4 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{633}\u{639}\u{64a}\u{62f}",
+       "\u{627}\u{644}\u{645}\u{642}\u{628}\u{631}\u{64a}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s5 s5 (rfl {0} {α = s1} {a = s5}) }
+
+pub r14_link3 : Muwatta-Link Muwatta-B16-r14 12 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r14_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r14 12 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r44_link2 : Muwatta-Link Muwatta-B16-r44 12 [ "\u{623}\u{645}\u{647}", "\u{639}\u{645}\u{631}\u{629}", "\u{628}\u{646}\u{62a}",
+       "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ]
+r44_link2 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r44 12 [ "\u{623}\u{645}\u{647}", "\u{639}\u{645}\u{631}\u{629}", "\u{628}\u{646}\u{62a}",
+       "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r6_link1 : Muwatta-Link Muwatta-B16-r6 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}" ]
+r6_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r6 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r26_link1 : Muwatta-Link Muwatta-B16-r26 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ]
+r26_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r26 4 [ "\u{646}\u{627}\u{641}\u{639}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r51_link2 : Muwatta-Link Muwatta-B16-r51 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ]
+r51_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r51 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r38_link2 : Muwatta-Link Muwatta-B16-r38 8 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{645}\u{633}\u{64a}\u{628}\u{60c}" ]
+r38_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r38 8 [ "\u{633}\u{639}\u{64a}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{645}\u{633}\u{64a}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r9_link1 : Muwatta-Link Muwatta-B16-r9 4 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{645}\u{646}\u{643}\u{62f}\u{631}\u{60c}" ]
+r9_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r9 4 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{645}\u{646}\u{643}\u{62f}\u{631}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r33_link5 : Muwatta-Link Muwatta-B16-r33 27 [ "\u{639}\u{644}\u{64a}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{637}\u{627}\u{644}\u{628}" ]
+r33_link5 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r33 27 [ "\u{639}\u{644}\u{64a}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{637}\u{627}\u{644}\u{628}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r51_link1 : Muwatta-Link Muwatta-B16-r51 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ]
+r51_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r51 4 [ "\u{623}\u{628}\u{64a}", "\u{627}\u{644}\u{632}\u{646}\u{627}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r48_link2 : Muwatta-Link Muwatta-B16-r48 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ]
+r48_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r48 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r31_link1 : Muwatta-Link Muwatta-B16-r31 4 [ "\u{63a}\u{64a}\u{631}", "\u{648}\u{627}\u{62d}\u{62f}", "\u{645}\u{645}\u{646}",
+       "\u{64a}\u{62b}\u{642}", "\u{628}\u{647}\u{60c}" ]
+r31_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r31 4 [ "\u{63a}\u{64a}\u{631}", "\u{648}\u{627}\u{62d}\u{62f}", "\u{645}\u{645}\u{646}",
+       "\u{64a}\u{62b}\u{642}", "\u{628}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r54_link1 : Muwatta-Link Muwatta-B16-r54 4 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{639}\u{645}\u{631}\u{648}",
+       "\u{628}\u{646}", "\u{62d}\u{644}\u{62d}\u{644}\u{629}",
+       "\u{627}\u{644}\u{62f}\u{64a}\u{644}\u{64a}\u{60c}" ]
+r54_link1 =
+  let s1 = List {0} String in
+  let s6 : s1 = words_at Muwatta-B16-r54 4 [ "\u{645}\u{62d}\u{645}\u{62f}", "\u{628}\u{646}", "\u{639}\u{645}\u{631}\u{648}",
+       "\u{628}\u{646}", "\u{62d}\u{644}\u{62d}\u{644}\u{629}",
+       "\u{627}\u{644}\u{62f}\u{64a}\u{644}\u{64a}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s6 s6 (rfl {0} {α = s1} {a = s6}) }
+
+pub r33_link1 : Muwatta-Link Muwatta-B16-r33 5 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ]
+r33_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r33 5 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r28_link2 : Muwatta-Link Muwatta-B16-r28 8 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r28_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r28 8 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r23_link2 : Muwatta-Link Muwatta-B16-r23 6 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{645}\u{631}" ]
+r23_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r23 6 [ "\u{639}\u{628}\u{62f}", "\u{627}\u{644}\u{644}\u{647}", "\u{628}\u{646}",
+       "\u{639}\u{645}\u{631}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r33_link3 : Muwatta-Link Muwatta-B16-r33 17 [ "\u{646}\u{627}\u{641}\u{639}", "\u{628}\u{646}", "\u{62c}\u{628}\u{64a}\u{631}",
+       "\u{628}\u{646}", "\u{645}\u{637}\u{639}\u{645}\u{60c}" ]
+r33_link3 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r33 17 [ "\u{646}\u{627}\u{641}\u{639}", "\u{628}\u{646}", "\u{62c}\u{628}\u{64a}\u{631}",
+       "\u{628}\u{646}", "\u{645}\u{637}\u{639}\u{645}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r37_link3 : Muwatta-Link Muwatta-B16-r37 12 [ "\u{639}\u{645}\u{631}\u{629}", "\u{628}\u{646}\u{62a}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ]
+r37_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r37 12 [ "\u{639}\u{645}\u{631}\u{629}", "\u{628}\u{646}\u{62a}", "\u{639}\u{628}\u{62f}",
+       "\u{627}\u{644}\u{631}\u{62d}\u{645}\u{646}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r52_link2 : Muwatta-Link Muwatta-B16-r52 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ]
+r52_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r52 7 [ "\u{627}\u{644}\u{623}\u{639}\u{631}\u{62c}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r2_link1 : Muwatta-Link Muwatta-B16-r2 4 [ "\u{623}\u{64a}\u{648}\u{628}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{62a}\u{645}\u{64a}\u{645}\u{629}",
+       "\u{627}\u{644}\u{633}\u{62e}\u{62a}\u{64a}\u{627}\u{646}\u{64a}\u{60c}" ]
+r2_link1 =
+  let s1 = List {0} String in
+  let s4 : s1 = words_at Muwatta-B16-r2 4 [ "\u{623}\u{64a}\u{648}\u{628}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{62a}\u{645}\u{64a}\u{645}\u{629}",
+       "\u{627}\u{644}\u{633}\u{62e}\u{62a}\u{64a}\u{627}\u{646}\u{64a}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s4 s4 (rfl {0} {α = s1} {a = s4}) }
+
+pub r33_link4 : Muwatta-Link Muwatta-B16-r33 23 [ "\u{645}\u{633}\u{639}\u{648}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{62d}\u{643}\u{645}\u{60c}" ]
+r33_link4 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r33 23 [ "\u{645}\u{633}\u{639}\u{648}\u{62f}", "\u{628}\u{646}",
+       "\u{627}\u{644}\u{62d}\u{643}\u{645}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r53_link3 : Muwatta-Link Muwatta-B16-r53 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r53_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r53 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r7_link1 : Muwatta-Link Muwatta-B16-r7 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r7_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r7 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r5_link2 : Muwatta-Link Muwatta-B16-r5 9 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r5_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r5 9 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r50_link3 : Muwatta-Link Muwatta-B16-r50 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ]
+r50_link3 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r50 9 [ "\u{623}\u{628}\u{64a}", "\u{647}\u{631}\u{64a}\u{631}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r49_link1 : Muwatta-Link Muwatta-B16-r49 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ]
+r49_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r49 4 [ "\u{627}\u{628}\u{646}", "\u{634}\u{647}\u{627}\u{628}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r30_link1 : Muwatta-Link Muwatta-B16-r30 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ]
+r30_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B16-r30 4 [ "\u{64a}\u{62d}\u{64a}\u{649}", "\u{628}\u{646}", "\u{633}\u{639}\u{64a}\u{62f}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r32_link2 : Muwatta-Link Muwatta-B16-r32 8 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ]
+r32_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r32 8 [ "\u{623}\u{628}\u{64a}\u{647}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r55_link1 : Muwatta-Link Muwatta-B16-r55 3 [ "\u{639}\u{644}\u{642}\u{645}\u{629}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{639}\u{644}\u{642}\u{645}\u{629}\u{60c}" ]
+r55_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r55 3 [ "\u{639}\u{644}\u{642}\u{645}\u{629}", "\u{628}\u{646}", "\u{623}\u{628}\u{64a}",
+       "\u{639}\u{644}\u{642}\u{645}\u{629}\u{60c}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }
+
+pub r55_link2 : Muwatta-Link Muwatta-B16-r55 8 [ "\u{623}\u{645}\u{647}" ]
+r55_link2 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B16-r55 8 [ "\u{623}\u{645}\u{647}" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

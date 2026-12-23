@@ -1,0 +1,20 @@
+from Prim.Native.Char use Char as Scalar, code
+from Prim.Native.String use String as Text, [] as empty, ◌∷◌ as cons
+from ml.Init.Prelude use Char, Char-of_nat, List, List-cons-con, List-nil-con, String, String-of_list
+
+abbrev pub charLit : Scalar → Char
+charLit c = Char-of_nat (code c)
+
+abbrev pub charList : Text → List {0} Char
+charList empty = List-nil-con
+charList (cons c s) = List-cons-con (charLit c) (charList s)
+
+abbrev pub strLit : Text → String
+strLit t = String-of_list (charList t)
+
+abbrev pub [] : List {0} String
+[] = List-nil-con
+
+infixr 40 ◌∷◌
+abbrev pub ◌∷◌ : Text → List {0} String → List {0} String
+t ∷ ts = List-cons-con (strLit t) ts

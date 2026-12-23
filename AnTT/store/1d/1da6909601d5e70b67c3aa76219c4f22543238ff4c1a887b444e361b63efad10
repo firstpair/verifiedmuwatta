@@ -1,0 +1,24 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B44 use Muwatta-B44-r1, Muwatta-B44-r2
+from ml.VerifiedMuwatta.Links.B44 use r1_link2 as r1_link2′, r1_link1 as r1_link1′, r2_link2 as
+    r2_link2′, r2_link1 as r2_link1′
+
+pub r1_link2 : Muwatta-Link Muwatta-B44-r1 16 [ "سهل", "بن", "أبي",
+       "حثمة،" ]
+r1_link2 = r1_link2′
+
+pub r1_link1 : Muwatta-Link Muwatta-B44-r1 5 [ "أبي", "ليلى", "بن",
+       "عبد", "الله", "بن",
+       "عبد", "الرحمن", "بن",
+       "سهل،" ]
+r1_link1 = r1_link1′
+
+pub r2_link2 : Muwatta-Link Muwatta-B44-r2 9 [ "بشير", "بن", "يسار،" ]
+r2_link2 = r2_link2′
+
+pub r2_link1 : Muwatta-Link Muwatta-B44-r2 5 [ "يحيى", "بن", "سعيد،" ]
+r2_link1 = r2_link1′

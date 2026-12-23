@@ -1,0 +1,32 @@
+[
+ {
+  "theorem": "Muwatta.B61.count",
+  "kind": "text",
+  "title": "Book 61 of the Muwatta has 1 reports and passages",
+  "source": "Muwatta, book 61",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L17018-L17021",
+  "note": "Numbered reports and unnumbered passages under a chapter heading are counted together, as the parser divides this witness. Headings are not counted."
+ },
+ {
+  "theorem": "Muwatta.B61.r1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 61.1",
+  "source": "Muwatta 61.1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L17018-L17021",
+  "span": {
+   "book": 61,
+   "address": "61.1",
+   "place": 1,
+   "tokens": 43,
+   "volume": 2,
+   "page": 1004,
+   "lines": [
+    17018,
+    17021
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ }
+]

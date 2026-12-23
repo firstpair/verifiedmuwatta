@@ -1,0 +1,92 @@
+[
+ {
+  "theorem": "Muwatta.Transmission.unbroken_reaches",
+  "kind": "argument",
+  "title": "If each name in a chain heard from the next, the report reached the first name from the last",
+  "source": "Muwatta, chains of transmitters in general",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L2745-L2746",
+  "note": "A general implication. It does not say that any chain of the Muwatta is unbroken.",
+  "premises": [
+   {
+    "kind": "modeling choice",
+    "text": "A relation says who received the report from whom. The text does not supply it."
+   }
+  ]
+ },
+ {
+  "theorem": "Muwatta.Transmission.listed_is_not_unbroken",
+  "kind": "argument",
+  "title": "Three names can be written in a row while the chain between them is broken",
+  "source": "Muwatta, chains of transmitters in general",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L2745-L2746",
+  "note": "An invented case with three people where only the first heard from the second. It is not a claim about any real transmitter.",
+  "premises": [
+   {
+    "kind": "modeling choice",
+    "text": "A relation says who received the report from whom. The text does not supply it."
+   }
+  ]
+ },
+ {
+  "theorem": "Muwatta.Transmission.sample_reaches",
+  "kind": "argument",
+  "title": "In the invented case a report reaches a person only from himself, or the first from the second",
+  "source": "Muwatta, chains of transmitters in general",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L2745-L2746",
+  "note": "A helper for the boundary case that follows.",
+  "premises": [
+   {
+    "kind": "modeling choice",
+    "text": "A relation says who received the report from whom. The text does not supply it."
+   }
+  ]
+ },
+ {
+  "theorem": "Muwatta.Transmission.listed_does_not_reach",
+  "kind": "argument",
+  "title": "Writing three names in a row does not bring the report from the third to the first",
+  "source": "Muwatta, chains of transmitters in general",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L2745-L2746",
+  "note": "The countermodel to the tempting step from a written chain to a transmission. The extra premise needed is that each name heard from the next.",
+  "premises": [
+   {
+    "kind": "modeling choice",
+    "text": "A relation says who received the report from whom. The text does not supply it."
+   }
+  ]
+ },
+ {
+  "theorem": "Muwatta.Transmission.one_name_is_always_unbroken",
+  "kind": "argument",
+  "title": "A chain of one name is unbroken under any account of who heard whom",
+  "source": "Muwatta, chains of transmitters in general",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L2745-L2746",
+  "note": "Boundary case. For a report that names no one after Malik, being unbroken says nothing.",
+  "premises": [
+   {
+    "kind": "modeling choice",
+    "text": "A relation says who received the report from whom. The text does not supply it."
+   }
+  ]
+ },
+ {
+  "theorem": "Muwatta.Transmission.reported_with_no_chain",
+  "kind": "argument",
+  "title": "Muwatta 9.65 says the report reached Malik and names no one between",
+  "source": "Muwatta 9.65",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L2745-L2746",
+  "note": "The word for \"it reached him\" stands at token 4, and the word for \"from\" does not occur after Malik's name. Both are facts of spelling in this witness.",
+  "premises": [
+   {
+    "kind": "explicit wording",
+    "text": "The tokens of 9.65 as the witness prints them."
+   }
+  ]
+ }
+]

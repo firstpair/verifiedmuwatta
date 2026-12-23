@@ -1,0 +1,66 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedMuwatta.Text.B12 use Muwatta-B12-r1, Muwatta-B12-r2, Muwatta-B12-r3, Muwatta-B12-r4
+
+pub r4_link1 : Muwatta-Link Muwatta-B12-r4 5 [ "هشام", "بن", "عروة،" ]
+r4_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r4 5 [ "هشام", "بن", "عروة،" ])
+  (words_at Muwatta-B12-r4 5 [ "هشام", "بن", "عروة،" ]) (rfl) }
+
+pub r4_link2 : Muwatta-Link Muwatta-B12-r4 9 [ "فاطمة", "بنت", "المنذر،" ]
+r4_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r4 9 [ "فاطمة", "بنت", "المنذر،" ])
+  (words_at Muwatta-B12-r4 9 [ "فاطمة", "بنت", "المنذر،" ]) (rfl) }
+
+pub r1_link3 : Muwatta-Link Muwatta-B12-r1 11 [ "عائشة" ]
+r1_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r1 11 [ "عائشة" ]) (words_at
+  Muwatta-B12-r1 11 [ "عائشة" ]) (rfl) }
+
+pub r2_link2 : Muwatta-Link Muwatta-B12-r2 8 [ "عطاء", "بن", "يسار،" ]
+r2_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r2 8 [ "عطاء", "بن", "يسار،" ])
+  (words_at Muwatta-B12-r2 8 [ "عطاء", "بن", "يسار،" ]) (rfl) }
+
+pub r1_link2 : Muwatta-Link Muwatta-B12-r1 9 [ "أبيه،" ]
+r1_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r1 9 [ "أبيه،" ]) (words_at
+  Muwatta-B12-r1 9 [ "أبيه،" ]) (rfl) }
+
+pub r3_link3 : Muwatta-Link Muwatta-B12-r3 13 [ "عائشة" ]
+r3_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r3 13 [ "عائشة" ]) (words_at
+  Muwatta-B12-r3 13 [ "عائشة" ]) (rfl) }
+
+pub r4_link3 : Muwatta-Link Muwatta-B12-r4 13 [ "أسماء", "بنت", "أبي", "بكر", "الصديق" ]
+r4_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r4 13 [ "أسماء", "بنت", "أبي", "بكر",
+  "الصديق" ]) (words_at Muwatta-B12-r4 13 [ "أسماء", "بنت", "أبي", "بكر", "الصديق" ]) (rfl) }
+
+pub r3_link2 : Muwatta-Link Muwatta-B12-r3 8 [ "عمرة", "بنت", "عبد", "الرحمن،" ]
+r3_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r3 8 [ "عمرة", "بنت", "عبد", "الرحمن،"
+  ]) (words_at Muwatta-B12-r3 8 [ "عمرة", "بنت", "عبد", "الرحمن،" ]) (rfl) }
+
+pub r2_link1 : Muwatta-Link Muwatta-B12-r2 4 [ "زيد", "بن", "أسلم،" ]
+r2_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r2 4 [ "زيد", "بن", "أسلم،" ])
+  (words_at Muwatta-B12-r2 4 [ "زيد", "بن", "أسلم،" ]) (rfl) }
+
+pub r2_link3 : Muwatta-Link Muwatta-B12-r2 12 [ "عبد", "الله", "بن", "عباس،" ]
+r2_link3 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r2 12 [ "عبد", "الله", "بن", "عباس،"
+  ]) (words_at Muwatta-B12-r2 12 [ "عبد", "الله", "بن", "عباس،" ]) (rfl) }
+
+pub r3_link1 : Muwatta-Link Muwatta-B12-r3 4 [ "يحيى", "بن", "سعيد،" ]
+r3_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r3 4 [ "يحيى", "بن", "سعيد،" ])
+  (words_at Muwatta-B12-r3 4 [ "يحيى", "بن", "سعيد،" ]) (rfl) }
+
+pub r1_link1 : Muwatta-Link Muwatta-B12-r1 5 [ "هشام", "بن", "عروة،" ]
+r1_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B12-r1 5 [ "هشام", "بن", "عروة،" ])
+  (words_at Muwatta-B12-r1 5 [ "هشام", "بن", "عروة،" ]) (rfl) }

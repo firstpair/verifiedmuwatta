@@ -1,0 +1,141 @@
+from ml.Base.Cases use or_rec, void
+from ml.Base.Data use Bool, suc, true, zero, ℕ, ℕ_coded
+from ml.Base.Explicit use Eqᵖ, Falseᵖ, Orᵖ, ∀ᵖ_elim, ∀ᵖ_intro, ∨ᵖ_intro, ≡ᵖ_intro, ⊥ᵖ_intro
+from ml.Base.Lemmas use Eq-symm, False-elim
+from ml.Base.Logic use Allᵖ
+from ml.Base.Nat use Nat-add, Nat-beq
+from ml.Base.Notation use ◌<◌
+from ml.Base.Primitives use Acc-intro, Acc-rec, Accᵖ, Eq-ndrec⁰, Eq-rec⁰, Or-inl, Or-inr
+from ml.Base.Prop use El, Ω
+from ml.Init.Core use InvImage, InvImageᵖ
+from ml.Init.Data.Nat.Basic use Nat-le_of_lt-add-one, Nat-rec_aux
+from ml.Init.Prelude use Nat-eq_or_lt_of_le, Nat-le_of_succ-le-succ, Nat-lt-add-one, Nat-lt_of_lt_of_le, Nat-not_lt-zero, Nat-not_succ-le-zero, inst_decidable_eq_bool, inst_lt_nat, ite
+from ml.Init.SimpLemmas use ite_self
+from std.Logic use ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub record WellFounded {ℓu} {α : Type ℓu} (r : α → α → Ω) : Type ℓu where
+  pub h : (a : α) → El (Accᵖ {ℓu} {α = α} r a)
+
+abbrev pub WellFounded-intro {ℓu} : {α : Type ℓu} {r : α → α → Ω} (h : (a : α) → El (Accᵖ {ℓu}
+    {α = α} r a)) → WellFounded {ℓu} {α = α} r
+WellFounded-intro {α} {r} h = record { h = h }
+
+abbrev pub WellFounded-apply {ℓu} : (α : Type ℓu) (r : α → α → Ω) (wf : WellFounded {ℓu} {α = α}
+    r) (a : α) → El (Accᵖ {ℓu} {α = α} r a)
+WellFounded-apply α r wf a = wf.h a
+
+abbrev pub WellFounded-fix_f {ℓu ℓv} : {α : Type ℓu} {r : α → α → Ω} {C : α → Type ℓv} (F : (a : α) →
+    ((x : α) → El (r x a) → C x) → C a) (x : α) (a : El (Accᵖ {ℓu} {α = α} r x)) → C x
+WellFounded-fix_f {α} {r} {C} F x a = Acc-rec {ℓv, ℓu} {α = α} {r = r} {motive = λ a1 _. C a1} (λ x1 _ ih. F
+  x1 ih) {a = x} a
+
+pub record WellFoundedRelation {ℓu} (α : Type ℓu) : Type ℓu where
+  pub rel : α → α → Ω
+  pub wf : WellFounded {ℓu} {α = α} rel
+
+abbrev pub WellFounded-Nat-fix-go-proof_1 {ℓu_1} : (α : Type ℓu_1) (h : α → ℕ) (x : α) (hfuel : ◌<◌ {0}
+    {α = ℕ} ⦃i = inst_lt_nat⦄ (h x) zero) → El Falseᵖ
+WellFounded-Nat-fix-go-proof_1 α h x hfuel = ⊥ᵖ_intro (Nat-not_succ-le-zero (h x) (record { out = hfuel.out }))
+
+abbrev pub WellFounded-Nat-fix-proof_1 {ℓu_1} : (α : Type ℓu_1) (h : α → ℕ) (x : ℕ) (x' : α) (hfuel : ◌<◌ {0}
+    {α = ℕ} ⦃i = inst_lt_nat⦄ (h x') (suc x)) (y : α) (hy : InvImage {ℓu_1, 0} {α = α} {β = ℕ} (inst_lt_nat).lt
+    h y x') → ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (h y) x
+WellFounded-Nat-fix-proof_1 α h x x' hfuel y hy = Nat-lt_of_lt_of_le (h y) (h x') x (record { out = hy.out }) (Nat-le_of_lt-add-one
+  (h x') x hfuel)
+
+abbrev pub WellFounded-Nat-fix-go {ℓu ℓv} : {α : Type ℓu} {motive : α → Type ℓv} (h : α → ℕ) (F : (x : α) →
+    ((y : α) → El (InvImageᵖ {ℓu, 0} {α = α} {β = ℕ} (inst_lt_nat).lt h y x) → motive y) → motive
+    x) (fuel : ℕ) (x : α) (a : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (h x) fuel) → motive x
+WellFounded-Nat-fix-go {α} {motive} h F fuel x a = (elim fuel as (λ t. (x1 : α) → El ((inst_lt_nat).lt (h x1)
+  t) → motive x1) [ zero ↦ λ x1 hfuel. False-elim {ℓv} {C = motive x1} (WellFounded-Nat-fix-go-proof_1 {ℓu}
+  α h x1 (record { out = hfuel })) | suc (t → n_ih) ↦ λ x1 hfuel. F x1 (λ y hy. n_ih y (WellFounded-Nat-fix-proof_1 {ℓu}
+  α h t x1 (record { out = hfuel }) y (record { out = hy })).out) ]) x a.out
+
+abbrev pub WellFounded-Nat-eager : (n : ℕ) → ℕ
+WellFounded-Nat-eager n = ite {0} {α = ℕ} (Eqᵖ {0} Bool (Nat-beq n n) true) ⦃h = inst_decidable_eq_bool (Nat-beq
+  n n) true⦄ n n
+
+abbrev pub WellFounded-Nat-eager-eq : (n : ℕ) → ◌≡◌ {0} {A = ℕ} (WellFounded-Nat-eager n) n
+WellFounded-Nat-eager-eq n = ite_self {0} ℕ ℕ_coded (Eqᵖ {0} Bool (Nat-beq n n) true) (inst_decidable_eq_bool
+  (Nat-beq n n) true) n
+
+abbrev pub WellFounded-Nat-fix {ℓu ℓv} : {α : Type ℓu} {motive : α → Type ℓv} (h : α → ℕ) (F : (x : α) →
+    ((x1 : α) → El (InvImageᵖ {ℓu, 0} {α = α} {β = ℕ} (inst_lt_nat).lt h x1 x) → motive x1) → motive
+    x) (x : α) → motive x
+WellFounded-Nat-fix {α} {motive} h F x =
+  let s1 : ℕ = Nat-add (h x) 1 in
+  let s2 : ℕ = WellFounded-Nat-eager s1 in
+  WellFounded-Nat-fix-go {ℓu, ℓv} {α = α} {motive = motive} h F (WellFounded-Nat-eager (Nat-add (h x) 1))
+  x (record { out = Eq-rec⁰ {0} {α = ℕ} {a = s1} {motive = λ x1 _. (inst_lt_nat).lt (h x) x1} (Nat-lt-add-one
+  (h x)).out {b = s2} (Eq-symm {0} {α = ℕ} {a = s2} {b = s1} (WellFounded-Nat-eager-eq s1)) })
+
+abbrev pub Nat-lt_wf_rel-match_1 : (n : ℕ) → (m : ℕ) →
+    let s1 : Ω = Eqᵖ {0} ℕ m n in
+    let s2 : Ω = (inst_lt_nat).lt m n in
+    let s3 = ◌≡◌ {0} {A = ℕ} m n in
+    let s4 = ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ m n in
+    let s5 = El s1 in
+    let s6 = El s2 in
+    (motive : El (Orᵖ s1 s2) → Ω) → (this : ◌∨₁◌ {0, 0} s3 s4) →
+    let s7 = El (motive (∨ᵖ_intro {0, 0} s1 s2 s3 s4 (λ x. ≡ᵖ_intro {0} ℕ m n x) (λ x. x.out) this)) in
+    (h_1 : (e : s3) → El (motive (∨ᵖ_intro {0, 0} s1 s2 s5 s6 (λ x. x) (λ x. x) (Or-inl {a = s1} {b = s2}
+    (≡ᵖ_intro {0} ℕ m n e))))) → (h_2 : (e : s4) → El (motive (∨ᵖ_intro {0, 0} s1 s2 s5 s6 (λ x. x)
+    (λ x. x) (Or-inr {a = s1} {b = s2} e.out)))) → s7
+Nat-lt_wf_rel-match_1 = λ n. λ m.
+  let s1 : Ω = Eqᵖ {0} ℕ m n in
+  let s2 : Ω = (inst_lt_nat).lt m n in
+  let s3 = ◌≡◌ {0} {A = ℕ} m n in
+  let s4 = ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ m n in
+  let s5 = El s1 in
+  let s6 = El s2 in
+  λ motive. λ this.
+  let s7 = El (motive (∨ᵖ_intro {0, 0} s1 s2 s3 s4 (λ x. ≡ᵖ_intro {0} ℕ m n x) (λ x. x.out) this)) in
+  λ h_1. λ h_2. or_rec {0, 0, 0} s3 s4 s7 (λ x _ _. x) this h_1 h_2
+
+abbrev pub WellFounded-fix {ℓu ℓv} : {α : Type ℓu} {C : α → Type ℓv} {r : α → α → Ω} (hwf : WellFounded {ℓu}
+    {α = α} r) (F : (x : α) → ((y : α) → El (r y x) → C y) → C x) (x : α) → C x
+WellFounded-fix {α} {C} {r} hwf F x = WellFounded-fix_f {ℓu, ℓv} {α = α} {r = r} {C = C} F x (WellFounded-apply {ℓu}
+  α r hwf x)
+
+abbrev pub Acc-rec_on {ℓu_1 ℓu} : {α : Type ℓu} {r : α → α → Ω} {motive : (a : α) → El (Accᵖ {ℓu}
+    {α = α} r a) → Type ℓu_1} {a : α} (t : El (Accᵖ {ℓu} {α = α} r a)) (intro : (a1 : α) → (h : El
+    (Allᵖ {ℓu} α (λ y. Allᵖ {0} (El (r y a1)) (λ _. Accᵖ {ℓu} {α = α} r y)))) → ((y : α) → (a2 : El
+    (r y a1)) → motive y (∀ᵖ_elim {0} (El (r y a1)) (λ _. Accᵖ {ℓu} {α = α} r y) (∀ᵖ_elim {ℓu}
+    α (λ y1. Allᵖ {0} (El (r y1 a1)) (λ _. Accᵖ {ℓu} {α = α} r y1)) h y) a2)) → motive a1 (Acc-intro {ℓu}
+    {α = α} {r = r} a1 (λ y a2. ∀ᵖ_elim {0} (El (r y a1)) (λ _. Accᵖ {ℓu} {α = α} r y) (∀ᵖ_elim {ℓu}
+    α (λ y1. Allᵖ {0} (El (r y1 a1)) (λ _. Accᵖ {ℓu} {α = α} r y1)) h y) a2))) → motive a t
+Acc-rec_on {α} {r} {motive} {a} t intro = Acc-rec {ℓu_1, ℓu} {α = α} {r = r} {motive = motive} intro {a = a}
+  t
+
+abbrev pub Acc-inv {ℓu} : (α : Type ℓu) →
+    let s1 = Accᵖ {ℓu} {α = α} in
+    (r : α → α → Ω) → (x : α) → (y : α) →
+    let s2 : Ω = s1 r y in
+    let s3 = El s2 in
+    (h₁ : El (s1 r x)) → (h₂ : El (r y x)) → s3
+Acc-inv = λ α.
+  let s1 = Accᵖ {ℓu} {α = α} in
+  λ r. λ x. λ y.
+  let s2 : Ω = s1 r y in
+  let s3 = El s2 in
+  λ h₁. λ h₂. Acc-rec_on {0, ℓu} {α = α} {r = r} {motive = λ x1 _. El (r y x1) → s3} {a = x} h₁ (λ x1 ac₁ _. ∀ᵖ_elim {0}
+  (El (r y x1)) (λ _. s2) (∀ᵖ_elim {ℓu} α (λ y1. Allᵖ {0} (El (r y1 x1)) (λ _. s1 r y1)) ac₁ y)) h₂
+
+abbrev pub Nat-lt_wf_rel : WellFoundedRelation {0} ℕ
+Nat-lt_wf_rel =
+  let s1 = (inst_lt_nat).lt in
+  let s2 = Accᵖ {0} {α = ℕ} in
+  record { rel = s1; wf = WellFounded-intro {0} {α = ℕ} {r = s1} (Nat-rec_aux {0} {motive = λ a. El (s2 s1 a)}
+  (Acc-intro {0} {α = ℕ} {r = s1} 0 (λ a h. void {0} (El (s2 s1 a)) (Nat-not_lt-zero a (record { out = h }))))
+  (λ a ih. Acc-intro {0} {α = ℕ} {r = s1} (suc a) (λ m h.
+  let s3 : Ω = s2 s1 m in
+  let this : ◌∨₁◌ {0, 0} (◌≡◌ {0} {A = ℕ} m a) (◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ m a) = Nat-eq_or_lt_of_le
+  m a (Nat-le_of_succ-le-succ m a (record { out = h })) in Nat-lt_wf_rel-match_1 a m (λ _. s3) this (λ e. ∀ᵖ_elim {0}
+  (El (s2 s1 a)) (λ _. s3) (Eq-ndrec⁰ {0} {α = ℕ} {a = m} {motive = λ x. Allᵖ {0} (El (s2 s1 x)) (λ _. s3)}
+  (∀ᵖ_intro {0} (El s3) (λ _. s3) (λ x. x)) {b = a} e) ih) (λ e. Acc-inv {0} ℕ s1 a m ih e.out)))) }
+
+abbrev pub Nat-strong_rec_on {ℓu} : {motive : ℕ → Type ℓu} (n : ℕ) (ind : (n1 : ℕ) → ((m : ℕ) →
+    El ((inst_lt_nat).lt m n1) → motive m) → motive n1) → motive n
+Nat-strong_rec_on {motive} n ind = WellFounded-fix {0, ℓu} {α = ℕ} {C = motive} {r = (Nat-lt_wf_rel).rel} (Nat-lt_wf_rel).wf
+  ind n

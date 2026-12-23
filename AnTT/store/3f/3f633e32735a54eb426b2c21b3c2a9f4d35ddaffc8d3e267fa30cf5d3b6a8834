@@ -1,0 +1,15 @@
+from ml.Base.Data use ℕ
+from ml.Base.Explicit use Eqᵖ
+from ml.Base.Prop use El, Ω
+from ml.Init.Data.List.Basic use List-drop as drop, List-take as take
+from ml.Init.Prelude use List, List-length as length, String
+from ml.VerifiedMuwatta.Notation use string-code, words-code
+
+abbrev pub words_at : (report : List String) (start : ℕ) (words : List String) → List String
+words_at report start words = take (length words) (drop start report)
+
+abbrev pub Muwatta-Linkᵖ : (report : List String) (start : ℕ) (words : List String) → Ω
+Muwatta-Linkᵖ report start words = Eqᵖ (List String) (words_at report start words) words
+
+pub record Muwatta-Link (report : List {0} String) (start : ℕ) (words : List {0} String) : Type 0 where
+  pub out : El (Muwatta-Linkᵖ report start words)

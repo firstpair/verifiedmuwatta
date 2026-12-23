@@ -1,0 +1,28 @@
+from ml.Base.Data use suc, zero, ℕ
+from ml.Base.Explicit use Π_coded'
+from ml.Base.Iter use Coded
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-nil-con, Nat-Below, PProd, PUnit-unit
+
+abbrev pub List-drop {ℓu} : {α : Type ℓu} ⦃cα : Coded {ℓu} α⦄ (n : ℕ) (xs : List {ℓu} α) → List {ℓu}
+    α
+List-drop {α} ⦃cα⦄ n xs =
+  let s1 = List {ℓu} α in
+  let s2 = s1 → s1 in
+  let s3 : Coded {ℓu} s1 = List-coded {ℓu} {α = α} ⦃cα = cα⦄ in
+  let s4 = Π_coded' {ℓu, ℓu} s1 (λ _. s1) s3 (λ _. s3) in
+  (elim n as (λ t. PProd {ℓu, ℓu} s2 (Nat-Below {ℓu} {motive = λ _. s2} ⦃cmotive = λ _. s4⦄ t)) [ zero ↦ record {
+  fst = λ x. x; snd = PUnit-unit {ℓu} } | suc (t → n_ih) ↦ record { fst = λ x. (elim x as (λ _. Nat-Below {ℓu}
+  {motive = λ _. s2} ⦃cmotive = λ _. s4⦄ (suc t) → s1) [ List-nil-con ↦ λ _. List-nil-con | List-cons-con _ tail ↦ λ x1. x1.fst
+  tail ]) n_ih; snd = n_ih } ]).fst xs
+
+abbrev pub List-take {ℓu} : {α : Type ℓu} ⦃cα : Coded {ℓu} α⦄ (n : ℕ) (xs : List {ℓu} α) → List {ℓu}
+    α
+List-take {α} ⦃cα⦄ n xs =
+  let s1 = List {ℓu} α in
+  let s2 = s1 → s1 in
+  let s3 : Coded {ℓu} s1 = List-coded {ℓu} {α = α} ⦃cα = cα⦄ in
+  let s4 = Π_coded' {ℓu, ℓu} s1 (λ _. s1) s3 (λ _. s3) in
+  (elim n as (λ t. PProd {ℓu, ℓu} s2 (Nat-Below {ℓu} {motive = λ _. s2} ⦃cmotive = λ _. s4⦄ t)) [ zero ↦ record {
+  fst = λ _. List-nil-con; snd = PUnit-unit {ℓu} } | suc (t → n_ih) ↦ record { fst = λ x. (elim x as (λ _. Nat-Below {ℓu}
+  {motive = λ _. s2} ⦃cmotive = λ _. s4⦄ (suc t) → s1) [ List-nil-con ↦ λ _. List-nil-con | List-cons-con head tail ↦ λ x1. List-cons-con
+  head (x1.fst tail) ]) n_ih; snd = n_ih } ]).fst xs

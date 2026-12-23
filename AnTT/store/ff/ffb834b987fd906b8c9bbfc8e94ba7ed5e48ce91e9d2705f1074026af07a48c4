@@ -1,0 +1,55 @@
+from ml.LeanText use [], strLit, ◌∷◌
+from ml.Base.Cases use or_rec, or_recᵖ, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Codes use Ω-coded
+from ml.Base.Data use Bool, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, El-coded', Eqᵖ, Falseᵖ, Notᵖ, Orᵖ, Trueᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro,
+    ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ∨ᵖ_elim, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-symm, rfl
+from ml.Base.Logic use Allᵖ
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∨ᵖ_left, ∨ᵖ_right
+from ml.Init.Core use inst_lawful_b_eq_string
+from ml.Init.Data.List.Basic use List-drop, List-elem, List-get_last,
+    List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership
+from ml.Init.Data.List.Lemmas use List-cons-ne-nil, List-get_last-cons
+from ml.Init.Prelude use BEq, Bool-beq, Bool-not, List, List-Below, List-brec_on, List-cases_on,
+    List-cons-con, List-nil-con, PProd, PUnit-unit, String, String-coded, inst_b_eq_of_decidable_eq,
+    inst_decidable_eq_nat, inst_decidable_eq_string, inst_decidable_not, of_decide-eq_true
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B09 use Muwatta-B09-r65
+from std.Logic use ◌∨₁◌
+from std.Path use ◌≡◌
+from ml.VerifiedMuwatta.Transmission use Hearing, Reaches, Reachesᵖ, Unbroken, Unbrokenᵖ, sample,
+    unbroken_reaches-f, listed_is_not_unbroken as listed_is_not_unbroken′, unbroken_reaches as
+    unbroken_reaches′, reported_with_no_chain as reported_with_no_chain′,
+    one_name_is_always_unbroken as one_name_is_always_unbroken′, sample_reaches as sample_reaches′,
+    listed_does_not_reach as listed_does_not_reach′
+
+pub listed_is_not_unbroken : Unbroken {P = ℕ} sample (List-cons-con 0 (List-cons-con 1 (List-cons-con 2 List-nil-con))) →
+    ⊥
+listed_is_not_unbroken = listed_is_not_unbroken′
+
+pub unbroken_reaches : {P : Type 0} ⦃cP : Coded {0} P⦄ (h : Hearing P) (rest : List {0} P) (a : P) (a' : Unbroken
+    {P = P} h (List-cons-con a rest)) → Reaches {P = P} h a (List-get_last {0} {α = P} ⦃cα = cP⦄ (List-cons-con
+    a rest) (List-cons-ne-nil {0} P a rest))
+unbroken_reaches = unbroken_reaches′
+
+pub reported_with_no_chain : (Muwatta-Link Muwatta-B09-r65 4 [ "بلغه،" ]) × (Membership-mem {0, 0} {α = String}
+    {γ = List {0} String} ⦃i = List-inst_membership {0} {α = String}⦄ (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    3 Muwatta-B09-r65) (strLit "عن") →
+    ⊥)
+reported_with_no_chain = reported_with_no_chain′
+
+pub one_name_is_always_unbroken : {P : Type 0} ⦃cP : Coded {0} P⦄ (h : Hearing P) (a : P) → Unbroken {P = P}
+    h (List-cons-con a List-nil-con)
+one_name_is_always_unbroken = one_name_is_always_unbroken′
+
+pub sample_reaches : {a c : ℕ} (r : Reaches {P = ℕ} sample a c) → ◌∨₁◌ {0, 0} (◌≡◌ {0} {A = ℕ}
+    a c) ((◌≡◌ {0} {A = ℕ} a 0) × ◌≡◌ {0} {A = ℕ} c 1)
+sample_reaches = sample_reaches′
+
+pub listed_does_not_reach : Reaches {P = ℕ} sample 0 2 → ⊥
+listed_does_not_reach = listed_does_not_reach′

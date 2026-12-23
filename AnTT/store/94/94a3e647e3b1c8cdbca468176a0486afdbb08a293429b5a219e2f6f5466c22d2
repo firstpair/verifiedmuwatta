@@ -1,0 +1,6 @@
+from ml.Init.Prelude use List, String
+
+abbrev pub Muwatta-B09-r65 : List {0} String
+Muwatta-B09-r65 =
+  [ "وحدثني", "عن", "مالك", "أنه", "بلغه،", "أن", "عبد", "الله", "بن", "مسعود", "كان", "«يدب",
+       "راكعا»" ]

@@ -1,0 +1,114 @@
+from ml.Base.Cases use heq-any, void
+from ml.Base.Data use Bool, Bool-coded, false, true
+from ml.Base.Explicit use El-coded', Eqᵖ, Falseᵖ, Iffᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ↔ᵖ_mp, ↔ᵖ_mpr, ∀ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro
+from ml.Base.Iter use Coded
+from ml.Base.Logic use HEqᵖ
+from ml.Base.Primitives use propext
+from ml.Base.Prop use El, Ω
+from ml.Init.Prelude use BEq, Bool-Reflects, Bool-Reflectsᵖ, Bool-cases_on, Decidable, DecidableEq, PUnit, String, String-coded, Unit-unit, inst_b_eq_of_decidable_eq, inst_decidable_eq_string, of_decide-eq_self_eq_true, of_decide-eq_true
+from std.Logic use ◌↔◌
+from std.Path use ◌≡◌
+
+pub record ReflBEq {ℓu_1} (α : Type ℓu_1) ⦃i1 : BEq {ℓu_1} α⦄ : Type ℓu_1 where
+  pub rfl : (a : α) → El (Eqᵖ {0} Bool (i1.beq a a) true)
+
+abbrev pub ReflBEq-mk {ℓu_1} : {α : Type ℓu_1} ⦃i1 : BEq {ℓu_1} α⦄ (rfl' : (a : α) → El (Eqᵖ {0}
+    Bool (i1.beq a a) true)) → ReflBEq {ℓu_1} α ⦃i1 = i1⦄
+ReflBEq-mk {α} ⦃i1⦄ rfl' = record { rfl = rfl' }
+
+abbrev pub decidable_of_decidable_of_iff-match_1 : (p : Ω) → (motive : Decidable p → Ω) → (dp : Decidable
+    p) → (h_1 : (hp : El p) → El (motive (record { decide = true; reflects_decide = record { out = hp } }))) →
+    (h_2 : (hp : El p → ⊥) → El (motive (record { decide = false; reflects_decide = record { out = ¬ᵖ_intro
+    p hp } }))) → El (motive dp)
+decidable_of_decidable_of_iff-match_1 = λ p. λ motive. λ dp. λ h_1. λ h_2. Bool-cases_on {0} {motive = λ x. (reflects_decide : Bool-Reflects
+  x p) → El (motive (record { decide = x; reflects_decide = reflects_decide }))} dp.decide (λ reflects_decide. h_2
+  (¬ᵖ_elim p reflects_decide.out)) (λ reflects_decide. h_1 reflects_decide.out) dp.reflects_decide
+
+pub record LawfulBEq {ℓu} (α : Type ℓu) ⦃i1 : BEq {ℓu} α⦄ : Type ℓu where
+  pub to_refl_b_eq : ReflBEq {ℓu} α ⦃i1 = i1⦄
+  pub eq_of_beq : (a : α) → (b : α) → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → El (Eqᵖ {ℓu} α a
+      b)
+
+abbrev pub LawfulBEq-mk {ℓu} : {α : Type ℓu} ⦃i1 : BEq {ℓu} α⦄ ⦃toReflBEq : ReflBEq {ℓu} α ⦃i1 = i1⦄⦄
+    (eq_of_beq : (a : α) → (b : α) → ◌≡◌ {0} {A = Bool} (i1.beq a b) true → El (Eqᵖ {ℓu} α a
+    b)) → LawfulBEq {ℓu} α ⦃i1 = i1⦄
+LawfulBEq-mk {α} ⦃i1⦄ ⦃toReflBEq⦄ eq_of_beq = record { to_refl_b_eq = toReflBEq; eq_of_beq = eq_of_beq }
+
+abbrev pub beq_of_eq-match_1_1 {ℓu_1} : (α : Type ℓu_1) → (a : α) →
+    let s1 : Ω = Eqᵖ {ℓu_1} α a a in
+    let s2 = El s1 in
+    let s3 : s2 = ≡ᵖ_intro {ℓu_1} α a a (λ _. a) in
+    (motive : (b1 : α) → El (Eqᵖ {ℓu_1} α a b1) → Ω) → (b : α) →
+    let s4 : Ω = Eqᵖ {ℓu_1} α a b in
+    let s5 = El s4 in
+    (x : ◌≡◌ {ℓu_1} {A = α} a b) →
+    let s6 : s5 = ≡ᵖ_intro {ℓu_1} α a b x in
+    (h_1 : PUnit {0} → El (motive a s3)) → El (motive b s6)
+beq_of_eq-match_1_1 = λ α. λ a.
+  let s1 : Ω = Eqᵖ {ℓu_1} α a a in
+  let s2 = El s1 in
+  let s3 : s2 = ≡ᵖ_intro {ℓu_1} α a a (λ _. a) in
+  λ motive. λ b.
+  let s4 : Ω = Eqᵖ {ℓu_1} α a b in
+  let s5 = El s4 in
+  λ x.
+  let s6 : s5 = ≡ᵖ_intro {ℓu_1} α a b x in
+  λ h_1.
+  let s7 : Coded {0} s2 = El-coded' s1 in
+  let h : El (HEqᵖ {0} {α = s5} ⦃c = El-coded' s4⦄ s6 {β = s2} ⦃d = s7⦄ s3) = heq-any s4 s6 s1 s3 in
+  (coe 0 1 (i.
+  let s8 = Eqᵖ {ℓu_1} α a (x i) in
+  (x1 : ◌≡◌ {ℓu_1} {A = α} a (x i)) →
+  let s9 = ≡ᵖ_intro {ℓu_1} α a (x i) x1 in
+  El (HEqᵖ {0} {α = El s8} ⦃c = El-coded' s8⦄ s9 {β = s2} ⦃d = s7⦄ s3) → El (motive (x i) s9)) (λ _ _. h_1
+  Unit-unit)) x h
+
+abbrev pub BEq-rfl {ℓu_1} : (α : Type ℓu_1) (i1 : BEq {ℓu_1} α) (i2 : ReflBEq {ℓu_1} α ⦃i1 = i1⦄)
+    (a : α) → ◌≡◌ {0} {A = Bool} (i1.beq a a) true
+BEq-rfl α i1 i2 a = ≡ᵖ_elim {0} Bool Bool-coded (i1.beq a a) true (i2.rfl a)
+
+abbrev pub beq_of_eq {ℓu_1} : (α : Type ℓu_1) → (i1 : BEq {ℓu_1} α) → (i2 : ReflBEq {ℓu_1} α ⦃i1 = i1⦄) →
+    (a : α) → (b : α) → (a' : ◌≡◌ {ℓu_1} {A = α} a b) → ◌≡◌ {0} {A = Bool} (i1.beq a b) true
+beq_of_eq = λ α. λ i1. λ i2. λ a. λ b. λ a'. ≡ᵖ_elim {0} Bool Bool-coded (i1.beq a b) true (beq_of_eq-match_1_1 {ℓu_1}
+  α a (λ b1 _. Eqᵖ {0} Bool (i1.beq a b1) true) b a' (λ _. ≡ᵖ_intro {0} Bool (i1.beq a a) true (BEq-rfl {ℓu_1}
+  α i1 i2 a)))
+
+abbrev pub beq_iff_eq {ℓu_1} : (α : Type ℓu_1) → (cα : Coded {ℓu_1} α) → (i1 : BEq {ℓu_1} α) →
+    (i2 : LawfulBEq {ℓu_1} α ⦃i1 = i1⦄) → (a : α) → (b : α) → ◌↔◌ {0, ℓu_1} (◌≡◌ {0}
+    {A = Bool} (i1.beq a b) true) (◌≡◌ {ℓu_1} {A = α} a b)
+beq_iff_eq = λ α. λ cα. λ i1. λ i2. λ a. λ b. (λ a1. ≡ᵖ_elim {ℓu_1} α cα a b (i2.eq_of_beq a b
+  a1), beq_of_eq {ℓu_1} α i1 i2.to_refl_b_eq a b)
+
+abbrev pub beq_iff_eq-simp_1 {ℓu_1} : (α : Type ℓu_1) → (cα : Coded {ℓu_1} α) → (i1 : BEq {ℓu_1}
+    α) → (i2 : LawfulBEq {ℓu_1} α ⦃i1 = i1⦄) → (a : α) → (b : α) →
+    let s1 : Bool = i1.beq a b in
+    let s2 : Ω = Eqᵖ {0} Bool s1 true in
+    let s3 : Ω = Eqᵖ {ℓu_1} α a b in
+    ◌≡◌ {0} {A = Ω} s2 s3
+beq_iff_eq-simp_1 = λ α. λ cα. λ i1. λ i2. λ a. λ b.
+  let s1 : Bool = i1.beq a b in
+  let s2 : Ω = Eqᵖ {0} Bool s1 true in
+  let s3 : Ω = Eqᵖ {ℓu_1} α a b in
+  let s4 : ◌↔◌ {0, ℓu_1} (◌≡◌ {0} {A = Bool} s1 true) (◌≡◌ {ℓu_1} {A = α} a b) = beq_iff_eq {ℓu_1}
+  α cα i1 i2 a b in
+  propext {a = s2} {b = s3} (λ a1. ≡ᵖ_intro {ℓu_1} α a b (s4.0 (≡ᵖ_elim {0} Bool Bool-coded s1 true
+  a1)), λ a1. ≡ᵖ_intro {0} Bool s1 true (s4.1 (≡ᵖ_elim {ℓu_1} α cα a b a1)))
+
+abbrev pub inst_lawful_b_eq {ℓu_1} : (α : Type ℓu_1) → (cα : Coded {ℓu_1} α) → (i1 : DecidableEq {ℓu_1}
+    α) →
+    let s1 : BEq {ℓu_1} α = inst_b_eq_of_decidable_eq {ℓu_1} {α = α} ⦃i1 = i1⦄ in
+    LawfulBEq {ℓu_1} α ⦃i1 = s1⦄
+inst_lawful_b_eq = λ α. λ cα. λ i1.
+  let s1 : BEq {ℓu_1} α = inst_b_eq_of_decidable_eq {ℓu_1} {α = α} ⦃i1 = i1⦄ in
+  LawfulBEq-mk {ℓu_1} {α = α} ⦃i1 = s1⦄ ⦃toReflBEq = ReflBEq-mk {ℓu_1} {α = α} ⦃i1 = s1⦄ (λ a. ≡ᵖ_intro {0}
+  Bool (i1 a a).decide true (of_decide-eq_self_eq_true {ℓu_1} α cα i1 a))⦄ (λ a b. of_decide-eq_true (Eqᵖ {ℓu_1}
+  α a b) (i1 a b))
+
+abbrev pub inst_lawful_b_eq_string : LawfulBEq {0} String ⦃i1 = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄⦄
+inst_lawful_b_eq_string = inst_lawful_b_eq {0} String String-coded inst_decidable_eq_string
+
+abbrev pub decidable_of_decidable_of_iff : {p q : Ω} ⦃dp : Decidable p⦄ (h : El (Iffᵖ p q)) → Decidable
+    q
+decidable_of_decidable_of_iff {p} {q} ⦃dp⦄ h = record { decide = dp.decide; reflects_decide = record { out = decidable_of_decidable_of_iff-match_1
+  p (λ dp1. Bool-Reflectsᵖ dp1.decide q) dp (↔ᵖ_mp p (Bool-Reflectsᵖ true q) h) (λ hp. ∀ᵖ_intro {0}
+  (El q) (λ _. Falseᵖ) (λ hq. void {0} (El Falseᵖ) (hp (↔ᵖ_mpr p q h hq)))) } }

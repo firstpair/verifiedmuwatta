@@ -1,0 +1,351 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B18 use Muwatta-B18-r1, Muwatta-B18-r10, Muwatta-B18-r11,
+    Muwatta-B18-r12, Muwatta-B18-r13, Muwatta-B18-r14, Muwatta-B18-r15, Muwatta-B18-r16,
+    Muwatta-B18-r17, Muwatta-B18-r19, Muwatta-B18-r2, Muwatta-B18-r20, Muwatta-B18-r21,
+    Muwatta-B18-r22, Muwatta-B18-r23, Muwatta-B18-r24, Muwatta-B18-r25, Muwatta-B18-r26,
+    Muwatta-B18-r28, Muwatta-B18-r29, Muwatta-B18-r3, Muwatta-B18-r30, Muwatta-B18-r31,
+    Muwatta-B18-r32, Muwatta-B18-r33, Muwatta-B18-r34, Muwatta-B18-r36, Muwatta-B18-r38,
+    Muwatta-B18-r39, Muwatta-B18-r44, Muwatta-B18-r45, Muwatta-B18-r46, Muwatta-B18-r47,
+    Muwatta-B18-r48, Muwatta-B18-r49, Muwatta-B18-r5, Muwatta-B18-r50, Muwatta-B18-r53,
+    Muwatta-B18-r54, Muwatta-B18-r56, Muwatta-B18-r57, Muwatta-B18-r58, Muwatta-B18-r59,
+    Muwatta-B18-r6, Muwatta-B18-r7, Muwatta-B18-r8, Muwatta-B18-r9
+from ml.VerifiedMuwatta.Links.B18 use r29_link2 as r29_link2′, r38_link2 as r38_link2′, r9_link1 as
+    r9_link1′, r44_link2 as r44_link2′, r6_link1 as r6_link1′, r26_link1 as r26_link1′, r8_link1 as
+    r8_link1′, r39_link2 as r39_link2′, r3_link1 as r3_link1′, r9_link2 as r9_link2′, r10_link3 as
+    r10_link3′, r23_link2 as r23_link2′, r33_link3 as r33_link3′, r19_link1 as r19_link1′, r24_link1
+    as r24_link1′, r58_link1 as r58_link1′, r57_link3 as r57_link3′, r25_link1 as r25_link1′,
+    r19_link2 as r19_link2′, r59_link3 as r59_link3′, r10_link2 as r10_link2′, r15_link1 as
+    r15_link1′, r21_link1 as r21_link1′, r6_link2 as r6_link2′, r8_link2 as r8_link2′, r32_link2 as
+    r32_link2′, r2_link2 as r2_link2′, r29_link1 as r29_link1′, r32_link1 as r32_link1′, r53_link1
+    as r53_link1′, r58_link3 as r58_link3′, r11_link1 as r11_link1′, r7_link2 as r7_link2′,
+    r20_link1 as r20_link1′, r50_link1 as r50_link1′, r28_link2 as r28_link2′, r28_link3 as
+    r28_link3′, r10_link1 as r10_link1′, r36_link2 as r36_link2′, r57_link2 as r57_link2′, r39_link3
+    as r39_link3′, r17_link1 as r17_link1′, r58_link2 as r58_link2′, r21_link3 as r21_link3′,
+    r5_link2 as r5_link2′, r30_link1 as r30_link1′, r49_link1 as r49_link1′, r3_link2 as r3_link2′,
+    r7_link1 as r7_link1′, r21_link2 as r21_link2′, r24_link2 as r24_link2′, r14_link1 as
+    r14_link1′, r26_link2 as r26_link2′, r39_link1 as r39_link1′, r47_link1 as r47_link1′, r31_link1
+    as r31_link1′, r33_link1 as r33_link1′, r54_link1 as r54_link1′, r1_link2 as r1_link2′,
+    r48_link1 as r48_link1′, r46_link1 as r46_link1′, r13_link2 as r13_link2′, r28_link1 as
+    r28_link1′, r44_link1 as r44_link1′, r14_link2 as r14_link2′, r13_link1 as r13_link1′, r14_link3
+    as r14_link3′, r12_link1 as r12_link1′, r23_link1 as r23_link1′, r57_link1 as r57_link1′,
+    r34_link1 as r34_link1′, r1_link1 as r1_link1′, r53_link2 as r53_link2′, r54_link2 as
+    r54_link2′, r16_link1 as r16_link1′, r33_link2 as r33_link2′, r45_link1 as r45_link1′, r30_link2
+    as r30_link2′, r47_link2 as r47_link2′, r2_link1 as r2_link1′, r59_link2 as r59_link2′,
+    r36_link3 as r36_link3′, r5_link1 as r5_link1′, r38_link1 as r38_link1′, r56_link1 as
+    r56_link1′, r59_link1 as r59_link1′, r22_link1 as r22_link1′, r34_link2 as r34_link2′, r36_link1
+    as r36_link1′
+
+pub r29_link2 : Muwatta-Link Muwatta-B18-r29 10 [ "سعيد", "بن",
+       "المسيب" ]
+r29_link2 = r29_link2′
+
+pub r38_link2 : Muwatta-Link Muwatta-B18-r38 7 [ "عبد", "الله", "بن",
+       "عمر" ]
+r38_link2 = r38_link2′
+
+pub r9_link1 : Muwatta-Link Muwatta-B18-r9 5 [ "عبد", "الله", "بن",
+       "عبد", "الرحمن", "بن",
+       "معمر",
+       "الأنصاري،" ]
+r9_link1 = r9_link1′
+
+pub r44_link2 : Muwatta-Link Muwatta-B18-r44 9 [ "أخيه", "خالد", "بن",
+       "أسلم،" ]
+r44_link2 = r44_link2′
+
+pub r6_link1 : Muwatta-Link Muwatta-B18-r6 5 [ "أبي", "حازم", "بن",
+       "دينار،" ]
+r6_link1 = r6_link1′
+
+pub r26_link1 : Muwatta-Link Muwatta-B18-r26 4 [ "هشام", "بن", "عروة،" ]
+r26_link1 = r26_link1′
+
+pub r8_link1 : Muwatta-Link Muwatta-B18-r8 4 [ "ابن", "شهاب،" ]
+r8_link1 = r8_link1′
+
+pub r39_link2 : Muwatta-Link Muwatta-B18-r39 7 [ "الأعرج،" ]
+r39_link2 = r39_link2′
+
+pub r3_link1 : Muwatta-Link Muwatta-B18-r3 4 [ "ثور", "بن", "زيد",
+       "الديلي،" ]
+r3_link1 = r3_link1′
+
+pub r9_link2 : Muwatta-Link Muwatta-B18-r9 14 [ "أبي", "يونس" ]
+r9_link2 = r9_link2′
+
+pub r10_link3 : Muwatta-Link Muwatta-B18-r10 19 [ "عائشة،", "وأم",
+       "سلمة", "زوجي",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم" ]
+r10_link3 = r10_link3′
+
+pub r23_link2 : Muwatta-Link Muwatta-B18-r23 7 [ "أنس", "بن", "مالك" ]
+r23_link2 = r23_link2′
+
+pub r33_link3 : Muwatta-Link Muwatta-B18-r33 11 [ "عائشة" ]
+r33_link3 = r33_link3′
+
+pub r19_link1 : Muwatta-Link Muwatta-B18-r19 4 [ "زيد", "بن", "أسلم،" ]
+r19_link1 = r19_link1′
+
+pub r24_link1 : Muwatta-Link Muwatta-B18-r24 5 [ "هشام", "بن", "عروة،" ]
+r24_link1 = r24_link1′
+
+pub r58_link1 : Muwatta-Link Muwatta-B18-r58 4 [ "أبي", "الزناد،" ]
+r58_link1 = r58_link1′
+
+pub r57_link3 : Muwatta-Link Muwatta-B18-r57 9 [ "أبي", "هريرة،" ]
+r57_link3 = r57_link3′
+
+pub r25_link1 : Muwatta-Link Muwatta-B18-r25 4 [ "نافع،" ]
+r25_link1 = r25_link1′
+
+pub r19_link2 : Muwatta-Link Muwatta-B18-r19 8 [ "عطاء", "بن", "يسار،" ]
+r19_link2 = r19_link2′
+
+pub r59_link3 : Muwatta-Link Muwatta-B18-r59 12 [ "أبي", "هريرة،" ]
+r59_link3 = r59_link3′
+
+pub r10_link2 : Muwatta-Link Muwatta-B18-r10 9 [ "أبي", "بكر", "بن", "عبد",
+       "الرحمن", "بن",
+       "الحارث", "بن",
+       "هشام،" ]
+r10_link2 = r10_link2′
+
+pub r15_link1 : Muwatta-Link Muwatta-B18-r15 4 [ "يحيى", "بن", "سعيد،" ]
+r15_link1 = r15_link1′
+
+pub r21_link1 : Muwatta-Link Muwatta-B18-r21 5 [ "ابن", "شهاب،" ]
+r21_link1 = r21_link1′
+
+pub r6_link2 : Muwatta-Link Muwatta-B18-r6 10 [ "سهل", "بن", "سعد",
+       "الساعدي،" ]
+r6_link2 = r6_link2′
+
+pub r8_link2 : Muwatta-Link Muwatta-B18-r8 7 [ "حميد", "بن", "عبد",
+       "الرحمن،" ]
+r8_link2 = r8_link2′
+
+pub r32_link2 : Muwatta-Link Muwatta-B18-r32 8 [ "أبيه" ]
+r32_link2 = r32_link2′
+
+pub r2_link2 : Muwatta-Link Muwatta-B18-r2 9 [ "عبد", "الله", "بن",
+       "عمر" ]
+r2_link2 = r2_link2′
+
+pub r29_link1 : Muwatta-Link Muwatta-B18-r29 4 [ "عطاء", "بن", "عبد",
+       "الله",
+       "الخراساني،" ]
+r29_link1 = r29_link1′
+
+pub r32_link1 : Muwatta-Link Muwatta-B18-r32 4 [ "هشام", "بن", "عروة،" ]
+r32_link1 = r32_link1′
+
+pub r53_link1 : Muwatta-Link Muwatta-B18-r53 4 [ "عبد", "الرحمن", "بن",
+       "القاسم،" ]
+r53_link1 = r53_link1′
+
+pub r58_link3 : Muwatta-Link Muwatta-B18-r58 9 [ "أبي", "هريرة،" ]
+r58_link3 = r58_link3′
+
+pub r11_link1 : Muwatta-Link Muwatta-B18-r11 4 [ "سمي" ]
+r11_link1 = r11_link1′
+
+pub r7_link2 : Muwatta-Link Muwatta-B18-r7 10 [ "سعيد", "بن",
+       "المسيب،" ]
+r7_link2 = r7_link2′
+
+pub r20_link1 : Muwatta-Link Muwatta-B18-r20 4 [ "نافع،" ]
+r20_link1 = r20_link1′
+
+pub r50_link1 : Muwatta-Link Muwatta-B18-r50 5 [ "ابن", "شهاب،" ]
+r50_link1 = r50_link1′
+
+pub r28_link2 : Muwatta-Link Muwatta-B18-r28 8 [ "حميد", "بن", "عبد",
+       "الرحمن", "بن",
+       "عوف،" ]
+r28_link2 = r28_link2′
+
+pub r28_link3 : Muwatta-Link Muwatta-B18-r28 15 [ "أبي", "هريرة" ]
+r28_link3 = r28_link3′
+
+pub r10_link1 : Muwatta-Link Muwatta-B18-r10 4 [ "عبد", "ربه", "بن",
+       "سعيد،" ]
+r10_link1 = r10_link1′
+
+pub r36_link2 : Muwatta-Link Muwatta-B18-r36 11 [ "الأعرج،" ]
+r36_link2 = r36_link2′
+
+pub r57_link2 : Muwatta-Link Muwatta-B18-r57 7 [ "الأعرج،" ]
+r57_link2 = r57_link2′
+
+pub r39_link3 : Muwatta-Link Muwatta-B18-r39 9 [ "أبي", "هريرة،" ]
+r39_link3 = r39_link3′
+
+pub r17_link1 : Muwatta-Link Muwatta-B18-r17 4 [ "زيد", "بن", "أسلم،" ]
+r17_link1 = r17_link1′
+
+pub r58_link2 : Muwatta-Link Muwatta-B18-r58 7 [ "الأعرج،" ]
+r58_link2 = r58_link2′
+
+pub r21_link3 : Muwatta-Link Muwatta-B18-r21 18 [ "عبد", "الله", "بن",
+       "عباس" ]
+r21_link3 = r21_link3′
+
+pub r5_link2 : Muwatta-Link Muwatta-B18-r5 7 [ "عبد", "الله", "بن",
+       "عمر" ]
+r5_link2 = r5_link2′
+
+pub r30_link1 : Muwatta-Link Muwatta-B18-r30 5 [ "نافع،" ]
+r30_link1 = r30_link1′
+
+pub r49_link1 : Muwatta-Link Muwatta-B18-r49 4 [ "حميد", "بن", "قيس",
+       "المكي،" ]
+r49_link1 = r49_link1′
+
+pub r3_link2 : Muwatta-Link Muwatta-B18-r3 9 [ "عبد", "الله", "بن",
+       "عباس" ]
+r3_link2 = r3_link2′
+
+pub r7_link1 : Muwatta-Link Muwatta-B18-r7 4 [ "عبد", "الرحمن", "بن",
+       "حرملة",
+       "الأسلمي" ]
+r7_link1 = r7_link1′
+
+pub r21_link2 : Muwatta-Link Muwatta-B18-r21 8 [ "عبيد", "الله", "بن",
+       "عبد", "الله", "بن",
+       "عتبة", "بن",
+       "مسعود،" ]
+r21_link2 = r21_link2′
+
+pub r24_link2 : Muwatta-Link Muwatta-B18-r24 9 [ "أبيه،" ]
+r24_link2 = r24_link2′
+
+pub r14_link1 : Muwatta-Link Muwatta-B18-r14 4 [ "هشام", "بن", "عروة،" ]
+r14_link1 = r14_link1′
+
+pub r26_link2 : Muwatta-Link Muwatta-B18-r26 8 [ "أبيه" ]
+r26_link2 = r26_link2′
+
+pub r39_link1 : Muwatta-Link Muwatta-B18-r39 4 [ "أبي", "الزناد،" ]
+r39_link1 = r39_link1′
+
+pub r47_link1 : Muwatta-Link Muwatta-B18-r47 4 [ "نافع،" ]
+r47_link1 = r47_link1′
+
+pub r31_link1 : Muwatta-Link Muwatta-B18-r31 4 [ "ابن", "شهاب،" ]
+r31_link1 = r31_link1′
+
+pub r33_link1 : Muwatta-Link Muwatta-B18-r33 5 [ "هشام", "بن", "عروة،" ]
+r33_link1 = r33_link1′
+
+pub r54_link1 : Muwatta-Link Muwatta-B18-r54 5 [ "يحيى", "بن", "سعيد،" ]
+r54_link1 = r54_link1′
+
+pub r1_link2 : Muwatta-Link Muwatta-B18-r1 7 [ "عبد", "الله", "بن",
+       "عمر،" ]
+r1_link2 = r1_link2′
+
+pub r48_link1 : Muwatta-Link Muwatta-B18-r48 4 [ "يحيى", "بن", "سعيد،" ]
+r48_link1 = r48_link1′
+
+pub r46_link1 : Muwatta-Link Muwatta-B18-r46 4 [ "ابن", "شهاب،" ]
+r46_link1 = r46_link1′
+
+pub r13_link2 : Muwatta-Link Muwatta-B18-r13 9 [ "عطاء", "بن", "يسار،" ]
+r13_link2 = r13_link2′
+
+pub r28_link1 : Muwatta-Link Muwatta-B18-r28 5 [ "ابن", "شهاب،" ]
+r28_link1 = r28_link1′
+
+pub r44_link1 : Muwatta-Link Muwatta-B18-r44 5 [ "زيد", "بن", "أسلم،" ]
+r44_link1 = r44_link1′
+
+pub r14_link2 : Muwatta-Link Muwatta-B18-r14 8 [ "أبيه،" ]
+r14_link2 = r14_link2′
+
+pub r13_link1 : Muwatta-Link Muwatta-B18-r13 5 [ "زيد", "بن", "أسلم،" ]
+r13_link1 = r13_link1′
+
+pub r14_link3 : Muwatta-Link Muwatta-B18-r14 10 [ "عائشة", "أم",
+       "المؤمنين", "رضي",
+       "الله", "عنها" ]
+r14_link3 = r14_link3′
+
+pub r12_link1 : Muwatta-Link Muwatta-B18-r12 4 [ "سمي" ]
+r12_link1 = r12_link1′
+
+pub r23_link1 : Muwatta-Link Muwatta-B18-r23 4 [ "حميد", "الطويل،" ]
+r23_link1 = r23_link1′
+
+pub r57_link1 : Muwatta-Link Muwatta-B18-r57 4 [ "أبي", "الزناد،" ]
+r57_link1 = r57_link1′
+
+pub r34_link1 : Muwatta-Link Muwatta-B18-r34 4 [ "ابن", "شهاب،" ]
+r34_link1 = r34_link1′
+
+pub r1_link1 : Muwatta-Link Muwatta-B18-r1 5 [ "نافع،" ]
+r1_link1 = r1_link1′
+
+pub r53_link2 : Muwatta-Link Muwatta-B18-r53 9 [ "أبيه" ]
+r53_link2 = r53_link2′
+
+pub r54_link2 : Muwatta-Link Muwatta-B18-r54 9 [ "أبي", "سلمة", "بن",
+       "عبد", "الرحمن،" ]
+r54_link2 = r54_link2′
+
+pub r16_link1 : Muwatta-Link Muwatta-B18-r16 4 [ "أبي", "النضر" ]
+r16_link1 = r16_link1′
+
+pub r33_link2 : Muwatta-Link Muwatta-B18-r33 9 [ "أبيه،" ]
+r33_link2 = r33_link2′
+
+pub r45_link1 : Muwatta-Link Muwatta-B18-r45 4 [ "نافع،" ]
+r45_link1 = r45_link1′
+
+pub r30_link2 : Muwatta-Link Muwatta-B18-r30 7 [ "عبد", "الله", "بن",
+       "عمر" ]
+r30_link2 = r30_link2′
+
+pub r47_link2 : Muwatta-Link Muwatta-B18-r47 6 [ "عبد", "الله", "بن",
+       "عمر،" ]
+r47_link2 = r47_link2′
+
+pub r2_link1 : Muwatta-Link Muwatta-B18-r2 4 [ "عبد", "الله", "بن",
+       "دينار،" ]
+r2_link1 = r2_link1′
+
+pub r59_link2 : Muwatta-Link Muwatta-B18-r59 10 [ "أبيه" ]
+r59_link2 = r59_link2′
+
+pub r36_link3 : Muwatta-Link Muwatta-B18-r36 13 [ "أبي", "هريرة" ]
+r36_link3 = r36_link3′
+
+pub r5_link1 : Muwatta-Link Muwatta-B18-r5 5 [ "نافع،" ]
+r5_link1 = r5_link1′
+
+pub r38_link1 : Muwatta-Link Muwatta-B18-r38 5 [ "نافع،" ]
+r38_link1 = r38_link1′
+
+pub r56_link1 : Muwatta-Link Muwatta-B18-r56 5 [ "أبي", "النضر" ]
+r56_link1 = r56_link1′
+
+pub r59_link1 : Muwatta-Link Muwatta-B18-r59 4 [ "عمه", "أبي", "سهيل",
+       "بن", "مالك،" ]
+r59_link1 = r59_link1′
+
+pub r22_link1 : Muwatta-Link Muwatta-B18-r22 4 [ "سمي" ]
+r22_link1 = r22_link1′
+
+pub r34_link2 : Muwatta-Link Muwatta-B18-r34 7 [ "حميد", "بن", "عبد",
+       "الرحمن", "بن", "عوف" ]
+r34_link2 = r34_link2′
+
+pub r36_link1 : Muwatta-Link Muwatta-B18-r36 5 [ "محمد", "بن", "يحيى",
+       "بن", "حبان،" ]
+r36_link1 = r36_link1′

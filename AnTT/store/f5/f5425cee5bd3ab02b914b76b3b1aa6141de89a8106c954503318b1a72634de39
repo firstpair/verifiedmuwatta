@@ -1,0 +1,29 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B35 use Muwatta-B35-r1, Muwatta-B35-r4
+
+pub r4_link1 : Muwatta-Link Muwatta-B35-r4 5 [ "محمد", "بن", "عمارة،" ]
+r4_link1 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B35-r4 5 [ "محمد", "بن", "عمارة،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r4_link2 : Muwatta-Link Muwatta-B35-r4 9 [ "أبي", "بكر", "بن", "حزم،" ]
+r4_link2 =
+  let s1 = List {0} String in
+  let s3 : s1 = words_at Muwatta-B35-r4 9 [ "أبي", "بكر", "بن", "حزم،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s3 s3 (rfl {0} {α = s1} {a = s3}) }
+
+pub r1_link2 : Muwatta-Link Muwatta-B35-r1 8 [ "سعيد", "بن", "المسيب،", "وعن", "أبي", "سلمة", "بن", "عبد", "الرحمن", "بن", "عوف،" ]
+r1_link2 =
+  let s1 = List {0} String in
+  let s10 : s1 = words_at Muwatta-B35-r1 8 [ "سعيد", "بن", "المسيب،", "وعن", "أبي", "سلمة", "بن", "عبد", "الرحمن", "بن", "عوف،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s10 s10 (rfl {0} {α = s1} {a = s10}) }
+
+pub r1_link1 : Muwatta-Link Muwatta-B35-r1 5 [ "ابن", "شهاب،" ]
+r1_link1 =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B35-r1 5 [ "ابن", "شهاب،" ] in
+  record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }

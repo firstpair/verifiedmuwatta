@@ -1,0 +1,209 @@
+from ml.LeanText use [], strLit, ◌∷◌
+from ml.Base.Cases use or_rec, or_recᵖ, void
+from ml.Base.Classes use Membership-mem
+from ml.Base.Codes use Ω-coded
+from ml.Base.Data use Bool, true, ℕ, ℕ_coded
+from ml.Base.Explicit use Andᵖ, El-coded', Eqᵖ, Falseᵖ, Notᵖ, Orᵖ, Trueᵖ, ¬ᵖ_elim, ∀ᵖ_elim, ∀ᵖ_intro,
+    ∧ᵖ_intro, ∧ᵖ_left, ∧ᵖ_right, ∨ᵖ_elim, ≡ᵖ_elim, ≡ᵖ_intro, ⊤ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Iter use Coded
+from ml.Base.Lemmas use Eq-symm, rfl
+from ml.Base.Logic use Allᵖ
+from ml.Base.Primitives use Eq-refl
+from ml.Base.Prop use El, Ω
+from ml.Base.Short use ∨ᵖ_left, ∨ᵖ_right
+from ml.Init.Core use inst_lawful_b_eq_string
+from ml.Init.Data.List.Basic use List-drop, List-elem, List-get_last,
+    List-inst_decidable_mem_of_lawful_b_eq, List-inst_membership
+from ml.Init.Data.List.Lemmas use List-cons-ne-nil, List-get_last-cons
+from ml.Init.Prelude use BEq, Bool-beq, Bool-not, List, List-Below, List-brec_on, List-cases_on,
+    List-cons-con, List-nil-con, PProd, PUnit-unit, String, String-coded, inst_b_eq_of_decidable_eq,
+    inst_decidable_eq_nat, inst_decidable_eq_string, inst_decidable_not, of_decide-eq_true
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B09 use Muwatta-B09-r65
+from std.Logic use ◌∨₁◌
+from std.Path use ◌≡◌
+
+pub record Hearing (P : Type 0) : Type 0 where
+  pub heard : P → P → Ω
+
+abbrev pub Unbrokenᵖ : {P : Type 0} (h : Hearing P) (a : List {0} P) → Ω
+Unbrokenᵖ {P} h a = (elim a as (λ t. PProd {0, 0} Ω (List-Below {0, 0} {α = P} {motive = λ _. Ω} ⦃cmotive = λ _. Ω-coded⦄
+  t)) [ List-nil-con ↦ record { fst = Trueᵖ; snd = PUnit-unit {0} } | List-cons-con head (tail → tail_ih) ↦ record {
+  fst = (elim tail as (λ t. List-Below {0, 0} {α = P} {motive = λ _. Ω} ⦃cmotive = λ _. Ω-coded⦄ (List-cons-con
+  head t) → Ω) [ List-nil-con ↦ λ _. Trueᵖ | List-cons-con head1 _ ↦ λ x. Andᵖ (h.heard head head1)
+  x.fst ]) tail_ih; snd = tail_ih } ]).fst
+
+pub record Unbroken {P : Type 0} (h : Hearing P) (a : List {0} P) : Type 0 where
+  pub out : El (Unbrokenᵖ {P = P} h a)
+
+abbrev pub sample : Hearing ℕ
+sample = record { heard = λ a b. Andᵖ (Eqᵖ {0} ℕ a 0) (Eqᵖ {0} ℕ b 1) }
+
+pub listed_is_not_unbroken : Unbroken {P = ℕ} sample (List-cons-con 0 (List-cons-con 1 (List-cons-con 2 List-nil-con))) →
+    ⊥
+listed_is_not_unbroken =
+  let s1 : Ω = Eqᵖ {0} ℕ 1 0 in
+  λ h. ⊥ᵖ_elim (∀ᵖ_elim {0} (El s1) (λ _. Falseᵖ) (of_decide-eq_true (Notᵖ s1) (inst_decidable_not
+  {p = s1} ⦃dp = inst_decidable_eq_nat 1 0⦄) (λ _. true)) (∧ᵖ_left s1 (Eqᵖ {0} ℕ 2 1) (∧ᵖ_left
+  ((sample).heard 1 2) (Unbrokenᵖ {P = ℕ} sample (List-cons-con 2 List-nil-con)) (∧ᵖ_right ((sample).heard
+  0 1) (Unbrokenᵖ {P = ℕ} sample (List-cons-con 1 (List-cons-con 2 List-nil-con))) h.out))))
+
+abbrev pub Reachesᵖ : {P : Type 0} (h : Hearing P) (a c : P) → Ω
+Reachesᵖ {P} h a c = Allᵖ {0} (P → P → Ω) (λ R. Allᵖ {0} (El (Allᵖ {0} P (λ x. R x x))) (λ _. Allᵖ {0}
+  (El (Allᵖ {0} P (λ x. Allᵖ {0} P (λ y. Allᵖ {0} P (λ z. Allᵖ {0} (El (h.heard x y)) (λ _. Allᵖ {0}
+  (El (R y z)) (λ _. R x z))))))) (λ _. R a c)))
+
+pub record Reaches {P : Type 0} (h : Hearing P) (a c : P) : Type 0 where
+  pub out : El (Reachesᵖ {P = P} h a c)
+
+abbrev pub unbroken_reaches-f : (P : Type 0) →
+    let s1 = List-cons-ne-nil {0} P in
+    (cP : Coded {0} P) →
+    let s2 = List-get_last {0} {α = P} ⦃cα = cP⦄ in
+    (h : Hearing P) → (x : List {0} P) → (f : List-Below {0, 0} {α = P} {motive = λ x1. El (Allᵖ {0} P (λ x2. Allᵖ {0}
+    (El (Unbrokenᵖ {P = P} h (List-cons-con x2 x1))) (λ _. Reachesᵖ {P = P} h x2 (s2 (List-cons-con x2 x1)
+    (s1 x2 x1)))))} ⦃cmotive = λ x1. El-coded' (Allᵖ {0} P (λ x2. Allᵖ {0} (El (Unbrokenᵖ {P = P} h (List-cons-con
+    x2 x1))) (λ _. Reachesᵖ {P = P} h x2 (s2 (List-cons-con x2 x1) (s1 x2 x1)))))⦄ x) → (x' : P) → (x'' : Unbroken
+    {P = P} h (List-cons-con x' x)) → Reaches {P = P} h x' (s2 (List-cons-con x' x) (s1 x' x))
+unbroken_reaches-f = λ P.
+  let s1 = List-cons-ne-nil {0} P in
+  λ cP.
+  let s2 = List-get_last {0} {α = P} ⦃cα = cP⦄ in
+  λ h. λ x. λ f. λ x'. λ x''.
+  let s3 = P → P → Ω in
+  let s4 : P = s2 (List-cons-con x' List-nil-con) (s1 x' List-nil-con) in
+  List-cases_on {0, 0} {α = P} {motive = λ x1. Unbroken {P = P} h (List-cons-con x' x1) → List-Below {0, 0}
+  {α = P} {motive = λ x2. El (Allᵖ {0} P (λ x3. Allᵖ {0} (El (Unbrokenᵖ {P = P} h (List-cons-con x3 x2)))
+  (λ _. Reachesᵖ {P = P} h x3 (s2 (List-cons-con x3 x2) (s1 x3 x2)))))} ⦃cmotive = λ x2. El-coded' (Allᵖ {0}
+  P (λ x3. Allᵖ {0} (El (Unbrokenᵖ {P = P} h (List-cons-con x3 x2))) (λ _. Reachesᵖ {P = P} h x3 (s2 (List-cons-con
+  x3 x2) (s1 x3 x2)))))⦄ x1 → Reaches {P = P} h x' (s2 (List-cons-con x' x1) (s1 x' x1))} x (λ _ _. record {
+  out = ∀ᵖ_intro {0} s3 (λ x1. Allᵖ {0} (El (Allᵖ {0} P (λ x2. x1 x2 x2))) (λ _. Allᵖ {0} (El (Allᵖ {0}
+  P (λ x2. Allᵖ {0} P (λ y. Allᵖ {0} P (λ z. Allᵖ {0} (El (h.heard x2 y)) (λ _. Allᵖ {0} (El (x1 y z))
+  (λ _. x1 x2 z))))))) (λ _. x1 x' s4))) (λ x1.
+  let s5 = El (Allᵖ {0} P (λ x2. Allᵖ {0} P (λ y. Allᵖ {0} P (λ z. Allᵖ {0} (El (h.heard x2 y)) (λ _. Allᵖ {0}
+  (El (x1 y z)) (λ _. x1 x2 z)))))) in
+  let s6 : Ω = x1 x' s4 in
+  ∀ᵖ_intro {0} (El (Allᵖ {0} P (λ x2. x1 x2 x2))) (λ _. Allᵖ {0} s5 (λ _. s6)) (λ here. ∀ᵖ_intro {0}
+  s5 (λ _. s6) (λ _. ∀ᵖ_elim {0} P (λ x2. x1 x2 x2) here x'))) }) (λ head tail hu x1.
+  let s5 : Ω = h.heard x' head in
+  let s6 : P = s2 (List-cons-con x' (List-cons-con head tail)) (s1 x' (List-cons-con head tail)) in
+  let s7 : P = s2 (List-cons-con head tail) (s1 head tail) in
+  let s8 : Ω = Unbrokenᵖ {P = P} h (List-cons-con head tail) in
+  record { out = ∀ᵖ_intro {0} s3 (λ R. Allᵖ {0} (El (Allᵖ {0} P (λ z. R z z))) (λ _. Allᵖ {0} (El (Allᵖ {0}
+  P (λ z. Allᵖ {0} P (λ y. Allᵖ {0} P (λ x2. Allᵖ {0} (El (h.heard z y)) (λ _. Allᵖ {0} (El (R y x2))
+  (λ _. R z x2))))))) (λ _. R x' s6))) (λ R.
+  let s9 = El (Allᵖ {0} P (λ x2. R x2 x2)) in
+  let s10 = El (Allᵖ {0} P (λ x2. Allᵖ {0} P (λ y. Allᵖ {0} P (λ z. Allᵖ {0} (El (h.heard x2 y)) (λ _. Allᵖ {0}
+  (El (R y z)) (λ _. R x2 z)))))) in
+  let s11 : Ω = R x' s6 in
+  let s12 : Ω = R head s7 in
+  let s13 = El s12 in
+  let s14 : Ω = R x' s7 in
+  ∀ᵖ_intro {0} s9 (λ _. Allᵖ {0} s10 (λ _. s11)) (λ here. ∀ᵖ_intro {0} s10 (λ _. s11) (λ step. coe 1 0 (i. El
+  (R x' (List-get_last-cons {0} P cP x' (List-cons-con head tail) (s1 head tail) i))) (∀ᵖ_elim {0} s13 (λ _. s14)
+  (∀ᵖ_elim {0} (El s5) (λ _. Allᵖ {0} s13 (λ _. s14)) (∀ᵖ_elim {0} P (λ x2. Allᵖ {0} (El s5) (λ _. Allᵖ {0}
+  (El (R head x2)) (λ _. R x' x2))) (∀ᵖ_elim {0} P (λ x2. Allᵖ {0} P (λ y. Allᵖ {0} (El (h.heard x' x2))
+  (λ _. Allᵖ {0} (El (R x2 y)) (λ _. R x' y)))) (∀ᵖ_elim {0} P (λ x2. Allᵖ {0} P (λ y. Allᵖ {0} P
+  (λ z. Allᵖ {0} (El (h.heard x2 y)) (λ _. Allᵖ {0} (El (R y z)) (λ _. R x2 z))))) step x') head) s7) (∧ᵖ_left
+  s5 s8 hu.out)) (∀ᵖ_elim {0} s10 (λ _. s12) (∀ᵖ_elim {0} s9 (λ _. Allᵖ {0} s10 (λ _. s12)) (∀ᵖ_elim {0}
+  s3 (λ R1. Allᵖ {0} (El (Allᵖ {0} P (λ z. R1 z z))) (λ _. Allᵖ {0} (El (Allᵖ {0} P (λ z. Allᵖ {0}
+  P (λ y. Allᵖ {0} P (λ x2. Allᵖ {0} (El (h.heard z y)) (λ _. Allᵖ {0} (El (R1 y x2)) (λ _. R1 z x2)))))))
+  (λ _. R1 head s7))) (∀ᵖ_elim {0} (El s8) (λ _. Reachesᵖ {P = P} h head s7) (∀ᵖ_elim {0} P (λ y. Allᵖ {0}
+  (El (Unbrokenᵖ {P = P} h (List-cons-con y tail))) (λ _. Reachesᵖ {P = P} h y (s2 (List-cons-con y tail) (s1
+  y tail)))) x1.fst head) (∧ᵖ_right s5 s8 hu.out)) R) here) step))))) }) x'' f
+
+pub unbroken_reaches : {P : Type 0} ⦃cP : Coded {0} P⦄ (h : Hearing P) (rest : List {0} P) (a : P) (a' : Unbroken
+    {P = P} h (List-cons-con a rest)) → Reaches {P = P} h a (List-get_last {0} {α = P} ⦃cα = cP⦄ (List-cons-con
+    a rest) (List-cons-ne-nil {0} P a rest))
+unbroken_reaches {P} ⦃cP⦄ h rest a a' = record { out = ∀ᵖ_elim {0} (El (Unbrokenᵖ {P = P} h (List-cons-con
+  a rest))) (λ _. Reachesᵖ {P = P} h a (List-get_last {0} {α = P} ⦃cα = cP⦄ (List-cons-con a rest) (List-cons-ne-nil {0}
+  P a rest))) (∀ᵖ_elim {0} P (λ a1. Allᵖ {0} (El (Unbrokenᵖ {P = P} h (List-cons-con a1 rest))) (λ _. Reachesᵖ
+  {P = P} h a1 (List-get_last {0} {α = P} ⦃cα = cP⦄ (List-cons-con a1 rest) (List-cons-ne-nil {0} P a1 rest))))
+  (List-brec_on {0, 0} {α = P} {motive = λ rest1. El (Allᵖ {0} P (λ a1. Allᵖ {0} (El (Unbrokenᵖ {P = P}
+  h (List-cons-con a1 rest1))) (λ _. Reachesᵖ {P = P} h a1 (List-get_last {0} {α = P} ⦃cα = cP⦄ (List-cons-con
+  a1 rest1) (List-cons-ne-nil {0} P a1 rest1)))))} ⦃cmotive = λ rest1. El-coded' (Allᵖ {0} P (λ a1. Allᵖ {0}
+  (El (Unbrokenᵖ {P = P} h (List-cons-con a1 rest1))) (λ _. Reachesᵖ {P = P} h a1 (List-get_last {0} {α = P}
+  ⦃cα = cP⦄ (List-cons-con a1 rest1) (List-cons-ne-nil {0} P a1 rest1)))))⦄ rest (λ rest1 f. ∀ᵖ_intro {0}
+  P (λ a1. Allᵖ {0} (El (Unbrokenᵖ {P = P} h (List-cons-con a1 rest1))) (λ _. Reachesᵖ {P = P} h a1 (List-get_last {0}
+  {α = P} ⦃cα = cP⦄ (List-cons-con a1 rest1) (List-cons-ne-nil {0} P a1 rest1)))) (λ x. ∀ᵖ_intro {0}
+  (El (Unbrokenᵖ {P = P} h (List-cons-con x rest1))) (λ _. Reachesᵖ {P = P} h x (List-get_last {0} {α = P}
+  ⦃cα = cP⦄ (List-cons-con x rest1) (List-cons-ne-nil {0} P x rest1))) (λ x1. (unbroken_reaches-f P cP h rest1
+  f x (record { out = x1 })).out)))) a) a'.out }
+
+pub reported_with_no_chain : (Muwatta-Link Muwatta-B09-r65 4 [ "\u{628}\u{644}\u{63a}\u{647}\u{60c}" ]) × (Membership-mem {0, 0} {α = String}
+    {γ = List {0} String} ⦃i = List-inst_membership {0} {α = String}⦄ (List-drop {0} {α = String} ⦃cα = String-coded⦄
+    3 Muwatta-B09-r65) (strLit "\u{639}\u{646}") →
+    ⊥)
+reported_with_no_chain =
+  let s1 = List {0} String in
+  let s2 : s1 = words_at Muwatta-B09-r65 4 [ "\u{628}\u{644}\u{63a}\u{647}\u{60c}" ] in
+  let s3 : s1 = List-drop {0} {α = String} ⦃cα = String-coded⦄ 3 Muwatta-B09-r65 in
+  let s5 : Ω = (List-inst_membership {0} {α = String}).mem s3 (strLit "\u{639}\u{646}") in
+  let s6 : BEq {0} String = inst_b_eq_of_decidable_eq {0} {α = String} ⦃i1 = inst_decidable_eq_string⦄ in
+  (record { out = ≡ᵖ_intro {0} s1 s2 s2 (rfl {0} {α = s1} {a = s2}) }, λ x. ¬ᵖ_elim s5 (of_decide-eq_true
+  (Notᵖ s5) (inst_decidable_not {p = s5} ⦃dp = List-inst_decidable_mem_of_lawful_b_eq {0} {α = String} ⦃cα = String-coded⦄
+  ⦃i1 = s6⦄ ⦃i2 = inst_lawful_b_eq_string⦄ (strLit "\u{639}\u{646}") s3⦄) (Eq-refl {0} {α = Bool} (Bool-not (Bool-beq (List-elem {0}
+  {α = String} ⦃i1 = s6⦄ (strLit "\u{639}\u{646}") s3) true)))) x.out)
+
+pub one_name_is_always_unbroken : {P : Type 0} ⦃cP : Coded {0} P⦄ (h : Hearing P) (a : P) → Unbroken {P = P}
+    h (List-cons-con a List-nil-con)
+one_name_is_always_unbroken {P} ⦃cP⦄ h a = record { out = ⊤ᵖ_intro }
+
+pub sample_reaches : {a c : ℕ} (r : Reaches {P = ℕ} sample a c) → ◌∨₁◌ {0, 0} (◌≡◌ {0} {A = ℕ}
+    a c) ((◌≡◌ {0} {A = ℕ} a 0) × ◌≡◌ {0} {A = ℕ} c 1)
+sample_reaches {a} {c} r =
+  let s1 : Ω = Eqᵖ {0} ℕ a 0 in
+  let s2 : Ω = Eqᵖ {0} ℕ c 1 in
+  let s3 : Ω = Andᵖ s1 s2 in
+  let s4 = El (Allᵖ {0} ℕ (λ a1. Allᵖ {0} ℕ (λ c1. Allᵖ {0} ℕ (λ z. Allᵖ {0} (El ((sample).heard
+  a1 c1)) (λ _. Allᵖ {0} (El (Orᵖ (Eqᵖ {0} ℕ c1 z) (Andᵖ (Eqᵖ {0} ℕ c1 0) (Eqᵖ {0} ℕ z 1))))
+  (λ _. Orᵖ (Eqᵖ {0} ℕ a1 z) (Andᵖ (Eqᵖ {0} ℕ a1 0) (Eqᵖ {0} ℕ z 1)))))))) in
+  let s5 : Ω = Orᵖ (Eqᵖ {0} ℕ a c) s3 in
+  let s6 : Ω = Eqᵖ {0} ℕ 1 0 in
+  ∨ᵖ_elim {0, 0} (Eqᵖ {0} ℕ a c) s3 (◌≡◌ {0} {A = ℕ} a c) ((◌≡◌ {0} {A = ℕ} a 0) × ◌≡◌ {0}
+  {A = ℕ} c 1) (≡ᵖ_elim {0} ℕ ℕ_coded a c) (λ x. (≡ᵖ_elim {0} ℕ ℕ_coded a 0 (∧ᵖ_left s1 s2
+  x), ≡ᵖ_elim {0} ℕ ℕ_coded c 1 (∧ᵖ_right s1 s2 x))) (∀ᵖ_elim {0} s4 (λ _. s5) (∀ᵖ_elim {0}
+  (El (Allᵖ {0} ℕ (λ a1. Orᵖ (Eqᵖ {0} ℕ a1 a1) (Andᵖ (Eqᵖ {0} ℕ a1 0) (Eqᵖ {0} ℕ a1 1)))))
+  (λ _. Allᵖ {0} s4 (λ _. s5)) (∀ᵖ_elim {0} (ℕ → ℕ → Ω) (λ R. Allᵖ {0} (El (Allᵖ {0} ℕ (λ x. R
+  x x))) (λ _. Allᵖ {0} (El (Allᵖ {0} ℕ (λ x. Allᵖ {0} ℕ (λ y. Allᵖ {0} ℕ (λ z. Allᵖ {0} (El
+  ((sample).heard x y)) (λ _. Allᵖ {0} (El (R y z)) (λ _. R x z))))))) (λ _. R a c))) r.out (λ a1 c1. Orᵖ
+  (Eqᵖ {0} ℕ a1 c1) (Andᵖ (Eqᵖ {0} ℕ a1 0) (Eqᵖ {0} ℕ c1 1)))) (∀ᵖ_intro {0} ℕ (λ a1. Orᵖ
+  (Eqᵖ {0} ℕ a1 a1) (Andᵖ (Eqᵖ {0} ℕ a1 0) (Eqᵖ {0} ℕ a1 1))) (λ a1. ∨ᵖ_left (Eqᵖ {0} ℕ a1
+  a1) (Andᵖ (Eqᵖ {0} ℕ a1 0) (Eqᵖ {0} ℕ a1 1)) (≡ᵖ_intro {0} ℕ a1 a1 (λ _. a1))))) (∀ᵖ_intro {0}
+  ℕ (λ a1. Allᵖ {0} ℕ (λ c1. Allᵖ {0} ℕ (λ z. Allᵖ {0} (El ((sample).heard a1 c1)) (λ _. Allᵖ {0}
+  (El (Orᵖ (Eqᵖ {0} ℕ c1 z) (Andᵖ (Eqᵖ {0} ℕ c1 0) (Eqᵖ {0} ℕ z 1)))) (λ _. Orᵖ (Eqᵖ {0} ℕ
+  a1 z) (Andᵖ (Eqᵖ {0} ℕ a1 0) (Eqᵖ {0} ℕ z 1))))))) (λ a1.
+  let s7 : Ω = Eqᵖ {0} ℕ a1 0 in
+  ∀ᵖ_intro {0} ℕ (λ c1. Allᵖ {0} ℕ (λ z. Allᵖ {0} (El ((sample).heard a1 c1)) (λ _. Allᵖ {0} (El
+  (Orᵖ (Eqᵖ {0} ℕ c1 z) (Andᵖ (Eqᵖ {0} ℕ c1 0) (Eqᵖ {0} ℕ z 1)))) (λ _. Orᵖ (Eqᵖ {0} ℕ a1
+  z) (Andᵖ s7 (Eqᵖ {0} ℕ z 1)))))) (λ c1.
+  let s8 = El ((sample).heard a1 c1) in
+  let s9 : Ω = Eqᵖ {0} ℕ c1 0 in
+  let s10 : Ω = Eqᵖ {0} ℕ c1 1 in
+  ∀ᵖ_intro {0} ℕ (λ z. Allᵖ {0} s8 (λ _. Allᵖ {0} (El (Orᵖ (Eqᵖ {0} ℕ c1 z) (Andᵖ s9 (Eqᵖ {0}
+  ℕ z 1)))) (λ _. Orᵖ (Eqᵖ {0} ℕ a1 z) (Andᵖ s7 (Eqᵖ {0} ℕ z 1))))) (λ z.
+  let s11 : Ω = Eqᵖ {0} ℕ z 1 in
+  let s12 : Ω = Andᵖ s9 s11 in
+  let s13 = El (Orᵖ (Eqᵖ {0} ℕ c1 z) s12) in
+  let s14 : Ω = Andᵖ s7 s11 in
+  let s15 : Ω = Orᵖ (Eqᵖ {0} ℕ a1 z) s14 in
+  let s16 = El s15 in
+  ∀ᵖ_intro {0} s8 (λ _. Allᵖ {0} s13 (λ _. s15)) (λ a2.
+  let s17 : El s10 = ∧ᵖ_right s7 s10 a2 in
+  ∀ᵖ_intro {0} s13 (λ _. s15) (λ hyz. or_recᵖ {0} (Eqᵖ {0} ℕ c1 z) s12 s16 (λ x _ _. x) hyz (λ e. ∨ᵖ_right
+  (Eqᵖ {0} ℕ a1 z) s14 (∧ᵖ_intro s7 s11 (∧ᵖ_left s7 s10 a2) (coe 0 1 (i. El (Eqᵖ {0} ℕ (≡ᵖ_elim {0}
+  ℕ ℕ_coded c1 z e i) 1)) s17))) (λ e. void {0} s16 (⊥ᵖ_elim (∀ᵖ_elim {0} (El s6) (λ _. Falseᵖ)
+  (of_decide-eq_true (Notᵖ s6) (inst_decidable_not {p = s6} ⦃dp = inst_decidable_eq_nat 1 0⦄) (λ _. true))
+  (coe 0 1 (i. El (Eqᵖ {0} ℕ 1 (≡ᵖ_elim {0} ℕ ℕ_coded c1 0 (∧ᵖ_left s9 s11 e) i))) (≡ᵖ_intro {0}
+  ℕ 1 c1 (Eq-symm {0} {α = ℕ} {a = c1} {b = 1} (≡ᵖ_elim {0} ℕ ℕ_coded c1 1 s17))))))))))))))
+
+pub listed_does_not_reach : Reaches {P = ℕ} sample 0 2 → ⊥
+listed_does_not_reach =
+  let s1 : Ω = Eqᵖ {0} ℕ 0 2 in
+  let s2 : Ω = Eqᵖ {0} ℕ 2 1 in
+  λ h. or_rec {0, 0, 0} (◌≡◌ {0} {A = ℕ} 0 2) ((◌≡◌ {0} {A = ℕ} 0 0) × ◌≡◌ {0} {A = ℕ}
+  2 1) ⊥ (λ x _ _. x) (sample_reaches {a = 0} {c = 2} h) (λ e. ⊥ᵖ_elim (∀ᵖ_elim {0} (El s1) (λ _. Falseᵖ)
+  (of_decide-eq_true (Notᵖ s1) (inst_decidable_not {p = s1} ⦃dp = inst_decidable_eq_nat 0 2⦄) (λ _. true))
+  (≡ᵖ_intro {0} ℕ 0 2 e))) (λ e. ⊥ᵖ_elim (∀ᵖ_elim {0} (El s2) (λ _. Falseᵖ) (of_decide-eq_true
+  (Notᵖ s2) (inst_decidable_not {p = s2} ⦃dp = inst_decidable_eq_nat 2 1⦄) (λ _. true)) (≡ᵖ_intro {0}
+  ℕ 2 1 e.1)))

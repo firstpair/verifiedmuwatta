@@ -1,0 +1,26 @@
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Notation use [], verses, words, ◌∷◌
+from ml.VerifiedMuwatta.Text.B55 use Muwatta-B55-r1, Muwatta-B55-r2, Muwatta-B55-r3
+
+pub r1_link1 : Muwatta-Link Muwatta-B55-r1 3 [ "عبد", "الله", "بن", "دينار،" ]
+r1_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B55-r1 3 [ "عبد", "الله", "بن", "دينار،"
+  ]) (words_at Muwatta-B55-r1 3 [ "عبد", "الله", "بن", "دينار،" ]) (rfl) }
+
+pub r3_link1 : Muwatta-Link Muwatta-B55-r3 3 [ "عبد", "الله", "بن", "دينار،" ]
+r3_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B55-r3 3 [ "عبد", "الله", "بن", "دينار،"
+  ]) (words_at Muwatta-B55-r3 3 [ "عبد", "الله", "بن", "دينار،" ]) (rfl) }
+
+pub r2_link2 : Muwatta-Link Muwatta-B55-r2 7 [ "أميمة", "بنت", "رقيقة،" ]
+r2_link2 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B55-r2 7 [ "أميمة", "بنت", "رقيقة،" ])
+  (words_at Muwatta-B55-r2 7 [ "أميمة", "بنت", "رقيقة،" ]) (rfl) }
+
+pub r2_link1 : Muwatta-Link Muwatta-B55-r2 3 [ "محمد", "بن", "المنكدر،" ]
+r2_link1 =
+  record { out = ≡ᵖ_intro (List String) (words_at Muwatta-B55-r2 3 [ "محمد", "بن", "المنكدر،" ])
+  (words_at Muwatta-B55-r2 3 [ "محمد", "بن", "المنكدر،" ]) (rfl) }

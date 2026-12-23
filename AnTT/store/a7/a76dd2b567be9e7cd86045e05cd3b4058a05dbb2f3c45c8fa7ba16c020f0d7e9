@@ -1,0 +1,44 @@
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+
+abbrev pub Muwatta-B57-r1 : List {0} String
+Muwatta-B57-r1 =
+  [ "حدثني", "مالك،", "عن", "أبي", "الزناد،", "عن", "الأعرج،", "عن", "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى", "الله", "عليه", "وسلم", "قال:", "«نار", "بني", "آدم", "التي",
+       "يوقدون", "جزء", "من", "سبعين", "جزءا", "من", "نار", "جهنم»", "فقالوا:", "يا", "رسول",
+       "الله،", "إن", "كانت", "لكافية", "قال:", "«إنها", "فضلت", "عليها", "بتسعة", "وستين",
+       "جزءا»" ]
+
+abbrev pub Muwatta-B57-r2 : List {0} String
+Muwatta-B57-r2 =
+  [ "وحدثني", "مالك", "عن", "عمه", "أبي", "سهيل", "بن", "مالك،", "عن", "أبيه،", "عن", "أبي",
+       "هريرة", "أنه", "قال:", "«أترونها", "حمراء", "كناركم", "هذه،", "لهي", "أسود", "من",
+       "القار", "والقار", "الزفت»" ]
+
+abbrev pub units : List {0} (List {0} String)
+units = List-cons-con Muwatta-B57-r1 (List-cons-con Muwatta-B57-r2 List-nil-con)
+
+pub r1_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "حدثني", "مالك،", "عن", "أبي", "الزناد،", "عن", "الأعرج،", "عن", "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى", "الله", "عليه", "وسلم", "قال:", "«نار", "بني", "آدم", "التي",
+       "يوقدون", "جزء", "من", "سبعين", "جزءا", "من", "نار", "جهنم»", "فقالوا:", "يا", "رسول",
+       "الله،", "إن", "كانت", "لكافية", "قال:", "«إنها", "فضلت", "عليها", "بتسعة", "وستين",
+       "جزءا»" ])
+r1_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 0}
+
+pub Muwatta-B57-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 2
+Muwatta-B57-count = rfl {0} {α = ℕ} {a = List-length {0} {α = List {0} String} units}
+
+pub r2_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 1) (Option-some-con [ "وحدثني", "مالك", "عن", "عمه", "أبي", "سهيل", "بن", "مالك،", "عن", "أبيه،", "عن", "أبي",
+       "هريرة", "أنه", "قال:", "«أترونها", "حمراء", "كناركم", "هذه،", "لهي", "أسود", "من",
+       "القار", "والقار", "الزفت»" ])
+r2_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 1}

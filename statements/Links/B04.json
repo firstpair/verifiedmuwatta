@@ -1,0 +1,56 @@
+[
+ {
+  "theorem": "Muwatta.Links.B04.r1_link1",
+  "kind": "link",
+  "title": "Link 1 of 3 in the chain of Muwatta 4.1",
+  "source": "Muwatta 4.1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1618-L1622",
+  "span": {
+   "book": 4,
+   "address": "4.1",
+   "link": 1,
+   "of": 3,
+   "token_start": 5,
+   "token_count": 2,
+   "bare": "ابن شهاب"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B04.r1_link2",
+  "kind": "link",
+  "title": "Link 2 of 3 in the chain of Muwatta 4.1",
+  "source": "Muwatta 4.1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1618-L1622",
+  "span": {
+   "book": 4,
+   "address": "4.1",
+   "link": 2,
+   "of": 3,
+   "token_start": 8,
+   "token_count": 7,
+   "bare": "أبي سلمة بن عبد الرحمن بن عوف"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B04.r1_link3",
+  "kind": "link",
+  "title": "Link 3 of 3 in the chain of Muwatta 4.1",
+  "source": "Muwatta 4.1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1618-L1622",
+  "span": {
+   "book": 4,
+   "address": "4.1",
+   "link": 3,
+   "of": 3,
+   "token_start": 16,
+   "token_count": 2,
+   "bare": "أبي هريرة"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ }
+]

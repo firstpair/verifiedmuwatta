@@ -1,0 +1,36 @@
+-- Notation for reading the translated modules. Nothing here is a claim: every
+-- definition is an abbreviation, and the companion modules under Translated/
+-- have the kernels check each short statement against the translator's own.
+
+from Prim.Native.String use String as Text
+from ml.Base.Iter use Coded
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-nil-con, String, String-coded
+from ml.LeanText use strLit
+
+-- The translation gives every type a code. These two are the ones the text
+-- modules need, so that a statement need not spell them out.
+instance abbrev pub string-code : Coded {0} String
+string-code = String-coded
+
+instance abbrev pub words-code : Coded {0} (List {0} String)
+words-code = List-coded {0} {α = String} ⦃cα = String-coded⦄
+
+-- Brackets for a list of words, written as string literals, and for a list
+-- of verses, written as names.
+pub record Listing (L : Type 0) : Type 1 where
+  pub Item : Type 0
+  pub empty : L
+  pub prepend : Item → L → L
+
+instance abbrev pub words : Listing (List {0} String)
+words = record { Item = Text; empty = List-nil-con; prepend = λ t ts. List-cons-con (strLit t) ts }
+
+instance abbrev pub verses : Listing (List {0} (List {0} String))
+verses = record { Item = List {0} String; empty = List-nil-con; prepend = λ v vs. List-cons-con v vs }
+
+abbrev pub [] : {L : Type 0} ⦃l : Listing L⦄ → L
+[] ⦃l⦄ = l.empty
+
+infixr 40 ◌∷◌
+abbrev pub ◌∷◌ : {L : Type 0} ⦃l : Listing L⦄ → l.Item → L → L
+◌∷◌ ⦃l⦄ x xs = l.prepend x xs

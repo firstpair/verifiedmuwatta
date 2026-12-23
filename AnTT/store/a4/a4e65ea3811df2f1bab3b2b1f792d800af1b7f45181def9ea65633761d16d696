@@ -1,0 +1,492 @@
+from ml.Base.Cases use ex_rec, ex_recᵖ, trunc-prop, void
+from ml.Base.Data use suc, zero, ℕ, ℕ_coded
+from ml.Base.Explicit use El-coded', Eqᵖ, Existsᵖ, Falseᵖ, Notᵖ, Trueᵖ, ¬ᵖ_elim, ¬ᵖ_intro, ∀ᵖ_elim, ∀ᵖ_intro, ∃ᵖ_elim, ∃ᵖ_intro, ≡ᵖ_elim, ≡ᵖ_intro, ⊥ᵖ_elim
+from ml.Base.Lemmas use Eq-mpr⁰, Eq-symm, Eq-trans, absurd⁰, congr_arg, eq_false, eq_self, eq_true, no_confusion_of_nat, of_eq_true, rfl
+from ml.Base.Logic use Allᵖ, ◌≢ᵖ◌
+from ml.Base.Nat use Nat-add, Nat-pred, Nat-sub
+from ml.Base.Notation use ◌<◌, ◌≤◌
+from ml.Base.Primitives use Eq-rec⁰, Eq-refl, Exists-intro
+from ml.Base.Prop use El, Ω
+from ml.Init.Prelude use Nat-Below, Nat-brec_on, Nat-cases_on, Nat-ctor_idx, Nat-le-succ, Nat-le-succ_of_le, Nat-le_of_succ-le-succ, Nat-le_refl, Nat-le_trans, Nat-lt_irrefl, Nat-not_lt-zero, Nat-not_succ-le-zero, Nat-succ-sub-succ-eq-sub, Nat-zero-le, Nat-zero-lt-succ, inst_le_nat, inst_lt_nat
+from ml.Init.SimpLemmas use not_false_eq_true
+from std.Path use ◌≡◌
+
+abbrev pub Nat-succ-add-f : (x : ℕ) → (f : Nat-Below {0} {motive = λ x1. El (Allᵖ {0} ℕ (λ x2. Eqᵖ {0}
+    ℕ (Nat-add (suc x2) x1) (suc (Nat-add x2 x1))))} ⦃cmotive = λ x1. El-coded' (Allᵖ {0} ℕ (λ x2. Eqᵖ {0}
+    ℕ (Nat-add (suc x2) x1) (suc (Nat-add x2 x1))))⦄ x) → (x' : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-add
+    (suc x') x) (suc (Nat-add x' x))
+Nat-succ-add-f = λ x. λ f. λ x'. Nat-cases_on {0} {motive = λ x1. Nat-Below {0} {motive = λ x2. El (Allᵖ {0}
+  ℕ (λ x3. Eqᵖ {0} ℕ (Nat-add (suc x3) x2) (suc (Nat-add x3 x2))))} ⦃cmotive = λ x2. El-coded' (Allᵖ {0}
+  ℕ (λ x3. Eqᵖ {0} ℕ (Nat-add (suc x3) x2) (suc (Nat-add x3 x2))))⦄ x1 → ◌≡◌ {0} {A = ℕ} (Nat-add
+  (suc x') x1) (suc (Nat-add x' x1))} x (λ _. rfl {0} {α = ℕ} {a = Nat-add (suc x') 0}) (λ x1 x2 i. suc (≡ᵖ_elim {0}
+  ℕ ℕ_coded (Nat-add (suc x') x1) (Nat-add x' (Nat-add x1 1)) (∀ᵖ_elim {0} ℕ (λ x3. Eqᵖ {0} ℕ (Nat-add
+  (suc x3) x1) (suc (Nat-add x3 x1))) x2.fst x') i)) f
+
+abbrev pub Nat-succ-add : (n : ℕ) → (m : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-add (suc n) m) (suc (Nat-add
+    n m))
+Nat-succ-add = λ n. λ m. ≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add (suc n) m) (suc (Nat-add n m)) (∀ᵖ_elim {0}
+  ℕ (λ x. Eqᵖ {0} ℕ (Nat-add (suc x) m) (suc (Nat-add x m))) (Nat-brec_on {0} {motive = λ n1. El (Allᵖ {0}
+  ℕ (λ m1. Eqᵖ {0} ℕ (Nat-add (suc m1) n1) (suc (Nat-add m1 n1))))} ⦃cmotive = λ n1. El-coded' (Allᵖ {0}
+  ℕ (λ m1. Eqᵖ {0} ℕ (Nat-add (suc m1) n1) (suc (Nat-add m1 n1))))⦄ m (λ n1 f. ∀ᵖ_intro {0} ℕ (λ m1. Eqᵖ {0}
+  ℕ (Nat-add (suc m1) n1) (suc (Nat-add m1 n1))) (λ x. ≡ᵖ_intro {0} ℕ (Nat-add (suc x) n1) (suc (Nat-add
+  x n1)) (Nat-succ-add-f n1 f x)))) n)
+
+abbrev pub Nat-zero-le-simp_1 : (n : ℕ) → ◌≡◌ {0} {A = Ω} ((inst_le_nat).le 0 n) Trueᵖ
+Nat-zero-le-simp_1 n = eq_true {p = (inst_le_nat).le 0 n} (Nat-zero-le n).out
+
+abbrev pub Nat-add_assoc-f : (x : ℕ) → (f : Nat-Below {0} {motive = λ x1. El (Allᵖ {0} ℕ (λ x2. Allᵖ {0}
+    ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add (Nat-add x2 x'1) x1) (Nat-add x2 (Nat-add x'1 x1)))))} ⦃cmotive = λ x1. El-coded'
+    (Allᵖ {0} ℕ (λ x2. Allᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add (Nat-add x2 x'1) x1) (Nat-add x2 (Nat-add
+    x'1 x1)))))⦄ x) → (x' : ℕ) → (x'' : ℕ) →
+    let s1 : ℕ = Nat-add x' x'' in
+    ◌≡◌ {0} {A = ℕ} (Nat-add s1 x) (Nat-add x' (Nat-add x'' x))
+Nat-add_assoc-f = λ x. λ f. λ x'. λ x''.
+  let s1 : ℕ = Nat-add x' x'' in
+  Nat-cases_on {0} {motive = λ x1. Nat-Below {0} {motive = λ x2. El (Allᵖ {0} ℕ (λ x3. Allᵖ {0} ℕ (λ x'1. Eqᵖ {0}
+  ℕ (Nat-add (Nat-add x3 x'1) x2) (Nat-add x3 (Nat-add x'1 x2)))))} ⦃cmotive = λ x2. El-coded' (Allᵖ {0}
+  ℕ (λ x3. Allᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add (Nat-add x3 x'1) x2) (Nat-add x3 (Nat-add x'1 x2)))))⦄
+  x1 → ◌≡◌ {0} {A = ℕ} (Nat-add s1 x1) (Nat-add x' (Nat-add x'' x1))} x (λ _. rfl {0} {α = ℕ} {a = Nat-add
+  s1 0}) (λ x1 x2 i. suc (≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add s1 x1) (Nat-add x' (Nat-add x'' x1)) (∀ᵖ_elim {0}
+  ℕ (λ x3. Eqᵖ {0} ℕ (Nat-add (Nat-add x' x3) x1) (Nat-add x' (Nat-add x3 x1))) (∀ᵖ_elim {0} ℕ (λ x3. Allᵖ {0}
+  ℕ (λ x4. Eqᵖ {0} ℕ (Nat-add (Nat-add x3 x4) x1) (Nat-add x3 (Nat-add x4 x1)))) x2.fst x') x'') i)) f
+
+abbrev pub Nat-add_assoc : (n : ℕ) → (m : ℕ) → (k : ℕ) →
+    let s1 : ℕ = Nat-add (Nat-add n m) k in
+    let s2 : ℕ = Nat-add n (Nat-add m k) in
+    ◌≡◌ {0} {A = ℕ} s1 s2
+Nat-add_assoc = λ n. λ m. λ k.
+  let s1 : ℕ = Nat-add (Nat-add n m) k in
+  let s2 : ℕ = Nat-add n (Nat-add m k) in
+  ≡ᵖ_elim {0} ℕ ℕ_coded s1 s2 (∀ᵖ_elim {0} ℕ (λ x. Eqᵖ {0} ℕ (Nat-add (Nat-add n x) k) (Nat-add
+  n (Nat-add x k))) (∀ᵖ_elim {0} ℕ (λ x. Allᵖ {0} ℕ (λ x1. Eqᵖ {0} ℕ (Nat-add (Nat-add x x1) k)
+  (Nat-add x (Nat-add x1 k)))) (Nat-brec_on {0} {motive = λ n1. El (Allᵖ {0} ℕ (λ m1. Allᵖ {0} ℕ (λ k1. Eqᵖ {0}
+  ℕ (Nat-add (Nat-add m1 k1) n1) (Nat-add m1 (Nat-add k1 n1)))))} ⦃cmotive = λ n1. El-coded' (Allᵖ {0} ℕ
+  (λ m1. Allᵖ {0} ℕ (λ k1. Eqᵖ {0} ℕ (Nat-add (Nat-add m1 k1) n1) (Nat-add m1 (Nat-add k1 n1)))))⦄ k
+  (λ n1 f. ∀ᵖ_intro {0} ℕ (λ m1. Allᵖ {0} ℕ (λ k1. Eqᵖ {0} ℕ (Nat-add (Nat-add m1 k1) n1) (Nat-add
+  m1 (Nat-add k1 n1)))) (λ k1. ∀ᵖ_intro {0} ℕ (λ x. Eqᵖ {0} ℕ (Nat-add (Nat-add k1 x) n1) (Nat-add k1
+  (Nat-add x n1))) (λ x. ≡ᵖ_intro {0} ℕ (Nat-add (Nat-add k1 x) n1) (Nat-add k1 (Nat-add x n1)) (Nat-add_assoc-f
+  n1 f k1 x))))) n) m)
+
+abbrev pub Nat-add-le-add_left-match_1_1 : (n : ℕ) → (m : ℕ) → (motive : El (Existsᵖ {0} ℕ (λ k. Eqᵖ {0}
+    ℕ (Nat-add n k) m)) → Ω) → (x : ∥◌∥₁ {0} ((k : ℕ) × ◌≡◌ {0} {A = ℕ} (Nat-add n k)
+    m)) →
+    let s1 = El (motive (∃ᵖ_intro {0, 0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add n k) m) (λ k. ◌≡◌ {0} {A = ℕ}
+    (Nat-add n k) m) (λ k x1. ≡ᵖ_intro {0} ℕ (Nat-add n k) m x1) x)) in
+    (h_1 : (w : ℕ) → (hw : ◌≡◌ {0} {A = ℕ} (Nat-add n w) m) → El (motive (∃ᵖ_intro {0, 0} ℕ
+    (λ k. Eqᵖ {0} ℕ (Nat-add n k) m) (λ k. El (Eqᵖ {0} ℕ (Nat-add n k) m)) (λ _ x1. x1) (Exists-intro {0}
+    {α = ℕ} {p = λ k. Eqᵖ {0} ℕ (Nat-add n k) m} w (≡ᵖ_intro {0} ℕ (Nat-add n w) m hw))))) → s1
+Nat-add-le-add_left-match_1_1 = λ n. λ m. λ motive. λ x.
+  let s1 = El (motive (∃ᵖ_intro {0, 0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add n k) m) (λ k. ◌≡◌ {0} {A = ℕ}
+  (Nat-add n k) m) (λ k x1. ≡ᵖ_intro {0} ℕ (Nat-add n k) m x1) x)) in
+  λ h_1. ex_rec {0, 0, 0} ℕ (λ k. ◌≡◌ {0} {A = ℕ} (Nat-add n k) m) s1 (λ x1 _ _. x1) x h_1
+
+abbrev pub Nat-zero-lt_of_ne-zero-match_1_1 : (motive : (a1 : ℕ) → El (◌≢ᵖ◌ {0} {A = ℕ} a1 0) →
+    Ω) → (a : ℕ) → (h : ◌≡◌ {0} {A = ℕ} a 0 → ⊥) → (h_1 : (h1 : ◌≡◌ {0} {A = ℕ} 0 0 →
+    ⊥) → El (motive 0 (¬ᵖ_intro (Eqᵖ {0} ℕ 0 0) (λ x. h1 (≡ᵖ_elim {0} ℕ ℕ_coded 0 0 x))))) →
+    (h_2 : (a1 : ℕ) →
+    let s1 : ℕ = Nat-add a1 1 in
+    (h1 : ◌≡◌ {0} {A = ℕ} s1 0 → ⊥) → El (motive (suc a1) (¬ᵖ_intro (Eqᵖ {0} ℕ s1 0) (λ x. h1
+    (≡ᵖ_elim {0} ℕ ℕ_coded s1 0 x))))) → El (motive a (¬ᵖ_intro (Eqᵖ {0} ℕ a 0) (λ x. h (≡ᵖ_elim {0}
+    ℕ ℕ_coded a 0 x))))
+Nat-zero-lt_of_ne-zero-match_1_1 = λ motive. λ a. λ h. λ h_1. λ h_2. Nat-cases_on {0} {motive = λ a1. (h1 : ◌≡◌ {0}
+  {A = ℕ} a1 0 → ⊥) → El (motive a1 (¬ᵖ_intro (Eqᵖ {0} ℕ a1 0) (λ x. h1 (≡ᵖ_elim {0} ℕ ℕ_coded
+  a1 0 x))))} a h_1 h_2 h
+
+abbrev pub Nat-zero-lt_of_ne-zero : (a : ℕ) → (h : ◌≡◌ {0} {A = ℕ} a 0 → ⊥) → ◌<◌ {0} {α = ℕ}
+    ⦃i = inst_lt_nat⦄ 0 a
+Nat-zero-lt_of_ne-zero = λ a. λ h. record { out = Nat-zero-lt_of_ne-zero-match_1_1 (λ a1 _. (inst_lt_nat).lt
+  0 a1) a h (λ h1. absurd⁰ {a = Eqᵖ {0} ℕ 0 0} {b = (inst_lt_nat).lt 0 0} (≡ᵖ_intro {0} ℕ 0 0 (Eq-refl {0}
+  {α = ℕ} 0)) (λ x. h1 (≡ᵖ_elim {0} ℕ ℕ_coded 0 0 x))) (λ a1 _. (Nat-zero-lt-succ a1).out) }
+
+abbrev pub Nat-zero-add-f : (x : ℕ) → (f : Nat-Below {0} {motive = λ x1. El (Eqᵖ {0} ℕ (Nat-add 0 x1) x1)}
+    ⦃cmotive = λ x1. El-coded' (Eqᵖ {0} ℕ (Nat-add 0 x1) x1)⦄ x) → ◌≡◌ {0} {A = ℕ} (Nat-add 0
+    x) x
+Nat-zero-add-f = λ x. λ f. Nat-cases_on {0} {motive = λ x1. Nat-Below {0} {motive = λ x2. El (Eqᵖ {0} ℕ
+  (Nat-add 0 x2) x2)} ⦃cmotive = λ x2. El-coded' (Eqᵖ {0} ℕ (Nat-add 0 x2) x2)⦄ x1 → ◌≡◌ {0} {A = ℕ}
+  (Nat-add 0 x1) x1} x (λ _. rfl {0} {α = ℕ} {a = Nat-add 0 0}) (λ x1 x2 i. suc (≡ᵖ_elim {0} ℕ ℕ_coded
+  (Nat-add 0 x1) x1 x2.fst i)) f
+
+abbrev pub Nat-zero-add : (n : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-add 0 n) n
+Nat-zero-add = λ n. ≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add 0 n) n (Nat-brec_on {0} {motive = λ n1. El (Eqᵖ {0}
+  ℕ (Nat-add 0 n1) n1)} ⦃cmotive = λ n1. El-coded' (Eqᵖ {0} ℕ (Nat-add 0 n1) n1)⦄ n (λ n1 f. ≡ᵖ_intro {0}
+  ℕ (Nat-add 0 n1) n1 (Nat-zero-add-f n1 f)))
+
+abbrev pub Nat-add_comm-f : (x : ℕ) → (f : Nat-Below {0} {motive = λ x1. El (Allᵖ {0} ℕ (λ x2. Eqᵖ {0}
+    ℕ (Nat-add x2 x1) (Nat-add x1 x2)))} ⦃cmotive = λ x1. El-coded' (Allᵖ {0} ℕ (λ x2. Eqᵖ {0} ℕ (Nat-add
+    x2 x1) (Nat-add x1 x2)))⦄ x) → (x' : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-add x' x) (Nat-add x x')
+Nat-add_comm-f = λ x. λ f. λ x'. Nat-cases_on {0} {motive = λ x1. Nat-Below {0} {motive = λ x2. El (Allᵖ {0}
+  ℕ (λ x3. Eqᵖ {0} ℕ (Nat-add x3 x2) (Nat-add x2 x3)))} ⦃cmotive = λ x2. El-coded' (Allᵖ {0} ℕ (λ x3. Eqᵖ {0}
+  ℕ (Nat-add x3 x2) (Nat-add x2 x3)))⦄ x1 → ◌≡◌ {0} {A = ℕ} (Nat-add x' x1) (Nat-add x1 x')} x (λ _. Eq-symm {0}
+  {α = ℕ} {a = Nat-add 0 x'} {b = Nat-add x' 0} (Nat-zero-add x')) (λ x1 x2.
+  let s1 = Nat-add x' (Nat-add x1 1) in
+  let s2 : ℕ = Nat-add x1 x' in
+  let s3 : ℕ = suc s2 in
+  let s4 : ℕ = Nat-add x' x1 in
+  ≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add x' (suc x1)) (Nat-add (suc x1) x') (Eq-mpr⁰ {α = Eqᵖ {0} ℕ s1 (Nat-add
+  (Nat-add x1 1) x')} {β = Eqᵖ {0} ℕ s1 s3} (congr_arg {0, 0} {α = ℕ} {β = Ω} {a₁ = Nat-add (suc x1)
+  x'} {a₂ = s3} (Eqᵖ {0} ℕ s1) (Nat-succ-add x1 x')) (≡ᵖ_intro {0} ℕ (suc s4) s3 (congr_arg {0, 0} {α = ℕ}
+  {β = ℕ} {a₁ = s4} {a₂ = s2} suc (≡ᵖ_elim {0} ℕ ℕ_coded s4 s2 (∀ᵖ_elim {0} ℕ (λ x3. Eqᵖ {0}
+  ℕ (Nat-add x3 x1) (Nat-add x1 x3)) x2.fst x')))))) f
+
+abbrev pub Nat-add_comm : (n : ℕ) → (m : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-add n m) (Nat-add m n)
+Nat-add_comm = λ n. λ m. ≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add n m) (Nat-add m n) (∀ᵖ_elim {0} ℕ (λ x. Eqᵖ {0}
+  ℕ (Nat-add x m) (Nat-add m x)) (Nat-brec_on {0} {motive = λ n1. El (Allᵖ {0} ℕ (λ m1. Eqᵖ {0} ℕ (Nat-add
+  m1 n1) (Nat-add n1 m1)))} ⦃cmotive = λ n1. El-coded' (Allᵖ {0} ℕ (λ m1. Eqᵖ {0} ℕ (Nat-add m1 n1)
+  (Nat-add n1 m1)))⦄ m (λ n1 f. ∀ᵖ_intro {0} ℕ (λ m1. Eqᵖ {0} ℕ (Nat-add m1 n1) (Nat-add n1 m1)) (λ x. ≡ᵖ_intro {0}
+  ℕ (Nat-add x n1) (Nat-add n1 x) (Nat-add_comm-f n1 f x)))) n)
+
+abbrev pub Nat-rec_aux {ℓu} : {motive : ℕ → Type ℓu} (zero' : motive 0) (succ : (a : ℕ) → motive a →
+    motive (Nat-add a 1)) (t : ℕ) → motive t
+Nat-rec_aux {motive} zero' succ t = elim t as (λ a. motive a) [ zero ↦ zero' | suc (a → n_ih) ↦ succ a n_ih ]
+
+abbrev pub Nat-succ-ne-zero : (n : ℕ) → ◌≡◌ {0} {A = ℕ} (suc n) 0 → ⊥
+Nat-succ-ne-zero = λ n.
+  let s1 : ℕ = Nat-add n 1 in
+  let s2 : Ω = Eqᵖ {0} ℕ s1 0 in
+  let s3 : Ω = Notᵖ s2 in
+  λ x. ¬ᵖ_elim (Eqᵖ {0} ℕ (suc n) 0) (of_eq_true {p = s3} (Eq-trans {0} {α = Ω} {a = s3} {b = Notᵖ Falseᵖ}
+  {c = Trueᵖ} (λ i. Notᵖ (eq_false {p = s2} (λ h. ⊥ᵖ_elim (no_confusion_of_nat {0} {α = ℕ} Nat-ctor_idx
+  {a = s1} {b = 0} (≡ᵖ_elim {0} ℕ ℕ_coded s1 0 h))) i)) not_false_eq_true)) (≡ᵖ_intro {0} ℕ (suc n)
+  0 x)
+
+abbrev pub Nat-sub-ne-zero_of_lt-simp_1_3 : (n : ℕ) → ◌≡◌ {0} {A = Ω} (Eqᵖ {0} ℕ (suc n) 0) Falseᵖ
+Nat-sub-ne-zero_of_lt-simp_1_3 n = eq_false {p = Eqᵖ {0} ℕ (suc n) 0} (λ x. Nat-succ-ne-zero n (≡ᵖ_elim {0}
+  ℕ ℕ_coded (suc n) 0 x))
+
+abbrev pub Nat-succ-sub-succ : (n m : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-sub (suc n) (suc m)) (Nat-sub n m)
+Nat-succ-sub-succ n m = Nat-succ-sub-succ-eq-sub n m
+
+abbrev pub Nat-lt_of_succ-lt-succ : (n m : ℕ) (a : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ (suc n) (suc m)) →
+    ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ n m
+Nat-lt_of_succ-lt-succ n m a = record { out = (Nat-le_of_succ-le-succ (Nat-add n 1) m (record { out = a.out })).out }
+
+abbrev pub Nat-sub-ne-zero_of_lt-f :
+    let s1 = ◌≢ᵖ◌ {0} {A = ℕ} in
+    let s2 = ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ in
+    (x : ℕ) → (f : Nat-Below {0} {motive = λ x1. El (Allᵖ {0} ℕ (λ x2. Allᵖ {0} (El ((inst_lt_nat).lt
+    x1 x2)) (λ _. s1 (Nat-sub x2 x1) 0)))} ⦃cmotive = λ x1. El-coded' (Allᵖ {0} ℕ (λ x2. Allᵖ {0} (El
+    ((inst_lt_nat).lt x1 x2)) (λ _. s1 (Nat-sub x2 x1) 0)))⦄ x) → (x' : ℕ) → (x'' : s2 x x') → ◌≡◌ {0}
+    {A = ℕ} (Nat-sub x' x) 0 → ⊥
+Nat-sub-ne-zero_of_lt-f =
+  let s1 = ◌≢ᵖ◌ {0} {A = ℕ} in
+  let s2 = ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ in
+  λ x. λ f. λ x'. λ x''. Nat-cases_on {0} {motive = λ x1. s2 x1 x' → Nat-Below {0} {motive = λ x2. El (Allᵖ {0}
+  ℕ (λ x3. Allᵖ {0} (El ((inst_lt_nat).lt x2 x3)) (λ _. s1 (Nat-sub x3 x2) 0)))} ⦃cmotive = λ x2. El-coded'
+  (Allᵖ {0} ℕ (λ x3. Allᵖ {0} (El ((inst_lt_nat).lt x2 x3)) (λ _. s1 (Nat-sub x3 x2) 0)))⦄ x1 → ◌≡◌ {0}
+  {A = ℕ} (Nat-sub x' x1) 0 → ⊥} x (Nat-cases_on {0} {motive = λ x1. s2 zero x1 → Nat-Below {0} {motive = λ x2. El
+  (Allᵖ {0} ℕ (λ x3. Allᵖ {0} (El ((inst_lt_nat).lt x2 x3)) (λ _. s1 (Nat-sub x3 x2) 0)))} ⦃cmotive = λ x2. El-coded'
+  (Allᵖ {0} ℕ (λ x3. Allᵖ {0} (El ((inst_lt_nat).lt x2 x3)) (λ _. s1 (Nat-sub x3 x2) 0)))⦄ zero → ◌≡◌ {0}
+  {A = ℕ} (Nat-sub x1 zero) 0 → ⊥} x' (λ h _. void {0} (◌≡◌ {0} {A = ℕ} (Nat-sub zero zero) 0 →
+  ⊥) (Nat-lt_irrefl 0 h)) (λ x1 _ _ x2.
+  let s3 : Ω = Notᵖ (Eqᵖ {0} ℕ (suc x1) 0) in
+  ¬ᵖ_elim (Eqᵖ {0} ℕ (Nat-sub (suc x1) zero) 0) (of_eq_true {p = s3} (Eq-trans {0} {α = Ω} {a = s3} {b = Notᵖ
+  Falseᵖ} {c = Trueᵖ} (λ i. Notᵖ (Nat-sub-ne-zero_of_lt-simp_1_3 x1 i)) not_false_eq_true)) (≡ᵖ_intro {0}
+  ℕ (Nat-sub (suc x1) zero) 0 x2))) (λ x1. Nat-cases_on {0} {motive = λ x2. s2 (suc x1) x2 → Nat-Below {0}
+  {motive = λ x3. El (Allᵖ {0} ℕ (λ x4. Allᵖ {0} (El ((inst_lt_nat).lt x3 x4)) (λ _. s1 (Nat-sub x4 x3)
+  0)))} ⦃cmotive = λ x3. El-coded' (Allᵖ {0} ℕ (λ x4. Allᵖ {0} (El ((inst_lt_nat).lt x3 x4)) (λ _. s1
+  (Nat-sub x4 x3) 0)))⦄ (suc x1) → ◌≡◌ {0} {A = ℕ} (Nat-sub x2 (suc x1)) 0 → ⊥} x' (λ h _. void {0}
+  (◌≡◌ {0} {A = ℕ} (Nat-sub zero (suc x1)) 0 → ⊥) (Nat-not_lt-zero (suc x1) h)) (λ x2 h x3 x4.
+  let s3 : ℕ = Nat-sub (suc x2) (suc x1) in
+  let s4 : Ω = s1 (Nat-sub x2 x1) 0 in
+  ¬ᵖ_elim (Eqᵖ {0} ℕ s3 0) (Eq-mpr⁰ {α = s1 s3 0} {β = s4} (congr_arg {0, 0} {α = ℕ} {β = Ω} {a₁ = s3}
+  {a₂ = Nat-sub x2 x1} (λ x5. s1 x5 0) (Nat-succ-sub-succ x2 x1)) (∀ᵖ_elim {0} (El ((inst_lt_nat).lt x1 x2))
+  (λ _. s4) (∀ᵖ_elim {0} ℕ (λ x5. Allᵖ {0} (El ((inst_lt_nat).lt x1 x5)) (λ _. s1 (Nat-sub x5 x1) 0))
+  x3.fst x2) (Nat-lt_of_succ-lt-succ x1 x2 h).out)) (≡ᵖ_intro {0} ℕ s3 0 x4))) x'' f
+
+abbrev pub Nat-sub-ne-zero_of_lt : (a : ℕ) → (b : ℕ) →
+    let s1 : ℕ = Nat-sub b a in
+    (a' : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ a b) → ◌≡◌ {0} {A = ℕ} s1 0 → ⊥
+Nat-sub-ne-zero_of_lt = λ a. λ b.
+  let s1 : ℕ = Nat-sub b a in
+  λ a'. λ x. ¬ᵖ_elim (Eqᵖ {0} ℕ s1 0) (∀ᵖ_elim {0} (El ((inst_lt_nat).lt a b)) (λ _. ◌≢ᵖ◌ {0}
+  {A = ℕ} s1 0) (∀ᵖ_elim {0} ℕ (λ b1. Allᵖ {0} (El ((inst_lt_nat).lt a b1)) (λ _. ◌≢ᵖ◌ {0} {A = ℕ}
+  (Nat-sub b1 a) 0)) (Nat-brec_on {0} {motive = λ a1. El (Allᵖ {0} ℕ (λ b1. Allᵖ {0} (El ((inst_lt_nat).lt
+  a1 b1)) (λ _. ◌≢ᵖ◌ {0} {A = ℕ} (Nat-sub b1 a1) 0)))} ⦃cmotive = λ a1. El-coded' (Allᵖ {0} ℕ
+  (λ b1. Allᵖ {0} (El ((inst_lt_nat).lt a1 b1)) (λ _. ◌≢ᵖ◌ {0} {A = ℕ} (Nat-sub b1 a1) 0)))⦄ a (λ a1 f. ∀ᵖ_intro {0}
+  ℕ (λ b1. Allᵖ {0} (El ((inst_lt_nat).lt a1 b1)) (λ _. ◌≢ᵖ◌ {0} {A = ℕ} (Nat-sub b1 a1) 0)) (λ x1.
+  let s2 : ℕ = Nat-sub x1 a1 in
+  ∀ᵖ_intro {0} (El ((inst_lt_nat).lt a1 x1)) (λ _. ◌≢ᵖ◌ {0} {A = ℕ} s2 0) (λ x2. ¬ᵖ_intro (Eqᵖ {0}
+  ℕ s2 0) (λ x3. Nat-sub-ne-zero_of_lt-f a1 f x1 (record { out = x2 }) (≡ᵖ_elim {0} ℕ ℕ_coded s2 0 x3))))))
+  b) a'.out) (≡ᵖ_intro {0} ℕ s1 0 x)
+
+abbrev pub Nat-le_of_succ-le : (n m : ℕ) (h : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (suc n) m) → ◌≤◌ {0}
+    {α = ℕ} ⦃i = inst_le_nat⦄ n m
+Nat-le_of_succ-le n m h = Nat-le_trans n (suc n) m (Nat-le-succ n) h
+
+abbrev pub Nat-sub-succ : (n m : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-sub n (suc m)) (Nat-pred (Nat-sub n m))
+Nat-sub-succ n m = rfl {0} {α = ℕ} {a = Nat-sub n (suc m)}
+
+abbrev pub Nat-add-succ : (n m : ℕ) → ◌≡◌ {0} {A = ℕ} (Nat-add n (suc m)) (suc (Nat-add n m))
+Nat-add-succ n m = rfl {0} {α = ℕ} {a = Nat-add n (suc m)}
+
+abbrev pub Nat-succ-pred : (a : ℕ) → (h : ◌≡◌ {0} {A = ℕ} a 0 → ⊥) → ◌≡◌ {0} {A = ℕ} (suc
+    (Nat-pred a)) a
+Nat-succ-pred = λ a. λ h. Nat-rec_aux {0} {motive = λ a1. (◌≡◌ {0} {A = ℕ} a1 0 → ⊥) → ◌≡◌ {0}
+  {A = ℕ} (suc (Nat-pred a1)) a1} (λ h1. ≡ᵖ_elim {0} ℕ ℕ_coded (suc (Nat-pred 0)) 0 (absurd⁰ {a = Eqᵖ {0}
+  ℕ 0 0} {b = Eqᵖ {0} ℕ (suc (Nat-pred 0)) 0} (≡ᵖ_intro {0} ℕ 0 0 (Eq-refl {0} {α = ℕ} 0)) (λ x. h1
+  (≡ᵖ_elim {0} ℕ ℕ_coded 0 0 x)))) (λ a1 _ _. Eq-refl {0} {α = ℕ} (suc (Nat-pred (Nat-add a1 1)))) a
+  h
+
+abbrev pub Nat-add-sub_of_le :
+    let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+    (a : ℕ) → (b : ℕ) → (h : s1 a b) → ◌≡◌ {0} {A = ℕ} (Nat-add a (Nat-sub b a)) b
+Nat-add-sub_of_le =
+  let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+  λ a. λ b. λ h.
+  let s2 = λ (α : Ω) (β : Ω). Eq-mpr⁰ {α = α} {β = β} in
+  let s3 = λ (a1 : ℕ) (b1 : ℕ). congr_arg {0, 0} {α = ℕ} {β = Ω} {a₁ = a1} {a₂ = b1} in
+  let s4 : ℕ = Nat-add 0 (Nat-sub b 0) in
+  let s5 : Ω = Eqᵖ {0} ℕ s4 b in
+  Nat-rec_aux {0} {motive = λ a1. s1 a1 b → ◌≡◌ {0} {A = ℕ} (Nat-add a1 (Nat-sub b a1)) b} (λ _. ≡ᵖ_elim {0}
+  ℕ ℕ_coded s4 b (of_eq_true {p = s5} (Eq-trans {0} {α = Ω} {a = s5} {b = Eqᵖ {0} ℕ b b} {c = Trueᵖ}
+  (λ i. Eqᵖ {0} ℕ (Nat-zero-add b i) b) (eq_self {0} {α = ℕ} b)))) (λ a1 ih h1.
+  let s6 : ℕ = Nat-add a1 1 in
+  let s7 : ℕ = Nat-add s6 (Nat-sub b s6) in
+  let s8 : ℕ = Nat-sub b a1 in
+  let s9 : ℕ = Nat-pred s8 in
+  let s10 : Ω = Eqᵖ {0} ℕ (Nat-add s6 s9) b in
+  let s11 : ℕ = suc (Nat-add a1 s9) in
+  let s12 : Ω = Eqᵖ {0} ℕ s11 b in
+  let s13 : ℕ = suc s9 in
+  let s14 : ℕ = Nat-add a1 s13 in
+  let s15 : Ω = Eqᵖ {0} ℕ s14 b in
+  let s16 : ℕ = Nat-add a1 s8 in
+  let s17 : Ω = Eqᵖ {0} ℕ s16 b in
+  ≡ᵖ_elim {0} ℕ ℕ_coded s7 b (s2 (Eqᵖ {0} ℕ s7 b) s10 (s3 (Nat-sub b (suc a1)) s9 (λ x. Eqᵖ {0} ℕ
+  (Nat-add s6 x) b) (Nat-sub-succ b a1)) (s2 s10 s12 (s3 (Nat-add (suc a1) s9) s11 (λ a2. Eqᵖ {0} ℕ a2 b) (Nat-succ-add
+  a1 s9)) (s2 s12 s15 (s3 s11 s14 (λ a2. Eqᵖ {0} ℕ a2 b) (Eq-symm {0} {α = ℕ} {a = s14} {b = s11} (Nat-add-succ
+  a1 s9))) (s2 s15 s17 (s3 s13 s8 (λ x. Eqᵖ {0} ℕ (Nat-add a1 x) b) (Nat-succ-pred s8 (Nat-sub-ne-zero_of_lt
+  a1 b (record { out = h1.out })))) (s2 s17 (Eqᵖ {0} ℕ b b) (s3 s16 b (λ a2. Eqᵖ {0} ℕ a2 b) (ih (Nat-le_of_succ-le
+  a1 b h1))) (≡ᵖ_intro {0} ℕ b b (Eq-refl {0} {α = ℕ} b)))))))) a h
+
+abbrev pub Nat-lt_of_succ-le : (n m : ℕ) (h : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ (suc n) m) → ◌<◌ {0}
+    {α = ℕ} ⦃i = inst_lt_nat⦄ n m
+Nat-lt_of_succ-le n m h = record { out = h.out }
+
+abbrev pub Nat-succ-le_of_lt : (n m : ℕ) (h : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ n m) → ◌≤◌ {0}
+    {α = ℕ} ⦃i = inst_le_nat⦄ (suc n) m
+Nat-succ-le_of_lt n m h = record { out = h.out }
+
+abbrev pub Nat-le-add_right-f :
+    let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+    (x : ℕ) → (f : Nat-Below {0} {motive = λ x1. El (Allᵖ {0} ℕ (λ x2. (inst_le_nat).le x2 (Nat-add x2
+    x1)))} ⦃cmotive = λ x1. El-coded' (Allᵖ {0} ℕ (λ x2. (inst_le_nat).le x2 (Nat-add x2 x1)))⦄ x) →
+    (x' : ℕ) → s1 x' (Nat-add x' x)
+Nat-le-add_right-f =
+  let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+  λ x. λ f. λ x'. Nat-cases_on {0} {motive = λ x1. Nat-Below {0} {motive = λ x2. El (Allᵖ {0} ℕ (λ x3. (inst_le_nat).le
+  x3 (Nat-add x3 x2)))} ⦃cmotive = λ x2. El-coded' (Allᵖ {0} ℕ (λ x3. (inst_le_nat).le x3 (Nat-add x3 x2)))⦄
+  x1 → s1 x' (Nat-add x' x1)} x (λ _. Nat-le_refl x') (λ x1 x2. Nat-le-succ_of_le x' (Nat-add x' x1) (record {
+  out = ∀ᵖ_elim {0} ℕ (λ x3. (inst_le_nat).le x3 (Nat-add x3 x1)) x2.fst x' })) f
+
+abbrev pub Nat-le-add_right : (n : ℕ) → (k : ℕ) → ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ n (Nat-add
+    n k)
+Nat-le-add_right = λ n. λ k. record { out = ∀ᵖ_elim {0} ℕ (λ x. (inst_le_nat).le x (Nat-add x k)) (Nat-brec_on {0}
+  {motive = λ n1. El (Allᵖ {0} ℕ (λ k1. (inst_le_nat).le k1 (Nat-add k1 n1)))} ⦃cmotive = λ n1. El-coded'
+  (Allᵖ {0} ℕ (λ k1. (inst_le_nat).le k1 (Nat-add k1 n1)))⦄ k (λ n1 f. ∀ᵖ_intro {0} ℕ (λ k1. (inst_le_nat).le
+  k1 (Nat-add k1 n1)) (λ x. (Nat-le-add_right-f n1 f x).out))) n }
+
+abbrev pub Nat-add-le_of_le-sub-match_1_1 : (a : ℕ) → (b : ℕ) → (c : ℕ) →
+    let s1 : ℕ = Nat-sub c b in
+    (motive : El (Existsᵖ {0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add a k) s1)) → Ω) → (x : ∥◌∥₁ {0} ((k : ℕ) ×
+    ◌≡◌ {0} {A = ℕ} (Nat-add a k) s1)) →
+    let s2 = El (motive (∃ᵖ_intro {0, 0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add a k) s1) (λ k. ◌≡◌ {0} {A = ℕ}
+    (Nat-add a k) s1) (λ k x1. ≡ᵖ_intro {0} ℕ (Nat-add a k) s1 x1) x)) in
+    (h_1 : (d : ℕ) → (hd : ◌≡◌ {0} {A = ℕ} (Nat-add a d) s1) → El (motive (∃ᵖ_intro {0, 0} ℕ
+    (λ k. Eqᵖ {0} ℕ (Nat-add a k) s1) (λ k. El (Eqᵖ {0} ℕ (Nat-add a k) s1)) (λ _ x1. x1) (Exists-intro {0}
+    {α = ℕ} {p = λ k. Eqᵖ {0} ℕ (Nat-add a k) s1} d (≡ᵖ_intro {0} ℕ (Nat-add a d) s1 hd))))) → s2
+Nat-add-le_of_le-sub-match_1_1 = λ a. λ b. λ c.
+  let s1 : ℕ = Nat-sub c b in
+  λ motive. λ x.
+  let s2 = El (motive (∃ᵖ_intro {0, 0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add a k) s1) (λ k. ◌≡◌ {0} {A = ℕ}
+  (Nat-add a k) s1) (λ k x1. ≡ᵖ_intro {0} ℕ (Nat-add a k) s1 x1) x)) in
+  λ h_1. ex_rec {0, 0, 0} ℕ (λ k. ◌≡◌ {0} {A = ℕ} (Nat-add a k) s1) s2 (λ x1 _ _. x1) x h_1
+
+abbrev pub Nat-Le-dest-f :
+    let s1 : ℕ → ℕ → Ω = (inst_le_nat).le in
+    let s2 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+    (x : ℕ) → (f : Nat-Below {0} {motive = λ x1. El (Allᵖ {0} ℕ (λ x2. Allᵖ {0} (El (s1 x1 x2)) (λ _. Existsᵖ {0}
+    ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x1 x'1) x2))))} ⦃cmotive = λ x1. El-coded' (Allᵖ {0} ℕ (λ x2. Allᵖ {0}
+    (El (s1 x1 x2)) (λ _. Existsᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x1 x'1) x2))))⦄ x) → (x' : ℕ) →
+    (x'' : s2 x x') → ∥◌∥₁ {0} ((k : ℕ) × ◌≡◌ {0} {A = ℕ} (Nat-add x k) x')
+Nat-Le-dest-f =
+  let s1 : ℕ → ℕ → Ω = (inst_le_nat).le in
+  let s2 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+  λ x. λ f. λ x'. λ x''.
+  let s3 = λ (p : ℕ → Ω). Exists-intro {0} {α = ℕ} {p = p} in
+  let s4 : ℕ = Nat-add zero 0 in
+  let s5 = λ (x1 : ℕ). rfl {0} {α = ℕ} {a = x1} in
+  let s6 = λ (x1 : ℕ) (motive : (x2 : ℕ) → El (Eqᵖ {0} ℕ x1 x2) → Ω) (refl' : El (motive x1 (≡ᵖ_intro {0}
+  ℕ x1 x1 (Eq-refl {0} {α = ℕ} x1)))) (k : ℕ). Eq-rec⁰ {0} {α = ℕ} {a = x1} {motive = motive} refl'
+  {b = k} in
+  Nat-cases_on {0} {motive = λ k. s2 k x' → Nat-Below {0} {motive = λ x1. El (Allᵖ {0} ℕ (λ x2. Allᵖ {0}
+  (El (s1 x1 x2)) (λ _. Existsᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x1 x'1) x2))))} ⦃cmotive = λ x1. El-coded'
+  (Allᵖ {0} ℕ (λ x2. Allᵖ {0} (El (s1 x1 x2)) (λ _. Existsᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x1
+  x'1) x2))))⦄ k → ∥◌∥₁ {0} ((k1 : ℕ) × ◌≡◌ {0} {A = ℕ} (Nat-add k k1) x')} x (Nat-cases_on {0}
+  {motive = λ x1. s2 zero x1 → Nat-Below {0} {motive = λ x2. El (Allᵖ {0} ℕ (λ x3. Allᵖ {0} (El (s1 x2
+  x3)) (λ _. Existsᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x2 x'1) x3))))} ⦃cmotive = λ x2. El-coded' (Allᵖ {0}
+  ℕ (λ x3. Allᵖ {0} (El (s1 x2 x3)) (λ _. Existsᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x2 x'1) x3))))⦄
+  zero → ∥◌∥₁ {0} ((x2 : ℕ) × ◌≡◌ {0} {A = ℕ} (Nat-add zero x2) x1)} x' (λ _ _. ∃ᵖ_elim {0, 0}
+  ℕ (λ x1. Eqᵖ {0} ℕ (Nat-add zero x1) zero) (λ x1. ◌≡◌ {0} {A = ℕ} (Nat-add zero x1) zero) (λ x1. ≡ᵖ_elim {0}
+  ℕ ℕ_coded (Nat-add zero x1) zero) (∃ᵖ_intro {0, 0} ℕ (λ x1. Eqᵖ {0} ℕ (Nat-add zero x1) zero) (λ x1. El
+  (Eqᵖ {0} ℕ (Nat-add zero x1) zero)) (λ _ x1. x1) (s3 (λ x1. Eqᵖ {0} ℕ (Nat-add zero x1) zero) 0 (≡ᵖ_intro {0}
+  ℕ s4 s4 (s5 s4))))) (λ x1 _ _.
+  let s7 : ℕ = Nat-add (suc x1) 0 in
+  ∃ᵖ_elim {0, 0} ℕ (λ x2. Eqᵖ {0} ℕ (Nat-add zero x2) (suc x1)) (λ x2. ◌≡◌ {0} {A = ℕ} (Nat-add
+  zero x2) (suc x1)) (λ x2. ≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add zero x2) (suc x1)) (∃ᵖ_intro {0, 0} ℕ
+  (λ x2. Eqᵖ {0} ℕ (Nat-add zero x2) (suc x1)) (λ x2. El (Eqᵖ {0} ℕ (Nat-add zero x2) (suc x1))) (λ _ x2. x2)
+  (s3 (λ x2. Eqᵖ {0} ℕ (Nat-add zero x2) (suc x1)) (suc x1) (s6 s7 (λ x2 _. Eqᵖ {0} ℕ x2 (suc x1)) (≡ᵖ_intro {0}
+  ℕ s7 s7 (s5 s7)) (Nat-add 0 (suc x1)) (Eq-symm {0} {α = ℕ} {a = Nat-add 0 (suc x1)} {b = s7} (Nat-add_comm
+  0 (suc x1)))))))) (λ k. Nat-cases_on {0} {motive = λ k1. s2 (suc k) k1 → Nat-Below {0} {motive = λ x1. El
+  (Allᵖ {0} ℕ (λ x2. Allᵖ {0} (El (s1 x1 x2)) (λ _. Existsᵖ {0} ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x1
+  x'1) x2))))} ⦃cmotive = λ x1. El-coded' (Allᵖ {0} ℕ (λ x2. Allᵖ {0} (El (s1 x1 x2)) (λ _. Existsᵖ {0}
+  ℕ (λ x'1. Eqᵖ {0} ℕ (Nat-add x1 x'1) x2))))⦄ (suc k) → ∥◌∥₁ {0} ((k2 : ℕ) × ◌≡◌ {0}
+  {A = ℕ} (Nat-add (suc k) k2) k1)} x' (λ h _. void {0} (∥◌∥₁ {0} ((k1 : ℕ) × ◌≡◌ {0} {A = ℕ}
+  (Nat-add (suc k) k1) zero)) (Nat-not_succ-le-zero k h)) (λ k1 h x1.
+  let s7 = (k2 : ℕ) × ◌≡◌ {0} {A = ℕ} (Nat-add (suc k) k2) (suc k1) in
+  ex_recᵖ {0, 0} ℕ (λ k2. Eqᵖ {0} ℕ (Nat-add k k2) k1) (∥◌∥₁ {0} s7) (trunc-prop {0} s7) (∀ᵖ_elim {0}
+  (El (s1 k k1)) (λ _. Existsᵖ {0} ℕ (λ k2. Eqᵖ {0} ℕ (Nat-add k k2) k1)) (∀ᵖ_elim {0} ℕ (λ k2. Allᵖ {0}
+  (El (s1 k k2)) (λ _. Existsᵖ {0} ℕ (λ k3. Eqᵖ {0} ℕ (Nat-add k k3) k2))) x1.fst k1) (Nat-le_of_succ-le-succ
+  k k1 h).out) (λ k2 h1.
+  let s8 : ℕ = Nat-add k k2 in
+  let s9 : ℕ = suc s8 in
+  ∃ᵖ_elim {0, 0} ℕ (λ k3. Eqᵖ {0} ℕ (Nat-add (suc k) k3) (suc k1)) (λ k3. ◌≡◌ {0} {A = ℕ} (Nat-add
+  (suc k) k3) (suc k1)) (λ k3. ≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add (suc k) k3) (suc k1)) (∃ᵖ_intro {0, 0}
+  ℕ (λ k3. Eqᵖ {0} ℕ (Nat-add (suc k) k3) (suc k1)) (λ k3. El (Eqᵖ {0} ℕ (Nat-add (suc k) k3) (suc k1)))
+  (λ _ x2. x2) (s3 (λ k3. Eqᵖ {0} ℕ (Nat-add (suc k) k3) (suc k1)) k2 (s6 s9 (λ x2 _. Eqᵖ {0} ℕ x2 (suc
+  k1)) (s6 s8 (λ x2 _. Eqᵖ {0} ℕ s9 (suc x2)) (≡ᵖ_intro {0} ℕ s9 s9 (s5 s9)) k1 (≡ᵖ_elim {0} ℕ
+  ℕ_coded s8 k1 h1)) (Nat-add (suc k) k2) (Eq-symm {0} {α = ℕ} {a = Nat-add (suc k) k2} {b = s9} (Nat-succ-add
+  k k2)))))))) x'' f
+
+abbrev pub Nat-Le-dest : (n : ℕ) → (m : ℕ) → (a : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ n m) →
+    ∥◌∥₁ {0} ((k : ℕ) × ◌≡◌ {0} {A = ℕ} (Nat-add n k) m)
+Nat-Le-dest = λ n. λ m. λ a. ∃ᵖ_elim {0, 0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add n k) m) (λ k. ◌≡◌ {0}
+  {A = ℕ} (Nat-add n k) m) (λ k. ≡ᵖ_elim {0} ℕ ℕ_coded (Nat-add n k) m) (∀ᵖ_elim {0} (El ((inst_le_nat).le
+  n m)) (λ _. Existsᵖ {0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add n k) m)) (∀ᵖ_elim {0} ℕ (λ m1. Allᵖ {0}
+  (El ((inst_le_nat).le n m1)) (λ _. Existsᵖ {0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add n k) m1))) (Nat-brec_on {0}
+  {motive = λ n1. El (Allᵖ {0} ℕ (λ m1. Allᵖ {0} (El ((inst_le_nat).le n1 m1)) (λ _. Existsᵖ {0} ℕ
+  (λ k. Eqᵖ {0} ℕ (Nat-add n1 k) m1))))} ⦃cmotive = λ n1. El-coded' (Allᵖ {0} ℕ (λ m1. Allᵖ {0} (El
+  ((inst_le_nat).le n1 m1)) (λ _. Existsᵖ {0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add n1 k) m1))))⦄ n (λ n1 f. ∀ᵖ_intro {0}
+  ℕ (λ m1. Allᵖ {0} (El ((inst_le_nat).le n1 m1)) (λ _. Existsᵖ {0} ℕ (λ k. Eqᵖ {0} ℕ (Nat-add n1
+  k) m1))) (λ k. ∀ᵖ_intro {0} (El ((inst_le_nat).le n1 k)) (λ _. Existsᵖ {0} ℕ (λ k1. Eqᵖ {0} ℕ (Nat-add
+  n1 k1) k)) (λ x. ∃ᵖ_intro {0, 0} ℕ (λ k1. Eqᵖ {0} ℕ (Nat-add n1 k1) k) (λ k1. ◌≡◌ {0} {A = ℕ}
+  (Nat-add n1 k1) k) (λ k1. ≡ᵖ_intro {0} ℕ (Nat-add n1 k1) k) (Nat-Le-dest-f n1 f k (record { out = x }))))))
+  m) a.out)
+
+abbrev pub Nat-Le-intro : (n : ℕ) → (m : ℕ) → (k : ℕ) → (h : ◌≡◌ {0} {A = ℕ} (Nat-add n k) m) →
+    ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ n m
+Nat-Le-intro = λ n. λ m. λ k. λ h. record { out = Eq-rec⁰ {0} {α = ℕ} {a = Nat-add n k} {motive = λ x _. (inst_le_nat).le
+  n x} (Nat-le-add_right n k).out {b = m} h }
+
+abbrev pub Nat-sub-add_cancel : (n : ℕ) → (m : ℕ) →
+    let s1 : ℕ = Nat-sub n m in
+    let s2 : ℕ = Nat-add s1 m in
+    (h : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ m n) → ◌≡◌ {0} {A = ℕ} s2 n
+Nat-sub-add_cancel = λ n. λ m.
+  let s1 : ℕ = Nat-sub n m in
+  let s2 : ℕ = Nat-add s1 m in
+  λ h.
+  let s3 : ℕ = Nat-add m s1 in
+  let s4 : Ω = Eqᵖ {0} ℕ s3 n in
+  ≡ᵖ_elim {0} ℕ ℕ_coded s2 n (Eq-mpr⁰ {α = Eqᵖ {0} ℕ s2 n} {β = s4} (congr_arg {0, 0} {α = ℕ}
+  {β = Ω} {a₁ = s2} {a₂ = s3} (λ m1. Eqᵖ {0} ℕ m1 n) (Nat-add_comm s1 m)) (Eq-mpr⁰ {α = s4} {β = Eqᵖ {0}
+  ℕ n n} (congr_arg {0, 0} {α = ℕ} {β = Ω} {a₁ = s3} {a₂ = n} (λ m1. Eqᵖ {0} ℕ m1 n) (Nat-add-sub_of_le
+  m n h)) (≡ᵖ_intro {0} ℕ n n (Eq-refl {0} {α = ℕ} n))))
+
+abbrev pub Nat-eq-add_of_sub-eq : (a : ℕ) → (b : ℕ) →
+    let s1 : ℕ = Nat-sub a b in
+    (c : ℕ) →
+    let s2 : ℕ = Nat-add c b in
+    (hle : ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ b a) → (h : ◌≡◌ {0} {A = ℕ} s1 c) → ◌≡◌ {0}
+    {A = ℕ} a s2
+Nat-eq-add_of_sub-eq = λ a. λ b.
+  let s1 : ℕ = Nat-sub a b in
+  λ c.
+  let s2 : ℕ = Nat-add c b in
+  λ hle. λ h.
+  let s3 : ℕ = Nat-add s1 b in
+  let s4 : Ω = Eqᵖ {0} ℕ a s3 in
+  ≡ᵖ_elim {0} ℕ ℕ_coded a s2 (Eq-mpr⁰ {α = Eqᵖ {0} ℕ a s2} {β = s4} (congr_arg {0, 0} {α = ℕ}
+  {β = Ω} {a₁ = c} {a₂ = s1} (λ c1. Eqᵖ {0} ℕ a (Nat-add c1 b)) (Eq-symm {0} {α = ℕ} {a = s1} {b = c}
+  h)) (Eq-mpr⁰ {α = s4} {β = Eqᵖ {0} ℕ a a} (congr_arg {0, 0} {α = ℕ} {β = Ω} {a₁ = s3} {a₂ = a}
+  (Eqᵖ {0} ℕ a) (Nat-sub-add_cancel a b hle)) (≡ᵖ_intro {0} ℕ a a (Eq-refl {0} {α = ℕ} a))))
+
+abbrev pub Nat-add_left_comm : (n : ℕ) → (m : ℕ) → (k : ℕ) →
+    let s1 : ℕ = Nat-add n (Nat-add m k) in
+    let s2 : ℕ = Nat-add m (Nat-add n k) in
+    ◌≡◌ {0} {A = ℕ} s1 s2
+Nat-add_left_comm = λ n. λ m. λ k.
+  let s1 : ℕ = Nat-add n (Nat-add m k) in
+  let s2 : ℕ = Nat-add m (Nat-add n k) in
+  let s3 = λ (α : Ω) (β : Ω). Eq-mpr⁰ {α = α} {β = β} in
+  let s4 = λ (n1 : ℕ) (m1 : ℕ). congr_arg {0, 0} {α = ℕ} {β = Ω} {a₁ = n1} {a₂ = m1} in
+  let s5 : ℕ = Nat-add (Nat-add n m) k in
+  let s6 : Ω = Eqᵖ {0} ℕ s5 s2 in
+  let s7 : ℕ = Nat-add (Nat-add m n) k in
+  let s8 : Ω = Eqᵖ {0} ℕ s7 s2 in
+  ≡ᵖ_elim {0} ℕ ℕ_coded s1 s2 (s3 (Eqᵖ {0} ℕ s1 s2) s6 (s4 s1 s5 (λ x. Eqᵖ {0} ℕ x s2) (Eq-symm {0}
+  {α = ℕ} {a = s5} {b = s1} (Nat-add_assoc n m k))) (s3 s6 s8 (s4 (Nat-add n m) (Nat-add m n) (λ x. Eqᵖ {0}
+  ℕ (Nat-add x k) s2) (Nat-add_comm n m)) (s3 s8 (Eqᵖ {0} ℕ s2 s2) (s4 s7 s2 (λ x. Eqᵖ {0} ℕ x s2) (Nat-add_assoc
+  m n k)) (≡ᵖ_intro {0} ℕ s2 s2 (Eq-refl {0} {α = ℕ} s2)))))
+
+abbrev pub Nat-add-le_of_le-sub :
+    let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+    (a : ℕ) → (b : ℕ) →
+    let s2 : ℕ = Nat-add a b in
+    (c : ℕ) →
+    let s3 : ℕ = Nat-sub c b in
+    (hle : s1 b c) → (h : s1 a s3) → s1 s2 c
+Nat-add-le_of_le-sub =
+  let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+  λ a. λ b.
+  let s2 : ℕ = Nat-add a b in
+  λ c.
+  let s3 : ℕ = Nat-sub c b in
+  λ hle. λ h.
+  let s4 = λ (a1 : ℕ) (b1 : ℕ) (c1 : ℕ). Eq-trans {0} {α = ℕ} {a = a1} {b = b1} {c = c1} in
+  record { out = Nat-add-le_of_le-sub-match_1_1 a b c (λ _. (inst_le_nat).le s2 c) (Nat-Le-dest a s3 h) (λ d hd.
+  let s5 : ℕ = Nat-add s2 d in
+  let s6 : ℕ = Nat-add a d in
+  let s7 : ℕ = Nat-add s6 b in
+  let s8 : Ω = Eqᵖ {0} ℕ s5 s7 in
+  let s9 : ℕ = Nat-add a (Nat-add b d) in
+  let s10 : ℕ = Nat-add d s2 in
+  (Nat-Le-intro s2 c d (≡ᵖ_elim {0} ℕ ℕ_coded s5 c (Eq-mpr⁰ {α = Eqᵖ {0} ℕ s5 c} {β = s8} (congr_arg {0, 0}
+  {α = ℕ} {β = Ω} {a₁ = c} {a₂ = s7} (Eqᵖ {0} ℕ s5) (Nat-eq-add_of_sub-eq c b s6 hle (Eq-symm {0} {α = ℕ}
+  {a = s6} {b = s3} hd))) (of_eq_true {p = s8} (Eq-trans {0} {α = Ω} {a = s8} {b = Eqᵖ {0} ℕ s9 s9} {c = Trueᵖ}
+  (λ i. Eqᵖ {0} ℕ (s4 s5 s10 s9 (Nat-add_comm s2 d) (s4 s10 (Nat-add a (Nat-add d b)) s9 (Nat-add_left_comm
+  d a b) (λ i1. Nat-add a (Nat-add_comm d b i1))) i) (s4 s7 (Nat-add b s6) s9 (Nat-add_comm s6 b) (Nat-add_left_comm
+  b a d) i)) (eq_self {0} {α = ℕ} s9)))))).out) }
+
+abbrev pub Nat-add-le-add_left :
+    let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+    (n : ℕ) → (m : ℕ) → (h : s1 n m) → (k : ℕ) →
+    let s2 : ℕ = Nat-add k n in
+    let s3 : ℕ = Nat-add k m in
+    s1 s2 s3
+Nat-add-le-add_left =
+  let s1 = ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ in
+  λ n. λ m. λ h. λ k.
+  let s2 : ℕ = Nat-add k n in
+  let s3 : ℕ = Nat-add k m in
+  record { out = Nat-add-le-add_left-match_1_1 n m (λ _. (inst_le_nat).le s2 s3) (Nat-Le-dest n m h) (λ w hw. (Nat-Le-intro
+  s2 s3 w (Eq-trans {0} {α = ℕ} {a = Nat-add s2 w} {b = Nat-add k (Nat-add n w)} {c = s3} (Nat-add_assoc k n
+  w) (congr_arg {0, 0} {α = ℕ} {β = ℕ} {a₁ = Nat-add n w} {a₂ = m} (Nat-add k) hw))).out) }
+
+abbrev pub Nat-add-lt-add_left :
+    let s1 = ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ in
+    (n : ℕ) → (m : ℕ) → (h : s1 n m) → (k : ℕ) →
+    let s2 : ℕ = Nat-add k n in
+    let s3 : ℕ = Nat-add k m in
+    s1 s2 s3
+Nat-add-lt-add_left =
+  let s1 = ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ in
+  λ n. λ m. λ h. λ k.
+  let s2 : ℕ = Nat-add k n in
+  let s3 : ℕ = Nat-add k m in
+  Nat-lt_of_succ-le s2 s3 (record { out = Eq-rec⁰ {0} {α = ℕ} {a = Nat-add k (suc n)} {motive = λ x _. (inst_le_nat).le
+  x s3} (Nat-add-le-add_left (suc n) m (Nat-succ-le_of_lt n m h) k).out {b = suc s2} (Nat-add-succ k n) })
+
+abbrev pub Nat-le_of_lt-add-one : (n m : ℕ) (a : ◌<◌ {0} {α = ℕ} ⦃i = inst_lt_nat⦄ n (Nat-add m 1)) →
+    ◌≤◌ {0} {α = ℕ} ⦃i = inst_le_nat⦄ n m
+Nat-le_of_lt-add-one n m a = Nat-le_of_succ-le-succ n m (record { out = a.out })

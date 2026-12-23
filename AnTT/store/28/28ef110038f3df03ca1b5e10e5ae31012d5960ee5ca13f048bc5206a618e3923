@@ -1,0 +1,51 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B26 use Muwatta-B26-r1, Muwatta-B26-r2, Muwatta-B26-r3, Muwatta-B26-r4,
+    Muwatta-B26-r5, Muwatta-B26-r7
+from ml.VerifiedMuwatta.Links.B26 use r1_link1 as r1_link1′, r5_link1 as r5_link1′, r3_link2 as
+    r3_link2′, r5_link2 as r5_link2′, r7_link1 as r7_link1′, r3_link1 as r3_link1′, r1_link2 as
+    r1_link2′, r2_link2 as r2_link2′, r2_link1 as r2_link1′, r4_link1 as r4_link1′, r1_link3 as
+    r1_link3′
+
+pub r1_link1 : Muwatta-Link Muwatta-B26-r1 5 [ "زيد", "بن", "أسلم،" ]
+r1_link1 = r1_link1′
+
+pub r5_link1 : Muwatta-Link Muwatta-B26-r5 4 [ "ربيعة", "بن", "أبي",
+       "عبد", "الرحمن،" ]
+r5_link1 = r5_link1′
+
+pub r3_link2 : Muwatta-Link Muwatta-B26-r3 10 [ "محمد", "بن", "علي", "بن",
+       "الحسين،" ]
+r3_link2 = r3_link2′
+
+pub r5_link2 : Muwatta-Link Muwatta-B26-r5 10 [ "محمد", "بن",
+       "إبراهيم", "بن",
+       "الحارث",
+       "التيمي" ]
+r5_link2 = r5_link2′
+
+pub r7_link1 : Muwatta-Link Muwatta-B26-r7 4 [ "هشام", "بن", "عروة،" ]
+r7_link1 = r7_link1′
+
+pub r3_link1 : Muwatta-Link Muwatta-B26-r3 4 [ "ربيعة", "بن", "أبي",
+       "عبد", "الرحمن،" ]
+r3_link1 = r3_link1′
+
+pub r1_link2 : Muwatta-Link Muwatta-B26-r1 9 [ "رجل", "من", "بني",
+       "ضمرة،" ]
+r1_link2 = r1_link2′
+
+pub r2_link2 : Muwatta-Link Muwatta-B26-r2 8 [ "أبيه" ]
+r2_link2 = r2_link2′
+
+pub r2_link1 : Muwatta-Link Muwatta-B26-r2 4 [ "جعفر", "بن", "محمد،" ]
+r2_link1 = r2_link1′
+
+pub r4_link1 : Muwatta-Link Muwatta-B26-r4 5 [ "نافع،" ]
+r4_link1 = r4_link1′
+
+pub r1_link3 : Muwatta-Link Muwatta-B26-r1 14 [ "أبيه" ]
+r1_link3 = r1_link3′

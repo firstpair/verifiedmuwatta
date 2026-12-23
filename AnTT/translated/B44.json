@@ -1,0 +1,105 @@
+{
+ "label": "B44",
+ "modules": [
+  "VerifiedMuwatta.Text.B44"
+ ],
+ "targets": [
+  "Muwatta.B44.count",
+  "Muwatta.B44.r1_text",
+  "Muwatta.B44.r2_text",
+  "Muwatta.B44.c2u1_text",
+  "Muwatta.B44.c3u1_text",
+  "Muwatta.B44.c4u1_text",
+  "Muwatta.B44.c5u1_text"
+ ],
+ "sources": {
+  "VerifiedMuwatta/Text/B44.lean": "6a7611a6c0df5b625961b9c832a513659dfc4bd3bdb16ecd1a9b14abfe6fabd8"
+ },
+ "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+ "tools": {
+  "antt": "61008ed2c260628a2a73fdce1643d9cdcaeb02d94f9e0acd66c128da80c577f8",
+  "antt-core": "388fc89b22a125f72d275cb5bb737d1a2d8ff206ea02c2fe69ac8119aa8a3be7",
+  "lean-to-antt": "4c67ff130b4a2bb061be8011d046f460e32e463fbafc94175593e7642bbab001",
+  "lean-dump": "929c66aa54412536544258750c0c8330d0122f1a6aaf49c6efc5ebcd65c6b87a",
+  "overrides.dump": "4f5be2cda73d4d05290e71de9851d7da61cc2fe26fd100baf6d910046aff78fa",
+  "check_parallel.py": "4a76d8ac9806300410f24aa90469e7f1b2193de7c9252e20b0f2efd5cb019f3f",
+  "kernel_pair.py": "ebade0b53241fae2959a9200625dfe45af99773443a123e6dfb9a30f907acac8",
+  "quoted_check.py": "10e8d66f5d33775e4fdfe5bc0fa87b8b11361bc98774698b015f080dd7e789f4",
+  "lean_strings.py": "deb7a40cc0e4a8b5d61fcb59ee579a1b82e18b4d2b6b60c0105961bbaa946220",
+  "quote_project.py": "9b79cedfe1c92b2a00fc671eb8467a7bc22845497413f8b220737805b5740d19"
+ },
+ "extensions": [
+  "nat",
+  "char",
+  "string"
+ ],
+ "allowed_axioms": [
+  "Prim.Axiom.ac",
+  "Prim.Axiom.lem",
+  "ml.Base.Choice.eps"
+ ],
+ "items": 4739,
+ "parallel": true,
+ "kernels": {
+  "new": {
+   "items": 4739,
+   "modules": 67,
+   "exit": 0,
+   "threads": 1
+  },
+  "proved": {
+   "items": 4739,
+   "modules": 67,
+   "exit": 0,
+   "threads": 1
+  }
+ },
+ "cache_sha256": "1116faf9319c7e5f2e1b43bd0b2bbba58a5f074caf3575f07789d83a2028b6ee",
+ "verdict": "PASSED: 302 of 302 declarations; each kernel checked 4739 items.",
+ "archive_sha256": "7ac88808a1542cccb36ea82661540b5b0eb85a2b821cf2032ab0f0a67fa3f4f9",
+ "files": {
+  "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
+  "reading/src/VerifiedMuwatta/Text/B44.antt.in": "be3734bb17920b7bbbc7b600eca703e62a5b308ccffbc4e8c0fc8d4ce19a6fa7",
+  "src/Base.antt": "f7da1911e6076fd9dde31176e915eda9ccd31f634ac12325c2c650f085852c42",
+  "src/Base/Cases.antt": "7a669432e8e430db17617bed12417590e2e99f5e0c7d55bcebc36e8a0e4c31ed",
+  "src/Base/Choice.antt": "d1d18435a7db7dd2095db71e1bd8788d763a52e225454085b86bf359cff4beed",
+  "src/Base/Classes.antt": "5d5d802cba8960b163ac057ce73af456c6d40e246d86ded4d21d4c1a95c95412",
+  "src/Base/Codes.antt": "e2301f2098501a3bc06c0af4f17bc667fa9c61e7018611e904c51856ad3f1157",
+  "src/Base/Data.antt": "1dcd8e043ab03c4af2bf97412f9aed201ae3f6eebe6b225706f368dede49d5bb",
+  "src/Base/Explicit.antt": "19fa99a227e292d23cd7e82374e02363a2a305760c9719f2f6c37d999162edc9",
+  "src/Base/HEq.antt": "8aabbf74409e680e5b2353a46ee2cc57e0ddc6973425aa952ae6cdac20da278d",
+  "src/Base/Inductive.antt": "830befddcb71e4e03bfd488a2eb6acc37df0afc08c62738689f86536868456c5",
+  "src/Base/Int.antt": "2bc69215908bdef95330adc9fd97b3bb4e69f097a6c5ccc671ef40100bf54666",
+  "src/Base/Iter.antt": "9912471a91ba0aaeda5bf7f9f7050db5ac8fb6419123c8417eeacd99f3c8ed4a",
+  "src/Base/Lemmas.antt": "ddeb5e01111974786c47ca2458fd578d6ed8e4d67ec45263803d254b83602790",
+  "src/Base/Logic.antt": "160b4f2224a38205708a0855f1d41eff3bbc419c9bab9503f35f5e7bf849562f",
+  "src/Base/Nat.antt": "ba1fd89175c7ed959665838cad98f45f1c635dd95c1c16e9c106d10927d72d1d",
+  "src/Base/NatLaws.antt": "82728ef94c342c54ab0f06bb4db4dc360b7cfafeea22c3b974520a58575517ee",
+  "src/Base/Notation.antt": "550b783ecae9b94dee7127795c722eb9e1a8c5a4eb6ee52aca9d22629f4bb7ce",
+  "src/Base/Pair.antt": "29eb916eddfadcab61128404ee0b6ed95abb22370126a209f015b81c988f73ed",
+  "src/Base/Paths.antt": "881134635d4e9119febdc707ed1fa6267a5070ec1e26e2921b49f34b1059d4e1",
+  "src/Base/Primitives.antt": "b264b87953e30d3fca80a0787734ceb403798e5d7d918edd8b970e218f620e93",
+  "src/Base/Prop.antt": "a0be8e981065c9515e1f5dd9a77e14cbae9f42f25cb99dd27ad854d859700e10",
+  "src/Base/Quot.antt": "1d278c720fd571e103b5ba0a4ce33f880ed180aee7845636b9ccac6a4280777b",
+  "src/Base/Short.antt": "3018f1a1ef1c839c80fed15c667967ed3397f86e001bee6b2bb17b4d06ffcfb5",
+  "src/Base/Tests.antt": "fc94a977368d7f42a19546bfe8e639dfe1953811c3794de107f55c66e6c5d0c2",
+  "src/Init.antt": "b384742b659090b50808efe20d54983936dd3e573c3136e690d826c7cbd6e9ac",
+  "src/Init/Core.antt": "c5b99b5d42cf0dc66b7940d4e707193493db385c76aa3611d828e5ca87654b81",
+  "src/Init/Data.antt": "a992a7d881662b24b4eddbfb08a46b19dd7932053fe698c3517590e2e531bb09",
+  "src/Init/Data/Nat.antt": "e339e062ede6f9d07b8a5ed347dd6dbac484ac2377a207c92cc517c16097709b",
+  "src/Init/Data/Nat/Basic.antt": "e2000b266e91f7cc8e3c2f5ca2eb937ce11db4fadbfcd2fdda4fb5448930f9a8",
+  "src/Init/Data/Nat/Bitwise.antt": "80124e396e677dcfeca8abd3e42df93adb48e1c7fe87af42066075f2e88420d2",
+  "src/Init/Data/Nat/Bitwise/Basic.antt": "529a51d7782e64acdf5bc69fe9720d1d81d8a0c7d51100462560424d8ea007f3",
+  "src/Init/Data/Nat/Div.antt": "80124e396e677dcfeca8abd3e42df93adb48e1c7fe87af42066075f2e88420d2",
+  "src/Init/Data/Nat/Div/Basic.antt": "9bd620e0f3d868c1d666c1a88efac2142a674ff33e97579d9d91066469a2108f",
+  "src/Init/GetElem.antt": "de6b7d1f379b67a3a30743615df41d16e47705b37819d2a7188090f188868571",
+  "src/Init/Prelude.antt": "325fd802589de833af813165d9b958a011f2ff3440f309bd507ae7e1b9b8fde9",
+  "src/Init/SimpLemmas.antt": "fb45c53120e2f6cd5d3465fac7d7ec6e25d540a52ae0dd841a9c69d5a991783d",
+  "src/Init/WF.antt": "bec476ec2a7072b18c5fe2c414c217aa9b9707dbb2142bc34f2ce14a464f2cf0",
+  "src/LeanText.antt": "21f8654f3a38b49174d1ee2b2a72109493b4458ed6efce8a77431aff05647645",
+  "src/Lib.antt": "66cdffc0cf2f510204689cdc310a88fa28671b80235c5624bec1e4d75c05d314",
+  "src/VerifiedMuwatta.antt": "2194b93c853721c00f31156955b7df48af3d8f394cc8b7573eaa170cfe63cf5e",
+  "src/VerifiedMuwatta/Text.antt": "ba726e6647ce20e9385f558678ca53dc43cbb41cb9c88e577952d3ebb6d1f2c1",
+  "src/VerifiedMuwatta/Text/B44.antt": "d772551564474556953dd581d8cf62eb7e5410ddca03579848c0aa555c58970a"
+ }
+}

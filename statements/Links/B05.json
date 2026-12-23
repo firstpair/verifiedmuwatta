@@ -1,0 +1,596 @@
+[
+ {
+  "theorem": "Muwatta.Links.B05.r1_link1",
+  "kind": "link",
+  "title": "Link 1 of 1 in the chain of Muwatta 5.1",
+  "source": "Muwatta 5.1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1636-L1642",
+  "span": {
+   "book": 5,
+   "address": "5.1",
+   "link": 1,
+   "of": 1,
+   "token_start": 5,
+   "token_count": 1,
+   "bare": "سمي"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r2_link1",
+  "kind": "link",
+  "title": "Link 1 of 2 in the chain of Muwatta 5.2",
+  "source": "Muwatta 5.2",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1644-L1646",
+  "span": {
+   "book": 5,
+   "address": "5.2",
+   "link": 1,
+   "of": 2,
+   "token_start": 4,
+   "token_count": 5,
+   "bare": "سعيد بن أبي سعيد المقبري"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r2_link2",
+  "kind": "link",
+  "title": "Link 2 of 2 in the chain of Muwatta 5.2",
+  "source": "Muwatta 5.2",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1644-L1646",
+  "span": {
+   "book": 5,
+   "address": "5.2",
+   "link": 2,
+   "of": 2,
+   "token_start": 10,
+   "token_count": 2,
+   "bare": "أبي هريرة"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r3_link1",
+  "kind": "link",
+  "title": "Link 1 of 2 in the chain of Muwatta 5.3",
+  "source": "Muwatta 5.3",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1648-L1654",
+  "span": {
+   "book": 5,
+   "address": "5.3",
+   "link": 1,
+   "of": 2,
+   "token_start": 4,
+   "token_count": 2,
+   "bare": "ابن شهاب"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r3_link2",
+  "kind": "link",
+  "title": "Link 2 of 2 in the chain of Muwatta 5.3",
+  "source": "Muwatta 5.3",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1648-L1654",
+  "span": {
+   "book": 5,
+   "address": "5.3",
+   "link": 2,
+   "of": 2,
+   "token_start": 7,
+   "token_count": 4,
+   "bare": "سالم بن عبد الله"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r4_link1",
+  "kind": "link",
+  "title": "Link 1 of 3 in the chain of Muwatta 5.4",
+  "source": "Muwatta 5.4",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1656-L1658",
+  "span": {
+   "book": 5,
+   "address": "5.4",
+   "link": 1,
+   "of": 3,
+   "token_start": 4,
+   "token_count": 3,
+   "bare": "صفوان بن سليم"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r4_link2",
+  "kind": "link",
+  "title": "Link 2 of 3 in the chain of Muwatta 5.4",
+  "source": "Muwatta 5.4",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1656-L1658",
+  "span": {
+   "book": 5,
+   "address": "5.4",
+   "link": 2,
+   "of": 3,
+   "token_start": 8,
+   "token_count": 3,
+   "bare": "عطاء بن يسار"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r4_link3",
+  "kind": "link",
+  "title": "Link 3 of 3 in the chain of Muwatta 5.4",
+  "source": "Muwatta 5.4",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1656-L1658",
+  "span": {
+   "book": 5,
+   "address": "5.4",
+   "link": 3,
+   "of": 3,
+   "token_start": 12,
+   "token_count": 3,
+   "bare": "أبي سعيد الخدري"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r5_link1",
+  "kind": "link",
+  "title": "Link 1 of 2 in the chain of Muwatta 5.5",
+  "source": "Muwatta 5.5",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1660-L1668",
+  "span": {
+   "book": 5,
+   "address": "5.5",
+   "link": 1,
+   "of": 2,
+   "token_start": 4,
+   "token_count": 1,
+   "bare": "نافع"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r5_link2",
+  "kind": "link",
+  "title": "Link 2 of 2 in the chain of Muwatta 5.5",
+  "source": "Muwatta 5.5",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1660-L1668",
+  "span": {
+   "book": 5,
+   "address": "5.5",
+   "link": 2,
+   "of": 2,
+   "token_start": 6,
+   "token_count": 2,
+   "bare": "ابن عمر"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r6_link1",
+  "kind": "link",
+  "title": "Link 1 of 3 in the chain of Muwatta 5.6",
+  "source": "Muwatta 5.6",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1672-L1675",
+  "span": {
+   "book": 5,
+   "address": "5.6",
+   "link": 1,
+   "of": 3,
+   "token_start": 5,
+   "token_count": 2,
+   "bare": "أبي الزناد"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r6_link2",
+  "kind": "link",
+  "title": "Link 2 of 3 in the chain of Muwatta 5.6",
+  "source": "Muwatta 5.6",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1672-L1675",
+  "span": {
+   "book": 5,
+   "address": "5.6",
+   "link": 2,
+   "of": 3,
+   "token_start": 8,
+   "token_count": 1,
+   "bare": "الأعرج"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r6_link3",
+  "kind": "link",
+  "title": "Link 3 of 3 in the chain of Muwatta 5.6",
+  "source": "Muwatta 5.6",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1672-L1675",
+  "span": {
+   "book": 5,
+   "address": "5.6",
+   "link": 3,
+   "of": 3,
+   "token_start": 10,
+   "token_count": 2,
+   "bare": "أبي هريرة"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r7_link1",
+  "kind": "link",
+  "title": "Link 1 of 2 in the chain of Muwatta 5.7",
+  "source": "Muwatta 5.7",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1677-L1682",
+  "span": {
+   "book": 5,
+   "address": "5.7",
+   "link": 1,
+   "of": 2,
+   "token_start": 4,
+   "token_count": 2,
+   "bare": "ابن شهاب"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r7_link2",
+  "kind": "link",
+  "title": "Link 2 of 2 in the chain of Muwatta 5.7",
+  "source": "Muwatta 5.7",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1677-L1682",
+  "span": {
+   "book": 5,
+   "address": "5.7",
+   "link": 2,
+   "of": 2,
+   "token_start": 7,
+   "token_count": 5,
+   "bare": "ثعلبة بن أبي مالك القرظي"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r8_link1",
+  "kind": "link",
+  "title": "Link 1 of 1 in the chain of Muwatta 5.8",
+  "source": "Muwatta 5.8",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1684-L1690",
+  "span": {
+   "book": 5,
+   "address": "5.8",
+   "link": 1,
+   "of": 1,
+   "token_start": 4,
+   "token_count": 2,
+   "bare": "أبي النضر"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r9_link1",
+  "kind": "link",
+  "title": "Link 1 of 1 in the chain of Muwatta 5.9",
+  "source": "Muwatta 5.9",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1692-L1694",
+  "span": {
+   "book": 5,
+   "address": "5.9",
+   "link": 1,
+   "of": 1,
+   "token_start": 4,
+   "token_count": 1,
+   "bare": "نافع"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r11_link1",
+  "kind": "link",
+  "title": "Link 1 of 1 in the chain of Muwatta 5.11",
+  "source": "Muwatta 5.11",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1705-L1713",
+  "span": {
+   "book": 5,
+   "address": "5.11",
+   "link": 1,
+   "of": 1,
+   "token_start": 5,
+   "token_count": 2,
+   "bare": "ابن شهاب"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r15_link1",
+  "kind": "link",
+  "title": "Link 1 of 3 in the chain of Muwatta 5.15",
+  "source": "Muwatta 5.15",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1746-L1750",
+  "span": {
+   "book": 5,
+   "address": "5.15",
+   "link": 1,
+   "of": 3,
+   "token_start": 5,
+   "token_count": 2,
+   "bare": "أبي الزناد"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r15_link2",
+  "kind": "link",
+  "title": "Link 2 of 3 in the chain of Muwatta 5.15",
+  "source": "Muwatta 5.15",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1746-L1750",
+  "span": {
+   "book": 5,
+   "address": "5.15",
+   "link": 2,
+   "of": 3,
+   "token_start": 8,
+   "token_count": 1,
+   "bare": "الأعرج"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r15_link3",
+  "kind": "link",
+  "title": "Link 3 of 3 in the chain of Muwatta 5.15",
+  "source": "Muwatta 5.15",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1746-L1750",
+  "span": {
+   "book": 5,
+   "address": "5.15",
+   "link": 3,
+   "of": 3,
+   "token_start": 10,
+   "token_count": 2,
+   "bare": "أبي هريرة"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r16_link1",
+  "kind": "link",
+  "title": "Link 1 of 4 in the chain of Muwatta 5.16",
+  "source": "Muwatta 5.16",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1752-L1780",
+  "span": {
+   "book": 5,
+   "address": "5.16",
+   "link": 1,
+   "of": 4,
+   "token_start": 4,
+   "token_count": 6,
+   "bare": "يزيد بن عبد الله بن الهاد"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r16_link2",
+  "kind": "link",
+  "title": "Link 2 of 4 in the chain of Muwatta 5.16",
+  "source": "Muwatta 5.16",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1752-L1780",
+  "span": {
+   "book": 5,
+   "address": "5.16",
+   "link": 2,
+   "of": 4,
+   "token_start": 11,
+   "token_count": 6,
+   "bare": "محمد بن إبراهيم بن الحارث التيمي"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r16_link3",
+  "kind": "link",
+  "title": "Link 3 of 4 in the chain of Muwatta 5.16",
+  "source": "Muwatta 5.16",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1752-L1780",
+  "span": {
+   "book": 5,
+   "address": "5.16",
+   "link": 3,
+   "of": 4,
+   "token_start": 18,
+   "token_count": 7,
+   "bare": "أبي سلمة بن عبد الرحمن بن عوف"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r16_link4",
+  "kind": "link",
+  "title": "Link 4 of 4 in the chain of Muwatta 5.16",
+  "source": "Muwatta 5.16",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1752-L1780",
+  "span": {
+   "book": 5,
+   "address": "5.16",
+   "link": 4,
+   "of": 4,
+   "token_start": 26,
+   "token_count": 2,
+   "bare": "أبي هريرة"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r17_link1",
+  "kind": "link",
+  "title": "Link 1 of 1 in the chain of Muwatta 5.17",
+  "source": "Muwatta 5.17",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1784-L1789",
+  "span": {
+   "book": 5,
+   "address": "5.17",
+   "link": 1,
+   "of": 1,
+   "token_start": 5,
+   "token_count": 3,
+   "bare": "يحيى بن سعيد"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r18_link1",
+  "kind": "link",
+  "title": "Link 1 of 2 in the chain of Muwatta 5.18",
+  "source": "Muwatta 5.18",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1791-L1797",
+  "span": {
+   "book": 5,
+   "address": "5.18",
+   "link": 1,
+   "of": 2,
+   "token_start": 4,
+   "token_count": 9,
+   "bare": "عبد الله بن أبي بكر بن حزم عمن حدثه"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r18_link2",
+  "kind": "link",
+  "title": "Link 2 of 2 in the chain of Muwatta 5.18",
+  "source": "Muwatta 5.18",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1791-L1797",
+  "span": {
+   "book": 5,
+   "address": "5.18",
+   "link": 2,
+   "of": 2,
+   "token_start": 14,
+   "token_count": 2,
+   "bare": "أبي هريرة"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r19_link1",
+  "kind": "link",
+  "title": "Link 1 of 2 in the chain of Muwatta 5.19",
+  "source": "Muwatta 5.19",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1801-L1805",
+  "span": {
+   "book": 5,
+   "address": "5.19",
+   "link": 1,
+   "of": 2,
+   "token_start": 5,
+   "token_count": 4,
+   "bare": "ضمرة بن سعيد المازني"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r19_link2",
+  "kind": "link",
+  "title": "Link 2 of 2 in the chain of Muwatta 5.19",
+  "source": "Muwatta 5.19",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1801-L1805",
+  "span": {
+   "book": 5,
+   "address": "5.19",
+   "link": 2,
+   "of": 2,
+   "token_start": 10,
+   "token_count": 9,
+   "bare": "عبيد الله بن عبد الله بن عتبة بن مسعود"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r20_link1",
+  "kind": "link",
+  "title": "Link 1 of 1 in the chain of Muwatta 5.20",
+  "source": "Muwatta 5.20",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1807-L1810",
+  "span": {
+   "book": 5,
+   "address": "5.20",
+   "link": 1,
+   "of": 1,
+   "token_start": 4,
+   "token_count": 3,
+   "bare": "صفوان بن سليم"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r21_link1",
+  "kind": "link",
+  "title": "Link 1 of 2 in the chain of Muwatta 5.21",
+  "source": "Muwatta 5.21",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1812-L1814",
+  "span": {
+   "book": 5,
+   "address": "5.21",
+   "link": 1,
+   "of": 2,
+   "token_start": 4,
+   "token_count": 3,
+   "bare": "جعفر بن محمد"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ },
+ {
+  "theorem": "Muwatta.Links.B05.r21_link2",
+  "kind": "link",
+  "title": "Link 2 of 2 in the chain of Muwatta 5.21",
+  "source": "Muwatta 5.21",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L1812-L1814",
+  "span": {
+   "book": 5,
+   "address": "5.21",
+   "link": 2,
+   "of": 2,
+   "token_start": 8,
+   "token_count": 1,
+   "bare": "أبيه"
+  },
+  "note": "These words stand at this place in the report, between two occurrences of the word for \"from\" after Malik's name. Who the words name has not been reviewed, and the theorem does not say."
+ }
+]

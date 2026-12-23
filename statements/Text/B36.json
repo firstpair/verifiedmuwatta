@@ -1,0 +1,1502 @@
+[
+ {
+  "theorem": "Muwatta.B36.count",
+  "kind": "text",
+  "title": "Book 36 of the Muwatta has 71 reports and passages",
+  "source": "Muwatta, book 36",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12248-L12965",
+  "note": "Numbered reports and unnumbered passages under a chapter heading are counted together, as the parser divides this witness. Headings are not counted."
+ },
+ {
+  "theorem": "Muwatta.B36.r1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.1",
+  "source": "Muwatta 36.1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12248-L12253",
+  "span": {
+   "book": 36,
+   "address": "36.1",
+   "place": 1,
+   "tokens": 70,
+   "volume": 2,
+   "page": 719,
+   "lines": [
+    12248,
+    12253
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r2_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.2",
+  "source": "Muwatta 36.2",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12255-L12261",
+  "span": {
+   "book": 36,
+   "address": "36.2",
+   "place": 2,
+   "tokens": 72,
+   "volume": 2,
+   "page": 719,
+   "lines": [
+    12255,
+    12261
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r3_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.3",
+  "source": "Muwatta 36.3",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12265-L12269",
+  "span": {
+   "book": 36,
+   "address": "36.3",
+   "place": 3,
+   "tokens": 58,
+   "volume": 2,
+   "page": 720,
+   "lines": [
+    12265,
+    12269
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r4_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.4",
+  "source": "Muwatta 36.4",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12271-L12277",
+  "span": {
+   "book": 36,
+   "address": "36.4",
+   "place": 4,
+   "tokens": 68,
+   "volume": 2,
+   "page": 720,
+   "lines": [
+    12271,
+    12277
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c3u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c3.u1",
+  "source": "Muwatta 36.c3.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12281-L12290",
+  "span": {
+   "book": 36,
+   "address": "36.c3.u1",
+   "place": 5,
+   "tokens": 108,
+   "volume": 2,
+   "page": 721,
+   "lines": [
+    12281,
+    12290
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r5_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.5",
+  "source": "Muwatta 36.5",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12294-L12296",
+  "span": {
+   "book": 36,
+   "address": "36.5",
+   "place": 6,
+   "tokens": 21,
+   "volume": 2,
+   "page": 721,
+   "lines": [
+    12294,
+    12296
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r6_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.6",
+  "source": "Muwatta 36.6",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12298-L12301",
+  "span": {
+   "book": 36,
+   "address": "36.6",
+   "place": 7,
+   "tokens": 31,
+   "volume": 2,
+   "page": 721,
+   "lines": [
+    12298,
+    12301
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r7_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.7",
+  "source": "Muwatta 36.7",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12303-L12358",
+  "span": {
+   "book": 36,
+   "address": "36.7",
+   "place": 8,
+   "tokens": 717,
+   "volume": 2,
+   "page": 721,
+   "lines": [
+    12303,
+    12358
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c5u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c5.u1",
+  "source": "Muwatta 36.c5.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12361-L12366",
+  "span": {
+   "book": 36,
+   "address": "36.c5.u1",
+   "place": 9,
+   "tokens": 74,
+   "volume": 2,
+   "page": 721,
+   "lines": [
+    12361,
+    12366
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r8_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.8",
+  "source": "Muwatta 36.8",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12369-L12378",
+  "span": {
+   "book": 36,
+   "address": "36.8",
+   "place": 10,
+   "tokens": 90,
+   "volume": 2,
+   "page": 725,
+   "lines": [
+    12369,
+    12378
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r9_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.9",
+  "source": "Muwatta 36.9",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12382-L12388",
+  "span": {
+   "book": 36,
+   "address": "36.9",
+   "place": 11,
+   "tokens": 79,
+   "volume": 2,
+   "page": 726,
+   "lines": [
+    12382,
+    12388
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r10_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.10",
+  "source": "Muwatta 36.10",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12392-L12395",
+  "span": {
+   "book": 36,
+   "address": "36.10",
+   "place": 12,
+   "tokens": 41,
+   "volume": 2,
+   "page": 727,
+   "lines": [
+    12392,
+    12395
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r11_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.11",
+  "source": "Muwatta 36.11",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12397-L12402",
+  "span": {
+   "book": 36,
+   "address": "36.11",
+   "place": 13,
+   "tokens": 72,
+   "volume": 2,
+   "page": 727,
+   "lines": [
+    12397,
+    12402
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r12_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.12",
+  "source": "Muwatta 36.12",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12406-L12413",
+  "span": {
+   "book": 36,
+   "address": "36.12",
+   "place": 14,
+   "tokens": 100,
+   "volume": 2,
+   "page": 728,
+   "lines": [
+    12406,
+    12413
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r13_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.13",
+  "source": "Muwatta 36.13",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12417-L12425",
+  "span": {
+   "book": 36,
+   "address": "36.13",
+   "place": 15,
+   "tokens": 85,
+   "volume": 2,
+   "page": 728,
+   "lines": [
+    12417,
+    12425
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c11u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c11.u1",
+  "source": "Muwatta 36.c11.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12428-L12440",
+  "span": {
+   "book": 36,
+   "address": "36.c11.u1",
+   "place": 16,
+   "tokens": 150,
+   "volume": 2,
+   "page": 728,
+   "lines": [
+    12428,
+    12440
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c12u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c12.u1",
+  "source": "Muwatta 36.c12.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12443-L12453",
+  "span": {
+   "book": 36,
+   "address": "36.c12.u1",
+   "place": 17,
+   "tokens": 156,
+   "volume": 2,
+   "page": 729,
+   "lines": [
+    12443,
+    12453
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c13u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c13.u1",
+  "source": "Muwatta 36.c13.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12456-L12463",
+  "span": {
+   "book": 36,
+   "address": "36.c13.u1",
+   "place": 18,
+   "tokens": 107,
+   "volume": 2,
+   "page": 730,
+   "lines": [
+    12456,
+    12463
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c14u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c14.u1",
+  "source": "Muwatta 36.c14.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12465-L12495",
+  "span": {
+   "book": 36,
+   "address": "36.c14.u1",
+   "place": 19,
+   "tokens": 382,
+   "volume": 2,
+   "page": 730,
+   "lines": [
+    12465,
+    12495
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c15u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c15.u1",
+  "source": "Muwatta 36.c15.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12498-L12518",
+  "span": {
+   "book": 36,
+   "address": "36.c15.u1",
+   "place": 20,
+   "tokens": 263,
+   "volume": 2,
+   "page": 732,
+   "lines": [
+    12498,
+    12518
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r14_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.14",
+  "source": "Muwatta 36.14",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12522-L12529",
+  "span": {
+   "book": 36,
+   "address": "36.14",
+   "place": 21,
+   "tokens": 77,
+   "volume": 2,
+   "page": 734,
+   "lines": [
+    12522,
+    12529
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c17u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c17.u1",
+  "source": "Muwatta 36.c17.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12532-L12541",
+  "span": {
+   "book": 36,
+   "address": "36.c17.u1",
+   "place": 22,
+   "tokens": 123,
+   "volume": 2,
+   "page": 734,
+   "lines": [
+    12532,
+    12541
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r15_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.15",
+  "source": "Muwatta 36.15",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12545-L12557",
+  "span": {
+   "book": 36,
+   "address": "36.15",
+   "place": 23,
+   "tokens": 156,
+   "volume": 2,
+   "page": 736,
+   "lines": [
+    12545,
+    12557
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r16_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.16",
+  "source": "Muwatta 36.16",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12559-L12566",
+  "span": {
+   "book": 36,
+   "address": "36.16",
+   "place": 24,
+   "tokens": 84,
+   "volume": 2,
+   "page": 736,
+   "lines": [
+    12559,
+    12566
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r17_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.17",
+  "source": "Muwatta 36.17",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12570-L12574",
+  "span": {
+   "book": 36,
+   "address": "36.17",
+   "place": 25,
+   "tokens": 45,
+   "volume": 2,
+   "page": 737,
+   "lines": [
+    12570,
+    12574
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r18_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.18",
+  "source": "Muwatta 36.18",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12576-L12585",
+  "span": {
+   "book": 36,
+   "address": "36.18",
+   "place": 26,
+   "tokens": 96,
+   "volume": 2,
+   "page": 737,
+   "lines": [
+    12576,
+    12585
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r19_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.19",
+  "source": "Muwatta 36.19",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12589-L12596",
+  "span": {
+   "book": 36,
+   "address": "36.19",
+   "place": 27,
+   "tokens": 85,
+   "volume": 2,
+   "page": 738,
+   "lines": [
+    12589,
+    12596
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r20_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.20",
+  "source": "Muwatta 36.20",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12600-L12610",
+  "span": {
+   "book": 36,
+   "address": "36.20",
+   "place": 28,
+   "tokens": 148,
+   "volume": 2,
+   "page": 739,
+   "lines": [
+    12600,
+    12610
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r21_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.21",
+  "source": "Muwatta 36.21",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12612-L12621",
+  "span": {
+   "book": 36,
+   "address": "36.21",
+   "place": 29,
+   "tokens": 122,
+   "volume": 2,
+   "page": 739,
+   "lines": [
+    12612,
+    12621
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r22_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.22",
+  "source": "Muwatta 36.22",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12623-L12632",
+  "span": {
+   "book": 36,
+   "address": "36.22",
+   "place": 30,
+   "tokens": 99,
+   "volume": 2,
+   "page": 739,
+   "lines": [
+    12623,
+    12632
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r23_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.23",
+  "source": "Muwatta 36.23",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12634-L12638",
+  "span": {
+   "book": 36,
+   "address": "36.23",
+   "place": 31,
+   "tokens": 43,
+   "volume": 2,
+   "page": 739,
+   "lines": [
+    12634,
+    12638
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c22u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c22.u1",
+  "source": "Muwatta 36.c22.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12641-L12660",
+  "span": {
+   "book": 36,
+   "address": "36.c22.u1",
+   "place": 32,
+   "tokens": 242,
+   "volume": 2,
+   "page": 739,
+   "lines": [
+    12641,
+    12660
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r24_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.24",
+  "source": "Muwatta 36.24",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12664-L12668",
+  "span": {
+   "book": 36,
+   "address": "36.24",
+   "place": 33,
+   "tokens": 45,
+   "volume": 2,
+   "page": 742,
+   "lines": [
+    12664,
+    12668
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r25_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.25",
+  "source": "Muwatta 36.25",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12670-L12676",
+  "span": {
+   "book": 36,
+   "address": "36.25",
+   "place": 34,
+   "tokens": 75,
+   "volume": 2,
+   "page": 742,
+   "lines": [
+    12670,
+    12676
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r26_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.26",
+  "source": "Muwatta 36.26",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12680-L12683",
+  "span": {
+   "book": 36,
+   "address": "36.26",
+   "place": 35,
+   "tokens": 43,
+   "volume": 2,
+   "page": 743,
+   "lines": [
+    12680,
+    12683
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r27_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.27",
+  "source": "Muwatta 36.27",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12685-L12687",
+  "span": {
+   "book": 36,
+   "address": "36.27",
+   "place": 36,
+   "tokens": 29,
+   "volume": 2,
+   "page": 743,
+   "lines": [
+    12685,
+    12687
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r28_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.28",
+  "source": "Muwatta 36.28",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12691-L12694",
+  "span": {
+   "book": 36,
+   "address": "36.28",
+   "place": 37,
+   "tokens": 38,
+   "volume": 2,
+   "page": 744,
+   "lines": [
+    12691,
+    12694
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r29_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.29",
+  "source": "Muwatta 36.29",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12696-L12698",
+  "span": {
+   "book": 36,
+   "address": "36.29",
+   "place": 38,
+   "tokens": 25,
+   "volume": 2,
+   "page": 744,
+   "lines": [
+    12696,
+    12698
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r30_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.30",
+  "source": "Muwatta 36.30",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12700-L12703",
+  "span": {
+   "book": 36,
+   "address": "36.30",
+   "place": 39,
+   "tokens": 29,
+   "volume": 2,
+   "page": 744,
+   "lines": [
+    12700,
+    12703
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r31_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.31",
+  "source": "Muwatta 36.31",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12707-L12709",
+  "span": {
+   "book": 36,
+   "address": "36.31",
+   "place": 40,
+   "tokens": 23,
+   "volume": 2,
+   "page": 745,
+   "lines": [
+    12707,
+    12709
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r32_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.32",
+  "source": "Muwatta 36.32",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12711-L12714",
+  "span": {
+   "book": 36,
+   "address": "36.32",
+   "place": 41,
+   "tokens": 40,
+   "volume": 2,
+   "page": 745,
+   "lines": [
+    12711,
+    12714
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r33_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.33",
+  "source": "Muwatta 36.33",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12716-L12724",
+  "span": {
+   "book": 36,
+   "address": "36.33",
+   "place": 42,
+   "tokens": 103,
+   "volume": 2,
+   "page": 745,
+   "lines": [
+    12716,
+    12724
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r34_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.34",
+  "source": "Muwatta 36.34",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12726-L12730",
+  "span": {
+   "book": 36,
+   "address": "36.34",
+   "place": 43,
+   "tokens": 54,
+   "volume": 2,
+   "page": 745,
+   "lines": [
+    12726,
+    12730
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r35_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.35",
+  "source": "Muwatta 36.35",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12734-L12739",
+  "span": {
+   "book": 36,
+   "address": "36.35",
+   "place": 44,
+   "tokens": 43,
+   "volume": 2,
+   "page": 746,
+   "lines": [
+    12734,
+    12739
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r36_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.36",
+  "source": "Muwatta 36.36",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12741-L12746",
+  "span": {
+   "book": 36,
+   "address": "36.36",
+   "place": 45,
+   "tokens": 53,
+   "volume": 2,
+   "page": 746,
+   "lines": [
+    12741,
+    12746
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r37_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.37",
+  "source": "Muwatta 36.37",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12750-L12755",
+  "span": {
+   "book": 36,
+   "address": "36.37",
+   "place": 46,
+   "tokens": 44,
+   "volume": 2,
+   "page": 747,
+   "lines": [
+    12750,
+    12755
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r38_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.38",
+  "source": "Muwatta 36.38",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12757-L12765",
+  "span": {
+   "book": 36,
+   "address": "36.38",
+   "place": 47,
+   "tokens": 102,
+   "volume": 2,
+   "page": 747,
+   "lines": [
+    12757,
+    12765
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c29u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c29.u1",
+  "source": "Muwatta 36.c29.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12768-L12773",
+  "span": {
+   "book": 36,
+   "address": "36.c29.u1",
+   "place": 48,
+   "tokens": 60,
+   "volume": 2,
+   "page": 747,
+   "lines": [
+    12768,
+    12773
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c30u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c30.u1",
+  "source": "Muwatta 36.c30.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12776-L12784",
+  "span": {
+   "book": 36,
+   "address": "36.c30.u1",
+   "place": 49,
+   "tokens": 117,
+   "volume": 2,
+   "page": 748,
+   "lines": [
+    12776,
+    12784
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c31u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c31.u1",
+  "source": "Muwatta 36.c31.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12787-L12792",
+  "span": {
+   "book": 36,
+   "address": "36.c31.u1",
+   "place": 50,
+   "tokens": 73,
+   "volume": 2,
+   "page": 749,
+   "lines": [
+    12787,
+    12792
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c32u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c32.u1",
+  "source": "Muwatta 36.c32.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12794-L12808",
+  "span": {
+   "book": 36,
+   "address": "36.c32.u1",
+   "place": 51,
+   "tokens": 184,
+   "volume": 2,
+   "page": 749,
+   "lines": [
+    12794,
+    12808
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r39_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.39",
+  "source": "Muwatta 36.39",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12812-L12819",
+  "span": {
+   "book": 36,
+   "address": "36.39",
+   "place": 52,
+   "tokens": 70,
+   "volume": 2,
+   "page": 751,
+   "lines": [
+    12812,
+    12819
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r40_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.40",
+  "source": "Muwatta 36.40",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12821-L12829",
+  "span": {
+   "book": 36,
+   "address": "36.40",
+   "place": 53,
+   "tokens": 105,
+   "volume": 2,
+   "page": 751,
+   "lines": [
+    12821,
+    12829
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r41_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.41",
+  "source": "Muwatta 36.41",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12831-L12836",
+  "span": {
+   "book": 36,
+   "address": "36.41",
+   "place": 54,
+   "tokens": 63,
+   "volume": 2,
+   "page": 751,
+   "lines": [
+    12831,
+    12836
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c34u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c34.u1",
+  "source": "Muwatta 36.c34.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12839-L12851",
+  "span": {
+   "book": 36,
+   "address": "36.c34.u1",
+   "place": 55,
+   "tokens": 158,
+   "volume": 2,
+   "page": 751,
+   "lines": [
+    12839,
+    12851
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r42_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.42",
+  "source": "Muwatta 36.42",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12855-L12861",
+  "span": {
+   "book": 36,
+   "address": "36.42",
+   "place": 56,
+   "tokens": 78,
+   "volume": 2,
+   "page": 754,
+   "lines": [
+    12855,
+    12861
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c36u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c36.u1",
+  "source": "Muwatta 36.c36.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12864-L12875",
+  "span": {
+   "book": 36,
+   "address": "36.c36.u1",
+   "place": 57,
+   "tokens": 159,
+   "volume": 2,
+   "page": 754,
+   "lines": [
+    12864,
+    12875
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r43_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.43",
+  "source": "Muwatta 36.43",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12879-L12883",
+  "span": {
+   "book": 36,
+   "address": "36.43",
+   "place": 58,
+   "tokens": 48,
+   "volume": 2,
+   "page": 756,
+   "lines": [
+    12879,
+    12883
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r44_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.44",
+  "source": "Muwatta 36.44",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12885-L12890",
+  "span": {
+   "book": 36,
+   "address": "36.44",
+   "place": 59,
+   "tokens": 61,
+   "volume": 2,
+   "page": 756,
+   "lines": [
+    12885,
+    12890
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r45_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.45",
+  "source": "Muwatta 36.45",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12892-L12895",
+  "span": {
+   "book": 36,
+   "address": "36.45",
+   "place": 60,
+   "tokens": 40,
+   "volume": 2,
+   "page": 756,
+   "lines": [
+    12892,
+    12895
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r46_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.46",
+  "source": "Muwatta 36.46",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12899-L12905",
+  "span": {
+   "book": 36,
+   "address": "36.46",
+   "place": 61,
+   "tokens": 74,
+   "volume": 2,
+   "page": 757,
+   "lines": [
+    12899,
+    12905
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r47_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.47",
+  "source": "Muwatta 36.47",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12907-L12912",
+  "span": {
+   "book": 36,
+   "address": "36.47",
+   "place": 62,
+   "tokens": 51,
+   "volume": 2,
+   "page": 757,
+   "lines": [
+    12907,
+    12912
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r48_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.48",
+  "source": "Muwatta 36.48",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12914-L12918",
+  "span": {
+   "book": 36,
+   "address": "36.48",
+   "place": 63,
+   "tokens": 48,
+   "volume": 2,
+   "page": 757,
+   "lines": [
+    12914,
+    12918
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c39u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c39.u1",
+  "source": "Muwatta 36.c39.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12921-L12925",
+  "span": {
+   "book": 36,
+   "address": "36.c39.u1",
+   "place": 64,
+   "tokens": 64,
+   "volume": 2,
+   "page": 757,
+   "lines": [
+    12921,
+    12925
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.c40u1_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.c40.u1",
+  "source": "Muwatta 36.c40.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12928-L12928",
+  "span": {
+   "book": 36,
+   "address": "36.c40.u1",
+   "place": 65,
+   "tokens": 1,
+   "volume": 2,
+   "page": 758,
+   "lines": [
+    12928,
+    12928
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r49_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.49",
+  "source": "Muwatta 36.49",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12930-L12934",
+  "span": {
+   "book": 36,
+   "address": "36.49",
+   "place": 66,
+   "tokens": 45,
+   "volume": 2,
+   "page": 759,
+   "lines": [
+    12930,
+    12934
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r50_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.50",
+  "source": "Muwatta 36.50",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12936-L12938",
+  "span": {
+   "book": 36,
+   "address": "36.50",
+   "place": 67,
+   "tokens": 25,
+   "volume": 2,
+   "page": 759,
+   "lines": [
+    12936,
+    12938
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r51_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.51",
+  "source": "Muwatta 36.51",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12940-L12943",
+  "span": {
+   "book": 36,
+   "address": "36.51",
+   "place": 68,
+   "tokens": 38,
+   "volume": 2,
+   "page": 759,
+   "lines": [
+    12940,
+    12943
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r52_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.52",
+  "source": "Muwatta 36.52",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12947-L12954",
+  "span": {
+   "book": 36,
+   "address": "36.52",
+   "place": 69,
+   "tokens": 88,
+   "volume": 2,
+   "page": 760,
+   "lines": [
+    12947,
+    12954
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r53_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.53",
+  "source": "Muwatta 36.53",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12956-L12960",
+  "span": {
+   "book": 36,
+   "address": "36.53",
+   "place": 70,
+   "tokens": 44,
+   "volume": 2,
+   "page": 760,
+   "lines": [
+    12956,
+    12960
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ },
+ {
+  "theorem": "Muwatta.B36.r54_text",
+  "kind": "text",
+  "title": "The wording of Muwatta 36.54",
+  "source": "Muwatta 36.54",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0001699-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0001699-ara1.completed#L12962-L12965",
+  "span": {
+   "book": 36,
+   "address": "36.54",
+   "place": 71,
+   "tokens": 39,
+   "volume": 2,
+   "page": 760,
+   "lines": [
+    12962,
+    12965
+   ]
+  },
+  "note": "The report at this place in the book is exactly these tokens, in the order the witness prints them. The witness has no vowel marks."
+ }
+]

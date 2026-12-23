@@ -1,0 +1,115 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Explicit use ≡ᵖ_intro
+from ml.Base.Lemmas use rfl
+from ml.Init.Prelude use List, String
+from ml.VerifiedMuwatta.Chain use Muwatta-Link, words_at
+from ml.VerifiedMuwatta.Text.B25 use Muwatta-B25-r1, Muwatta-B25-r10, Muwatta-B25-r11,
+    Muwatta-B25-r12, Muwatta-B25-r13, Muwatta-B25-r14, Muwatta-B25-r16, Muwatta-B25-r17,
+    Muwatta-B25-r18, Muwatta-B25-r5, Muwatta-B25-r9
+from ml.VerifiedMuwatta.Links.B25 use r5_link2 as r5_link2′, r17_link1 as r17_link1′, r18_link4 as
+    r18_link4′, r5_link1 as r5_link1′, r11_link3 as r11_link3′, r17_link3 as r17_link3′, r11_link1
+    as r11_link1′, r18_link1 as r18_link1′, r1_link1 as r1_link1′, r16_link1 as r16_link1′,
+    r12_link1 as r12_link1′, r10_link2 as r10_link2′, r18_link3 as r18_link3′, r17_link2 as
+    r17_link2′, r18_link2 as r18_link2′, r14_link1 as r14_link1′, r16_link2 as r16_link2′, r9_link1
+    as r9_link1′, r10_link1 as r10_link1′, r11_link2 as r11_link2′, r13_link1 as r13_link1′,
+    r14_link2 as r14_link2′, r14_link3 as r14_link3′, r12_link2 as r12_link2′, r13_link2 as
+    r13_link2′, r16_link3 as r16_link3′, r13_link3 as r13_link3′
+
+pub r5_link2 : Muwatta-Link Muwatta-B25-r5 7 [ "عبد", "الله", "بن",
+       "عمر" ]
+r5_link2 = r5_link2′
+
+pub r17_link1 : Muwatta-Link Muwatta-B25-r17 3 [ "زيد", "بن", "أسلم،" ]
+r17_link1 = r17_link1′
+
+pub r18_link4 : Muwatta-Link Muwatta-B25-r18 20 [ "عائشة" ]
+r18_link4 = r18_link4′
+
+pub r5_link1 : Muwatta-Link Muwatta-B25-r5 5 [ "نافع،" ]
+r5_link1 = r5_link1′
+
+pub r11_link3 : Muwatta-Link Muwatta-B25-r11 13 [ "أبي", "هريرة،",
+       "وزيد", "بن", "ثابت" ]
+r11_link3 = r11_link3′
+
+pub r17_link3 : Muwatta-Link Muwatta-B25-r17 11 [ "عبد", "الله", "بن",
+       "عباس" ]
+r17_link3 = r17_link3′
+
+pub r11_link1 : Muwatta-Link Muwatta-B25-r11 4 [ "أبي", "الزناد،" ]
+r11_link1 = r11_link1′
+
+pub r18_link1 : Muwatta-Link Muwatta-B25-r18 4 [ "يزيد", "بن", "عبد",
+       "الله", "بن", "قسيط،" ]
+r18_link1 = r18_link1′
+
+pub r1_link1 : Muwatta-Link Muwatta-B25-r1 5 [ "نافع،" ]
+r1_link1 = r1_link1′
+
+pub r16_link1 : Muwatta-Link Muwatta-B25-r16 5 [ "ابن", "شهاب،" ]
+r16_link1 = r16_link1′
+
+pub r12_link1 : Muwatta-Link Muwatta-B25-r12 4 [ "أبي", "الزناد،" ]
+r12_link1 = r12_link1′
+
+pub r10_link2 : Muwatta-Link Muwatta-B25-r10 8 [ "سعد", "الجاري،" ]
+r10_link2 = r10_link2′
+
+pub r18_link3 : Muwatta-Link Muwatta-B25-r18 18 [ "أمه،" ]
+r18_link3 = r18_link3′
+
+pub r17_link2 : Muwatta-Link Muwatta-B25-r17 7 [ "ابن", "وعلة",
+       "المصري،" ]
+r17_link2 = r17_link2′
+
+pub r18_link2 : Muwatta-Link Muwatta-B25-r18 11 [ "محمد", "بن", "عبد",
+       "الرحمن", "بن",
+       "ثوبان،" ]
+r18_link2 = r18_link2′
+
+pub r14_link1 : Muwatta-Link Muwatta-B25-r14 4 [ "إسماعيل", "بن",
+       "أبي", "حكيم،" ]
+r14_link1 = r14_link1′
+
+pub r16_link2 : Muwatta-Link Muwatta-B25-r16 8 [ "عبيد", "الله", "بن",
+       "عبد", "الله", "بن",
+       "عتبة", "بن",
+       "مسعود،" ]
+r16_link2 = r16_link2′
+
+pub r9_link1 : Muwatta-Link Muwatta-B25-r9 5 [ "نافع،" ]
+r9_link1 = r9_link1′
+
+pub r10_link1 : Muwatta-Link Muwatta-B25-r10 4 [ "زيد", "بن", "أسلم،" ]
+r10_link1 = r10_link1′
+
+pub r11_link2 : Muwatta-Link Muwatta-B25-r11 7 [ "أبي", "سلمة", "بن",
+       "عبد", "الرحمن،" ]
+r11_link2 = r11_link2′
+
+pub r13_link1 : Muwatta-Link Muwatta-B25-r13 5 [ "ابن", "شهاب،" ]
+r13_link1 = r13_link1′
+
+pub r14_link2 : Muwatta-Link Muwatta-B25-r14 9 [ "عبيدة", "بن",
+       "سفيان",
+       "الحضرمي،" ]
+r14_link2 = r14_link2′
+
+pub r14_link3 : Muwatta-Link Muwatta-B25-r14 14 [ "أبي", "هريرة" ]
+r14_link3 = r14_link3′
+
+pub r12_link2 : Muwatta-Link Muwatta-B25-r12 7 [ "أبي", "سلمة", "بن",
+       "عبد", "الرحمن،" ]
+r12_link2 = r12_link2′
+
+pub r13_link2 : Muwatta-Link Muwatta-B25-r13 8 [ "أبي", "إدريس",
+       "الخولاني،" ]
+r13_link2 = r13_link2′
+
+pub r16_link3 : Muwatta-Link Muwatta-B25-r16 18 [ "عبد", "الله", "بن",
+       "عباس" ]
+r16_link3 = r16_link3′
+
+pub r13_link3 : Muwatta-Link Muwatta-B25-r13 12 [ "أبي", "ثعلبة",
+       "الخشني" ]
+r13_link3 = r13_link3′
