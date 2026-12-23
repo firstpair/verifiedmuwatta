@@ -1,0 +1,623 @@
+[
+ {
+  "theorem": "Muwatta.Azami.K41.count",
+  "kind": "text",
+  "title": "Book 41 of al-A'zami's edition has 22 units",
+  "source": "Muwatta, al-A'zami, book 41",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27004-L27174",
+  "note": "Units are the numbered pieces of text of the edition, and unnumbered text under a heading, as the parser divides this witness. Headings take numbers in the edition and are not counted here."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.h3273u1_text",
+  "kind": "text",
+  "title": "The wording of unit 3273.u1 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3273.u1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27004-L27005",
+  "span": {
+   "book": 41,
+   "address": "3273.u1",
+   "place": 1,
+   "tokens": 12,
+   "hadith": null,
+   "under": 3273,
+   "page": 1289,
+   "lines": [
+    27004,
+    27005
+   ],
+   "marks_left_out": 0,
+   "beirut": [],
+   "words": 12,
+   "words_shared_with_beirut": 0
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3275_text",
+  "kind": "text",
+  "title": "The wording of unit 3275 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3275",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27009-L27031",
+  "span": {
+   "book": 41,
+   "address": "3275",
+   "place": 2,
+   "tokens": 192,
+   "hadith": 655,
+   "under": 3274,
+   "page": 1289,
+   "lines": [
+    27009,
+    27031
+   ],
+   "marks_left_out": 11,
+   "beirut": [
+    "44.1"
+   ],
+   "words": 188,
+   "words_shared_with_beirut": 186
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3276_text",
+  "kind": "text",
+  "title": "The wording of unit 3276 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3276",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27032-L27046",
+  "span": {
+   "book": 41,
+   "address": "3276",
+   "place": 3,
+   "tokens": 130,
+   "hadith": 656,
+   "under": 3274,
+   "page": 1292,
+   "lines": [
+    27032,
+    27046
+   ],
+   "marks_left_out": 5,
+   "beirut": [
+    "44.2"
+   ],
+   "words": 129,
+   "words_shared_with_beirut": 125
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3277_text",
+  "kind": "text",
+  "title": "The wording of unit 3277 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3277",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27047-L27059",
+  "span": {
+   "book": 41,
+   "address": "3277",
+   "place": 4,
+   "tokens": 116,
+   "hadith": null,
+   "under": 3274,
+   "page": 1293,
+   "lines": [
+    27047,
+    27059
+   ],
+   "marks_left_out": 4,
+   "beirut": [
+    "44.2"
+   ],
+   "words": 115,
+   "words_shared_with_beirut": 114
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3278_text",
+  "kind": "text",
+  "title": "The wording of unit 3278 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3278",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27060-L27067",
+  "span": {
+   "book": 41,
+   "address": "3278",
+   "place": 5,
+   "tokens": 67,
+   "hadith": null,
+   "under": 3274,
+   "page": 1294,
+   "lines": [
+    27060,
+    27067
+   ],
+   "marks_left_out": 3,
+   "beirut": [
+    "44.2"
+   ],
+   "words": 66,
+   "words_shared_with_beirut": 64
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3279_text",
+  "kind": "text",
+  "title": "The wording of unit 3279 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3279",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27068-L27076",
+  "span": {
+   "book": 41,
+   "address": "3279",
+   "place": 6,
+   "tokens": 91,
+   "hadith": null,
+   "under": 3274,
+   "page": 1295,
+   "lines": [
+    27068,
+    27076
+   ],
+   "marks_left_out": 5,
+   "beirut": [
+    "44.2"
+   ],
+   "words": 89,
+   "words_shared_with_beirut": 85
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3280_text",
+  "kind": "text",
+  "title": "The wording of unit 3280 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3280",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27077-L27086",
+  "span": {
+   "book": 41,
+   "address": "3280",
+   "place": 7,
+   "tokens": 83,
+   "hadith": null,
+   "under": 3274,
+   "page": 1295,
+   "lines": [
+    27077,
+    27086
+   ],
+   "marks_left_out": 3,
+   "beirut": [
+    "44.2"
+   ],
+   "words": 83,
+   "words_shared_with_beirut": 82
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3281_text",
+  "kind": "text",
+  "title": "The wording of unit 3281 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3281",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27088-L27093",
+  "span": {
+   "book": 41,
+   "address": "3281",
+   "place": 8,
+   "tokens": 51,
+   "hadith": null,
+   "under": 3274,
+   "page": 1296,
+   "lines": [
+    27088,
+    27093
+   ],
+   "marks_left_out": 4,
+   "beirut": [
+    "44.2"
+   ],
+   "words": 51,
+   "words_shared_with_beirut": 48
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3282_text",
+  "kind": "text",
+  "title": "The wording of unit 3282 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3282",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27094-L27096",
+  "span": {
+   "book": 41,
+   "address": "3282",
+   "place": 9,
+   "tokens": 15,
+   "hadith": null,
+   "under": 3274,
+   "page": 1296,
+   "lines": [
+    27094,
+    27096
+   ],
+   "marks_left_out": 0,
+   "beirut": [
+    "44.2"
+   ],
+   "words": 15,
+   "words_shared_with_beirut": 15
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3284_text",
+  "kind": "text",
+  "title": "The wording of unit 3284 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3284",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27099-L27102",
+  "span": {
+   "book": 41,
+   "address": "3284",
+   "place": 10,
+   "tokens": 35,
+   "hadith": null,
+   "under": 3283,
+   "page": 1296,
+   "lines": [
+    27099,
+    27102
+   ],
+   "marks_left_out": 0,
+   "beirut": [
+    "44.c2.u1"
+   ],
+   "words": 35,
+   "words_shared_with_beirut": 35
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3285_text",
+  "kind": "text",
+  "title": "The wording of unit 3285 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3285",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27103-L27105",
+  "span": {
+   "book": 41,
+   "address": "3285",
+   "place": 11,
+   "tokens": 21,
+   "hadith": null,
+   "under": 3283,
+   "page": 1296,
+   "lines": [
+    27103,
+    27105
+   ],
+   "marks_left_out": 1,
+   "beirut": [
+    "44.c2.u1"
+   ],
+   "words": 21,
+   "words_shared_with_beirut": 21
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3286_text",
+  "kind": "text",
+  "title": "The wording of unit 3286 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3286",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27107-L27109",
+  "span": {
+   "book": 41,
+   "address": "3286",
+   "place": 12,
+   "tokens": 22,
+   "hadith": null,
+   "under": 3283,
+   "page": 1296,
+   "lines": [
+    27107,
+    27109
+   ],
+   "marks_left_out": 1,
+   "beirut": [
+    "44.c2.u1"
+   ],
+   "words": 22,
+   "words_shared_with_beirut": 21
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3287_text",
+  "kind": "text",
+  "title": "The wording of unit 3287 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3287",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27110-L27113",
+  "span": {
+   "book": 41,
+   "address": "3287",
+   "place": 13,
+   "tokens": 37,
+   "hadith": null,
+   "under": 3283,
+   "page": 1296,
+   "lines": [
+    27110,
+    27113
+   ],
+   "marks_left_out": 2,
+   "beirut": [
+    "44.c2.u1"
+   ],
+   "words": 37,
+   "words_shared_with_beirut": 36
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3288_text",
+  "kind": "text",
+  "title": "The wording of unit 3288 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3288",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27115-L27119",
+  "span": {
+   "book": 41,
+   "address": "3288",
+   "place": 14,
+   "tokens": 26,
+   "hadith": null,
+   "under": 3283,
+   "page": 1296,
+   "lines": [
+    27115,
+    27119
+   ],
+   "marks_left_out": 1,
+   "beirut": [
+    "44.c2.u1"
+   ],
+   "words": 26,
+   "words_shared_with_beirut": 25
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3289_text",
+  "kind": "text",
+  "title": "The wording of unit 3289 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3289",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27120-L27124",
+  "span": {
+   "book": 41,
+   "address": "3289",
+   "place": 15,
+   "tokens": 41,
+   "hadith": null,
+   "under": 3283,
+   "page": 1298,
+   "lines": [
+    27120,
+    27124
+   ],
+   "marks_left_out": 1,
+   "beirut": [
+    "44.c2.u1"
+   ],
+   "words": 41,
+   "words_shared_with_beirut": 39
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3291_text",
+  "kind": "text",
+  "title": "The wording of unit 3291 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3291",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27127-L27133",
+  "span": {
+   "book": 41,
+   "address": "3291",
+   "place": 16,
+   "tokens": 45,
+   "hadith": null,
+   "under": 3290,
+   "page": 1298,
+   "lines": [
+    27127,
+    27133
+   ],
+   "marks_left_out": 5,
+   "beirut": [
+    "44.c3.u1"
+   ],
+   "words": 43,
+   "words_shared_with_beirut": 43
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3292_text",
+  "kind": "text",
+  "title": "The wording of unit 3292 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3292",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27134-L27137",
+  "span": {
+   "book": 41,
+   "address": "3292",
+   "place": 17,
+   "tokens": 38,
+   "hadith": null,
+   "under": 3290,
+   "page": 1299,
+   "lines": [
+    27134,
+    27137
+   ],
+   "marks_left_out": 2,
+   "beirut": [
+    "44.c3.u1"
+   ],
+   "words": 36,
+   "words_shared_with_beirut": 35
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3294_text",
+  "kind": "text",
+  "title": "The wording of unit 3294 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3294",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27140-L27143",
+  "span": {
+   "book": 41,
+   "address": "3294",
+   "place": 18,
+   "tokens": 39,
+   "hadith": null,
+   "under": 3293,
+   "page": 1299,
+   "lines": [
+    27140,
+    27143
+   ],
+   "marks_left_out": 1,
+   "beirut": [
+    "44.c4.u1"
+   ],
+   "words": 39,
+   "words_shared_with_beirut": 37
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3295_text",
+  "kind": "text",
+  "title": "The wording of unit 3295 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3295",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27145-L27160",
+  "span": {
+   "book": 41,
+   "address": "3295",
+   "place": 19,
+   "tokens": 148,
+   "hadith": null,
+   "under": 3293,
+   "page": 1299,
+   "lines": [
+    27145,
+    27160
+   ],
+   "marks_left_out": 7,
+   "beirut": [
+    "44.c4.u1"
+   ],
+   "words": 145,
+   "words_shared_with_beirut": 138
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3297_text",
+  "kind": "text",
+  "title": "The wording of unit 3297 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3297",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27163-L27167",
+  "span": {
+   "book": 41,
+   "address": "3297",
+   "place": 20,
+   "tokens": 45,
+   "hadith": null,
+   "under": 3296,
+   "page": 1301,
+   "lines": [
+    27163,
+    27167
+   ],
+   "marks_left_out": 1,
+   "beirut": [
+    "44.c5.u1"
+   ],
+   "words": 45,
+   "words_shared_with_beirut": 44
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3298_text",
+  "kind": "text",
+  "title": "The wording of unit 3298 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3298",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27168-L27172",
+  "span": {
+   "book": 41,
+   "address": "3298",
+   "place": 21,
+   "tokens": 38,
+   "hadith": null,
+   "under": 3296,
+   "page": 1301,
+   "lines": [
+    27168,
+    27172
+   ],
+   "marks_left_out": 0,
+   "beirut": [
+    "44.c5.u1"
+   ],
+   "words": 38,
+   "words_shared_with_beirut": 38
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ },
+ {
+  "theorem": "Muwatta.Azami.K41.u3299_text",
+  "kind": "text",
+  "title": "The wording of unit 3299 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 3299",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L27173-L27174",
+  "span": {
+   "book": 41,
+   "address": "3299",
+   "place": 22,
+   "tokens": 6,
+   "hadith": null,
+   "under": 3296,
+   "page": 1301,
+   "lines": [
+    27173,
+    27174
+   ],
+   "marks_left_out": 4,
+   "beirut": [],
+   "words": 6,
+   "words_shared_with_beirut": 0
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ }
+]

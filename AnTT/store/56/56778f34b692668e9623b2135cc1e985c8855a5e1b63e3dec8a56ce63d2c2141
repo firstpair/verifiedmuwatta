@@ -1,0 +1,23 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedMuwatta.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub u3670 : List String
+u3670 =
+  [ "مالك؛", "أنه", "بلغه", "أن", "لقمان", "الحكيم", "أوصى", "ابنه،", "فقال:", "يا", "بني", "جالس",
+  "العلماء،", "وزاحمهم", "بركبتيك.", "فإن", "الله", "يحيي", "القلوب", "بنور", "الحكمة.", "كما",
+  "يحيي", "الأرض", "الميتة", "بوابل", "السماء." ]
+
+abbrev pub units : List (List String)
+units = [ u3670 ]
+
+pub Muwatta-Azami-K56-count : length units ≡ 1
+Muwatta-Azami-K56-count = rfl
+
+pub u3670_text :
+  get? units 0 ≡ some [ "مالك؛", "أنه", "بلغه", "أن", "لقمان", "الحكيم", "أوصى", "ابنه،", "فقال:",
+    "يا", "بني", "جالس", "العلماء،", "وزاحمهم", "بركبتيك.", "فإن", "الله", "يحيي", "القلوب", "بنور",
+    "الحكمة.", "كما", "يحيي", "الأرض", "الميتة", "بوابل", "السماء." ]
+u3670_text = rfl

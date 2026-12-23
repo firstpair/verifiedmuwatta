@@ -1,0 +1,42 @@
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+
+abbrev pub u3647 : List {0} String
+u3647 =
+  [ "مالك", "عن", "أبي", "الزناد،", "عن", "الأعرج،", "عن", "أبي", "هريرة؛", "أن", "رسول", "الله",
+       "صلى", "الله", "عليه", "وسلم", "قال:", "«نار", "بني", "آدم،", "التي", "يوقدون،", "جزء",
+       "من", "سبعين", "جزأ", "من", "نار", "جهنم».", "فقالوا:", "يا", "رسول", "الله!", "إن",
+       "كانت", "لكافية.", "قال:", "«إنها", "فضلت", "عليها", "بتسعة", "وستين", "جزأ»." ]
+
+abbrev pub u3648 : List {0} String
+u3648 =
+  [ "مالك،", "عن", "عمه", "أبي", "سهيل", "بن", "مالك،", "عن", "أبيه،", "عن", "أبي", "هريرة؛",
+       "أنه", "قال:", "أترونها", "حمراء", "كناركم", "هذه؟", "لهي", "أسود", "من", "القار.",
+       "والقار", "الزفت", "." ]
+
+abbrev pub units : List {0} (List {0} String)
+units = List-cons-con u3647 (List-cons-con u3648 List-nil-con)
+
+pub u3648_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 1) (Option-some-con [ "مالك،", "عن", "عمه", "أبي", "سهيل", "بن", "مالك،", "عن", "أبيه،", "عن", "أبي", "هريرة؛",
+       "أنه", "قال:", "أترونها", "حمراء", "كناركم", "هذه؟", "لهي", "أسود", "من", "القار.",
+       "والقار", "الزفت", "." ])
+u3648_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 1}
+
+pub u3647_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "مالك", "عن", "أبي", "الزناد،", "عن", "الأعرج،", "عن", "أبي", "هريرة؛", "أن", "رسول", "الله",
+       "صلى", "الله", "عليه", "وسلم", "قال:", "«نار", "بني", "آدم،", "التي", "يوقدون،", "جزء",
+       "من", "سبعين", "جزأ", "من", "نار", "جهنم».", "فقالوا:", "يا", "رسول", "الله!", "إن",
+       "كانت", "لكافية.", "قال:", "«إنها", "فضلت", "عليها", "بتسعة", "وستين", "جزأ»." ])
+u3647_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 0}
+
+pub Muwatta-Azami-K54-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 2
+Muwatta-Azami-K54-count = rfl {0} {α = ℕ} {a = List-length {0} {α = List {0} String} units}

@@ -1,0 +1,28 @@
+{
+ "book": 1,
+ "number": null,
+ "title": "",
+ "units": [
+  {
+   "address": "1",
+   "number": 1,
+   "hadith": null,
+   "under": null,
+   "page": null,
+   "start_line": 10184,
+   "end_line": 10186,
+   "tokens": 13,
+   "paragraphs": [
+    "بسم الله الرحمن الرحيم",
+    "صلى الله على نبينا محمد وعلى آله، وسلم تسليما."
+   ],
+   "marks": [
+    {
+     "kind": "folio",
+     "mark": "[ف: 2]",
+     "before_token": 0
+    }
+   ]
+  }
+ ]
+}

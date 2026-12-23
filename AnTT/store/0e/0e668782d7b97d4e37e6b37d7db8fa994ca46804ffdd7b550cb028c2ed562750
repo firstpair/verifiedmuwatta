@@ -1,0 +1,22 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedMuwatta.Azami.K01 use Muwatta-Azami-K01-u1, units, Muwatta-Azami-K01-count as
+    Muwatta-Azami-K01-count′, u1_text as u1_text′
+
+pub Muwatta-Azami-K01-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 1
+Muwatta-Azami-K01-count = Muwatta-Azami-K01-count′
+
+pub u1_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "بسم", "الله",
+       "الرحمن",
+       "الرحيم", "صلى",
+       "الله", "على",
+       "نبينا", "محمد",
+       "وعلى", "آله،",
+       "وسلم", "تسليما." ])
+u1_text = u1_text′

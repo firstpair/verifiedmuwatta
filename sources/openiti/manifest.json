@@ -9,7 +9,8 @@
  "revision": "2ed08acc15faa3f8211023528b4d9732b4483db3",
  "not_checked": [
   "Whether these files at the pinned Git revision are byte-identical to those inside the Zenodo release archive (5.9 GB, not downloaded).",
-  "The transcription against the page scans."
+  "The transcription against the page scans.",
+  "The differences scripts/align.py lists between the two printings. A program found them and no one has read them."
  ],
  "witnesses": [
   {
@@ -32,7 +33,7 @@
    "transmission": "Yahya ibn Yahya al-Laythi",
    "printed_edition": "http://www.worldcat.org/oclc/1006303916",
    "scan": "https://archive.org/details/Muata3Zayid/mode/1up",
-   "note": "Marked by OpenITI as its primary version. Eight volumes with editorial footnote marks in the text and no page numbers. Kept for comparison.",
+   "note": "Second witness. Al-A'zami's edition from manuscripts, marked by OpenITI as its primary version. Parsed by scripts/parse_azami.py and aligned with the working witness by scripts/align.py. The file carries the edition's footnote calls and manuscript folio marks but not the footnotes, and its page marks do not name a volume.",
    "file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed",
    "sha256": "1304b951c657f5f69b66051fd9d60be0faafed9d47a9c49da650c7ae629ca34b",
    "metadata_file": "sources/openiti/muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.yml",

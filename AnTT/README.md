@@ -1,6 +1,6 @@
 # AnTT proofs for Verified Muwatta
 
-All 4,894 registered theorems passed both AnTT kernels in 122 batches, one batch per Lean module. [theorems.json](theorems.json) maps each Lean name to its batch, AnTT file and line. [summary.json](summary.json) has the totals. [replay.jsonl](replay.jsonl) is a clean run made with `AnTT/replay.py --all` from the files published here: 122 of 122 batches passed.
+All 7,900 registered theorems passed both AnTT kernels in 180 batches, one batch per Lean module. [theorems.json](theorems.json) maps each Lean name to its batch, AnTT file and line. [summary.json](summary.json) has the totals. [replay.jsonl](replay.jsonl) is a clean run made with `AnTT/replay.py --all` from the files published here: 180 of 180 batches passed.
 
 ## Reading the AnTT
 
@@ -13,7 +13,7 @@ pub r65_text :
 r65_text = rfl
 ```
 
-`get?` is Lean's `units[64]?`, counted from zero, so this is the report at place 65 of book 9. A chain link reads:
+`get?` is Lean's `units[64]?`, counted from zero, so this is the report at place 65 of book 9. A unit of al-A'zami's edition reads the same way, in `reading/src/VerifiedMuwatta/Azami/K04.antt.in` of batch `Azami.K04`. A chain link reads:
 
 ```
 pub r73_link2 : Muwatta-Link Muwatta-B09-r73 8 [ "أبيه" ]
@@ -24,7 +24,7 @@ r73_link2 =
 
 The translator does not write statements that way. It spells out every universe level, every implicit argument and the code it gives each type, and names shared subterms `s1`, `s2` and so on. AnTT can infer nearly all of that. `AnTT/readable.py` leaves it out, puts the `sN` bindings back in place, writes `≡` between its sides and lists in brackets, and gives a few library names the short names Lean shows (`some`, `get?`, `length`, `take`, `drop`). [Notation.antt](Notation.antt) holds the few abbreviations this needs. The method is the one worked out for Verified Quran and described in its `ANTT-READABILITY.md`.
 
-The rewriting is not trusted. Beside each module there is a companion under `Translated/` with the translator's statements, byte for byte, each proved by the short theorem of the same name. Both kernels check the companion too, so a short statement that said something else would be refused. `python3 AnTT/audit.py` confirms that every companion statement is the one in [translated](translated), and that the strings of every report decode to the witness's tokens.
+The rewriting is not trusted. Beside each module there is a companion under `Translated/` with the translator's statements, byte for byte, each proved by the short theorem of the same name. Both kernels check the companion too, so a short statement that said something else would be refused. `python3 AnTT/audit.py` confirms that every companion statement is the one in [translated](translated), and that the strings of every report, and of every unit of al-A'zami's edition, decode to the witness's tokens.
 
 Three files matter for a module in a batch.
 

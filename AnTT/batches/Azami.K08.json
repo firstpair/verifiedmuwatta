@@ -1,0 +1,217 @@
+{
+ "label": "Azami.K08",
+ "modules": [
+  "VerifiedMuwatta.Azami.K08"
+ ],
+ "targets": [
+  "Muwatta.Azami.K08.count",
+  "Muwatta.Azami.K08.u646_text",
+  "Muwatta.Azami.K08.u647_text",
+  "Muwatta.Azami.K08.u649_text",
+  "Muwatta.Azami.K08.u650_text",
+  "Muwatta.Azami.K08.u651_text",
+  "Muwatta.Azami.K08.u653_text",
+  "Muwatta.Azami.K08.u654_text",
+  "Muwatta.Azami.K08.u655_text"
+ ],
+ "sources": {
+  "VerifiedMuwatta/Azami/K08.lean": "73fd3b88dba50e0f14a6fc5d5c47e0c546df4ea4a840062655fe46175307bbfa"
+ },
+ "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+ "tools": {
+  "antt": "61008ed2c260628a2a73fdce1643d9cdcaeb02d94f9e0acd66c128da80c577f8",
+  "antt-core": "388fc89b22a125f72d275cb5bb737d1a2d8ff206ea02c2fe69ac8119aa8a3be7",
+  "lean-to-antt": "4c67ff130b4a2bb061be8011d046f460e32e463fbafc94175593e7642bbab001",
+  "lean-dump": "929c66aa54412536544258750c0c8330d0122f1a6aaf49c6efc5ebcd65c6b87a",
+  "overrides.dump": "4f5be2cda73d4d05290e71de9851d7da61cc2fe26fd100baf6d910046aff78fa",
+  "readable.py": "2a4fc779aad64b3b8807f4f99db667d191ff56c9663fc2f7525e28cdf5ab2798",
+  "Notation.antt": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed"
+ },
+ "extensions": [
+  "nat",
+  "char",
+  "string"
+ ],
+ "allowed_axioms": [
+  "Prim.Axiom.ac",
+  "Prim.Axiom.lem",
+  "ml.Base.Choice.eps"
+ ],
+ "items": 4784,
+ "parallel": true,
+ "kernels": {
+  "new": {
+   "items": 4784,
+   "exit": 0,
+   "threads": 1
+  },
+  "proved": {
+   "items": 4784,
+   "exit": 0,
+   "threads": 1
+  }
+ },
+ "verdict": "PASSED: 9 of 9 targets; each kernel checked 4784 items.",
+ "translated": {
+  "manifest": "translated/Azami.K08.json",
+  "items": 4747,
+  "archive_sha256": "06566aae06321abda805be73ae24514ed917069afd28e2a9ae734d20c8e891b9"
+ },
+ "elaborations_tried": 1,
+ "files": {
+  "antt-project.json": "a536eb900ee0c7156b53a9d275d43f939f1f9d5e7d7c583596cd8735ccef4e41",
+  "reading/src/VerifiedMuwatta.antt.in": "901446212233714bd2785107bc9f37fe9cf8e3a50d8bc52cbadc7182ffdcf776",
+  "reading/src/VerifiedMuwatta/Azami.antt.in": "d3483816e55217768270b2bb83e09a5d2bab8c291a6f666932bb3460c3dd4fb8",
+  "reading/src/VerifiedMuwatta/Azami/K08.antt.in": "d6f2b30ced7861a6c348d63625f6585d7452d22d006c8fd929777362526f5bce",
+  "reading/src/VerifiedMuwatta/Notation.antt.in": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed",
+  "reading/src/VerifiedMuwatta/Translated.antt.in": "7bcce013189e7cbcf905be0b38629bceef7a058e4c84f8d9496eec199ceb7aa2",
+  "reading/src/VerifiedMuwatta/Translated/Azami.antt.in": "d3483816e55217768270b2bb83e09a5d2bab8c291a6f666932bb3460c3dd4fb8",
+  "reading/src/VerifiedMuwatta/Translated/Azami/K08.antt.in": "924a7bf6856d2d88400dc18eba6ac1e3a91b8713baf497399ec35bcb477e8dd5",
+  "src/Base.antt": "f7da1911e6076fd9dde31176e915eda9ccd31f634ac12325c2c650f085852c42",
+  "src/Base/Cases.antt": "7a669432e8e430db17617bed12417590e2e99f5e0c7d55bcebc36e8a0e4c31ed",
+  "src/Base/Choice.antt": "d1d18435a7db7dd2095db71e1bd8788d763a52e225454085b86bf359cff4beed",
+  "src/Base/Classes.antt": "5d5d802cba8960b163ac057ce73af456c6d40e246d86ded4d21d4c1a95c95412",
+  "src/Base/Codes.antt": "e2301f2098501a3bc06c0af4f17bc667fa9c61e7018611e904c51856ad3f1157",
+  "src/Base/Data.antt": "1dcd8e043ab03c4af2bf97412f9aed201ae3f6eebe6b225706f368dede49d5bb",
+  "src/Base/Explicit.antt": "19fa99a227e292d23cd7e82374e02363a2a305760c9719f2f6c37d999162edc9",
+  "src/Base/HEq.antt": "8aabbf74409e680e5b2353a46ee2cc57e0ddc6973425aa952ae6cdac20da278d",
+  "src/Base/Inductive.antt": "830befddcb71e4e03bfd488a2eb6acc37df0afc08c62738689f86536868456c5",
+  "src/Base/Int.antt": "2bc69215908bdef95330adc9fd97b3bb4e69f097a6c5ccc671ef40100bf54666",
+  "src/Base/Iter.antt": "9912471a91ba0aaeda5bf7f9f7050db5ac8fb6419123c8417eeacd99f3c8ed4a",
+  "src/Base/Lemmas.antt": "ddeb5e01111974786c47ca2458fd578d6ed8e4d67ec45263803d254b83602790",
+  "src/Base/Logic.antt": "160b4f2224a38205708a0855f1d41eff3bbc419c9bab9503f35f5e7bf849562f",
+  "src/Base/Nat.antt": "ba1fd89175c7ed959665838cad98f45f1c635dd95c1c16e9c106d10927d72d1d",
+  "src/Base/NatLaws.antt": "82728ef94c342c54ab0f06bb4db4dc360b7cfafeea22c3b974520a58575517ee",
+  "src/Base/Notation.antt": "550b783ecae9b94dee7127795c722eb9e1a8c5a4eb6ee52aca9d22629f4bb7ce",
+  "src/Base/Pair.antt": "29eb916eddfadcab61128404ee0b6ed95abb22370126a209f015b81c988f73ed",
+  "src/Base/Paths.antt": "881134635d4e9119febdc707ed1fa6267a5070ec1e26e2921b49f34b1059d4e1",
+  "src/Base/Primitives.antt": "b264b87953e30d3fca80a0787734ceb403798e5d7d918edd8b970e218f620e93",
+  "src/Base/Prop.antt": "a0be8e981065c9515e1f5dd9a77e14cbae9f42f25cb99dd27ad854d859700e10",
+  "src/Base/Quot.antt": "1d278c720fd571e103b5ba0a4ce33f880ed180aee7845636b9ccac6a4280777b",
+  "src/Base/Short.antt": "3018f1a1ef1c839c80fed15c667967ed3397f86e001bee6b2bb17b4d06ffcfb5",
+  "src/Base/Tests.antt": "fc94a977368d7f42a19546bfe8e639dfe1953811c3794de107f55c66e6c5d0c2",
+  "src/Init.antt": "b384742b659090b50808efe20d54983936dd3e573c3136e690d826c7cbd6e9ac",
+  "src/Init/Core.antt": "c5b99b5d42cf0dc66b7940d4e707193493db385c76aa3611d828e5ca87654b81",
+  "src/Init/Data.antt": "a992a7d881662b24b4eddbfb08a46b19dd7932053fe698c3517590e2e531bb09",
+  "src/Init/Data/Nat.antt": "e339e062ede6f9d07b8a5ed347dd6dbac484ac2377a207c92cc517c16097709b",
+  "src/Init/Data/Nat/Basic.antt": "e2000b266e91f7cc8e3c2f5ca2eb937ce11db4fadbfcd2fdda4fb5448930f9a8",
+  "src/Init/Data/Nat/Bitwise.antt": "80124e396e677dcfeca8abd3e42df93adb48e1c7fe87af42066075f2e88420d2",
+  "src/Init/Data/Nat/Bitwise/Basic.antt": "529a51d7782e64acdf5bc69fe9720d1d81d8a0c7d51100462560424d8ea007f3",
+  "src/Init/Data/Nat/Div.antt": "80124e396e677dcfeca8abd3e42df93adb48e1c7fe87af42066075f2e88420d2",
+  "src/Init/Data/Nat/Div/Basic.antt": "9bd620e0f3d868c1d666c1a88efac2142a674ff33e97579d9d91066469a2108f",
+  "src/Init/GetElem.antt": "de6b7d1f379b67a3a30743615df41d16e47705b37819d2a7188090f188868571",
+  "src/Init/Prelude.antt": "325fd802589de833af813165d9b958a011f2ff3440f309bd507ae7e1b9b8fde9",
+  "src/Init/SimpLemmas.antt": "fb45c53120e2f6cd5d3465fac7d7ec6e25d540a52ae0dd841a9c69d5a991783d",
+  "src/Init/WF.antt": "bec476ec2a7072b18c5fe2c414c217aa9b9707dbb2142bc34f2ce14a464f2cf0",
+  "src/LeanText.antt": "21f8654f3a38b49174d1ee2b2a72109493b4458ed6efce8a77431aff05647645",
+  "src/Lib.antt": "66cdffc0cf2f510204689cdc310a88fa28671b80235c5624bec1e4d75c05d314",
+  "src/VerifiedMuwatta.antt": "901446212233714bd2785107bc9f37fe9cf8e3a50d8bc52cbadc7182ffdcf776",
+  "src/VerifiedMuwatta/Azami.antt": "d3483816e55217768270b2bb83e09a5d2bab8c291a6f666932bb3460c3dd4fb8",
+  "src/VerifiedMuwatta/Azami/K08.antt": "9afbddd49e10072b7f8f1d48ffa7731e80a46c67232630f3c068d51496b1ed06",
+  "src/VerifiedMuwatta/Notation.antt": "fef331dedb6888d8de49e9273605247e714fd527e3572ad2d1420f1f56779aed",
+  "src/VerifiedMuwatta/Translated.antt": "7bcce013189e7cbcf905be0b38629bceef7a058e4c84f8d9496eec199ceb7aa2",
+  "src/VerifiedMuwatta/Translated/Azami.antt": "d3483816e55217768270b2bb83e09a5d2bab8c291a6f666932bb3460c3dd4fb8",
+  "src/VerifiedMuwatta/Translated/Azami/K08.antt": "f40f8859d79133bc68b6c4e049dc77ba8bea4a4178349c1bcb197d5d56692ab6"
+ },
+ "theorems": {
+  "Muwatta.Azami.K08.count": {
+   "batch": "Azami.K08",
+   "symbol": "Muwatta-Azami-K08-count",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 83,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 83,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 56,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u646_text": {
+   "batch": "Azami.K08",
+   "symbol": "u646_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 101,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 101,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 114,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u647_text": {
+   "batch": "Azami.K08",
+   "symbol": "u647_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 86,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 86,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 59,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u649_text": {
+   "batch": "Azami.K08",
+   "symbol": "u649_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 108,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 108,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 134,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u650_text": {
+   "batch": "Azami.K08",
+   "symbol": "u650_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 114,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 114,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 151,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u651_text": {
+   "batch": "Azami.K08",
+   "symbol": "u651_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 95,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 95,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 96,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u653_text": {
+   "batch": "Azami.K08",
+   "symbol": "u653_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 72,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 72,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 15,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u654_text": {
+   "batch": "Azami.K08",
+   "symbol": "u654_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 125,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 125,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 193,
+   "axioms": "Prim.Axiom.lem"
+  },
+  "Muwatta.Azami.K08.u655_text": {
+   "batch": "Azami.K08",
+   "symbol": "u655_text",
+   "file": "src/VerifiedMuwatta/Azami/K08.antt",
+   "line": 130,
+   "reading": "reading/src/VerifiedMuwatta/Azami/K08.antt.in",
+   "reading_line": 130,
+   "translated": "src/VerifiedMuwatta/Translated/Azami/K08.antt",
+   "translated_line": 206,
+   "axioms": "Prim.Axiom.lem"
+  }
+ }
+}

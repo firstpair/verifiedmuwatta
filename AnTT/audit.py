@@ -28,6 +28,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import build_azami  # noqa: E402
 import build_lean  # noqa: E402
 
 STRING = re.compile(r'"((?:[^"\\]|\\.)*)"')
@@ -132,7 +133,26 @@ def main():
             if [re.sub(r'\\(["\\])', r"\1", x) for x in STRING.findall(readable)] != want:
                 raise SystemExit(f"{entry['symbol']}: the readable source differs from the witness")
             verses += 1
-    print(json.dumps({"batches": len(batches), "theorems": len(theorems), "stored_files": sum(1 for _ in store.glob('*/*')),
+    units = 0
+    for path in sorted((ROOT / "index/azami/units").glob("*.json")):
+        book = json.loads(path.read_text(encoding="utf-8"))
+        label = f"Azami.K{book['book']:02d}"
+        any_entry = theorems[f"Muwatta.{label}.count"]
+        stock, reading = text(label, any_entry["file"]), text(label, any_entry["reading"])
+        for unit in book["units"]:
+            entry = theorems[f"Muwatta.{label}.{build_azami.ident(unit['address'])}_text"]
+            want = " ".join(unit["paragraphs"]).split()
+            exact = declaration(stock, entry["line"])
+            statement = exact.split("\n" + entry["symbol"] + " =")[0]
+            if [decode(x) for x in STRING.findall(statement)] != want:
+                raise SystemExit(f"{entry['symbol']}: the checked input does not spell the witness's tokens")
+            if any(ord(c) > 0x7F for c in statement if c not in "≡◌→α⦃⦄×ℕ"):
+                raise SystemExit(f"{entry['symbol']}: unexpected characters in the checked input")
+            readable = declaration(reading, entry["reading_line"]).split("\n" + entry["symbol"] + " =")[0]
+            if [re.sub(r'\\(["\\])', r"\1", x) for x in STRING.findall(readable)] != want:
+                raise SystemExit(f"{entry['symbol']}: the readable source differs from the witness")
+            units += 1
+    print(json.dumps({"azami_units_spelled_as_witness": units, "batches": len(batches), "theorems": len(theorems), "stored_files": sum(1 for _ in store.glob('*/*')),
                       "reports_spelled_as_witness": verses, "statements_matched_to_translator": len(theorems), "items_per_kernel": sum(b["items"] for b in batches.values())}))
 
 

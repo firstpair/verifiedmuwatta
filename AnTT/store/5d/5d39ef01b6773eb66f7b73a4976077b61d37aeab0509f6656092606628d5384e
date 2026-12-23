@@ -1,0 +1,3867 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons, List-cons-con, List-length, List-nil-con,
+    Option, Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedMuwatta.Azami.K02 use Muwatta-Azami-K02-u10, Muwatta-Azami-K02-u100,
+    Muwatta-Azami-K02-u101, Muwatta-Azami-K02-u102, Muwatta-Azami-K02-u103, Muwatta-Azami-K02-u104,
+    Muwatta-Azami-K02-u105, Muwatta-Azami-K02-u107, Muwatta-Azami-K02-u108, Muwatta-Azami-K02-u11,
+    Muwatta-Azami-K02-u110, Muwatta-Azami-K02-u111, Muwatta-Azami-K02-u112, Muwatta-Azami-K02-u114,
+    Muwatta-Azami-K02-u115, Muwatta-Azami-K02-u117, Muwatta-Azami-K02-u118, Muwatta-Azami-K02-u12,
+    Muwatta-Azami-K02-u120, Muwatta-Azami-K02-u121, Muwatta-Azami-K02-u122, Muwatta-Azami-K02-u124,
+    Muwatta-Azami-K02-u125, Muwatta-Azami-K02-u127, Muwatta-Azami-K02-u128, Muwatta-Azami-K02-u129,
+    Muwatta-Azami-K02-u13, Muwatta-Azami-K02-u130, Muwatta-Azami-K02-u131, Muwatta-Azami-K02-u132,
+    Muwatta-Azami-K02-u134, Muwatta-Azami-K02-u135, Muwatta-Azami-K02-u136, Muwatta-Azami-K02-u138,
+    Muwatta-Azami-K02-u139, Muwatta-Azami-K02-u14, Muwatta-Azami-K02-u140, Muwatta-Azami-K02-u141,
+    Muwatta-Azami-K02-u143, Muwatta-Azami-K02-u144, Muwatta-Azami-K02-u145, Muwatta-Azami-K02-u146,
+    Muwatta-Azami-K02-u147, Muwatta-Azami-K02-u149, Muwatta-Azami-K02-u15, Muwatta-Azami-K02-u150,
+    Muwatta-Azami-K02-u151, Muwatta-Azami-K02-u153, Muwatta-Azami-K02-u154, Muwatta-Azami-K02-u155,
+    Muwatta-Azami-K02-u156, Muwatta-Azami-K02-u157, Muwatta-Azami-K02-u158, Muwatta-Azami-K02-u160,
+    Muwatta-Azami-K02-u161, Muwatta-Azami-K02-u163, Muwatta-Azami-K02-u164, Muwatta-Azami-K02-u165,
+    Muwatta-Azami-K02-u166, Muwatta-Azami-K02-u167, Muwatta-Azami-K02-u169, Muwatta-Azami-K02-u17,
+    Muwatta-Azami-K02-u170, Muwatta-Azami-K02-u171, Muwatta-Azami-K02-u172, Muwatta-Azami-K02-u173,
+    Muwatta-Azami-K02-u174, Muwatta-Azami-K02-u176, Muwatta-Azami-K02-u177, Muwatta-Azami-K02-u178,
+    Muwatta-Azami-K02-u18, Muwatta-Azami-K02-u180, Muwatta-Azami-K02-u181, Muwatta-Azami-K02-u182,
+    Muwatta-Azami-K02-u184, Muwatta-Azami-K02-u185, Muwatta-Azami-K02-u186, Muwatta-Azami-K02-u187,
+    Muwatta-Azami-K02-u189, Muwatta-Azami-K02-u190, Muwatta-Azami-K02-u191, Muwatta-Azami-K02-u193,
+    Muwatta-Azami-K02-u194, Muwatta-Azami-K02-u195, Muwatta-Azami-K02-u196, Muwatta-Azami-K02-u198,
+    Muwatta-Azami-K02-u199, Muwatta-Azami-K02-u20, Muwatta-Azami-K02-u200, Muwatta-Azami-K02-u201,
+    Muwatta-Azami-K02-u202, Muwatta-Azami-K02-u203, Muwatta-Azami-K02-u204, Muwatta-Azami-K02-u206,
+    Muwatta-Azami-K02-u207, Muwatta-Azami-K02-u209, Muwatta-Azami-K02-u21, Muwatta-Azami-K02-u210,
+    Muwatta-Azami-K02-u211, Muwatta-Azami-K02-u213, Muwatta-Azami-K02-u214, Muwatta-Azami-K02-u215,
+    Muwatta-Azami-K02-u22, Muwatta-Azami-K02-u23, Muwatta-Azami-K02-u25, Muwatta-Azami-K02-u26,
+    Muwatta-Azami-K02-u28, Muwatta-Azami-K02-u29, Muwatta-Azami-K02-u3, Muwatta-Azami-K02-u30,
+    Muwatta-Azami-K02-u31, Muwatta-Azami-K02-u32, Muwatta-Azami-K02-u33, Muwatta-Azami-K02-u35,
+    Muwatta-Azami-K02-u36, Muwatta-Azami-K02-u38, Muwatta-Azami-K02-u39, Muwatta-Azami-K02-u4,
+    Muwatta-Azami-K02-u40, Muwatta-Azami-K02-u42, Muwatta-Azami-K02-u43, Muwatta-Azami-K02-u45,
+    Muwatta-Azami-K02-u46, Muwatta-Azami-K02-u47, Muwatta-Azami-K02-u48, Muwatta-Azami-K02-u49,
+    Muwatta-Azami-K02-u5, Muwatta-Azami-K02-u50, Muwatta-Azami-K02-u51, Muwatta-Azami-K02-u52,
+    Muwatta-Azami-K02-u54, Muwatta-Azami-K02-u55, Muwatta-Azami-K02-u56, Muwatta-Azami-K02-u57,
+    Muwatta-Azami-K02-u58, Muwatta-Azami-K02-u6, Muwatta-Azami-K02-u60, Muwatta-Azami-K02-u61,
+    Muwatta-Azami-K02-u62, Muwatta-Azami-K02-u63, Muwatta-Azami-K02-u65, Muwatta-Azami-K02-u66,
+    Muwatta-Azami-K02-u67, Muwatta-Azami-K02-u68, Muwatta-Azami-K02-u69, Muwatta-Azami-K02-u7,
+    Muwatta-Azami-K02-u71, Muwatta-Azami-K02-u72, Muwatta-Azami-K02-u73, Muwatta-Azami-K02-u74,
+    Muwatta-Azami-K02-u75, Muwatta-Azami-K02-u76, Muwatta-Azami-K02-u77, Muwatta-Azami-K02-u78,
+    Muwatta-Azami-K02-u79, Muwatta-Azami-K02-u8, Muwatta-Azami-K02-u81, Muwatta-Azami-K02-u82,
+    Muwatta-Azami-K02-u83, Muwatta-Azami-K02-u84, Muwatta-Azami-K02-u85, Muwatta-Azami-K02-u86,
+    Muwatta-Azami-K02-u87, Muwatta-Azami-K02-u88, Muwatta-Azami-K02-u89, Muwatta-Azami-K02-u9,
+    Muwatta-Azami-K02-u90, Muwatta-Azami-K02-u92, Muwatta-Azami-K02-u93, Muwatta-Azami-K02-u94,
+    Muwatta-Azami-K02-u95, Muwatta-Azami-K02-u96, Muwatta-Azami-K02-u97, Muwatta-Azami-K02-u99,
+    units, u63_text as u63_text′, u81_text as u81_text′, u3_text as u3_text′, u72_text as u72_text′,
+    u120_text as u120_text′, u92_text as u92_text′, u144_text as u144_text′, u26_text as u26_text′,
+    u141_text as u141_text′, u213_text as u213_text′, u18_text as u18_text′, u46_text as u46_text′,
+    u30_text as u30_text′, u94_text as u94_text′, u117_text as u117_text′, u13_text as u13_text′,
+    u96_text as u96_text′, u189_text as u189_text′, u158_text as u158_text′, u136_text as
+    u136_text′, u143_text as u143_text′, u49_text as u49_text′, u210_text as u210_text′, u118_text
+    as u118_text′, u121_text as u121_text′, u104_text as u104_text′, u215_text as u215_text′,
+    u40_text as u40_text′, u160_text as u160_text′, u211_text as u211_text′, u129_text as
+    u129_text′, u193_text as u193_text′, u166_text as u166_text′, u149_text as u149_text′, u73_text
+    as u73_text′, u67_text as u67_text′, u178_text as u178_text′, u88_text as u88_text′, u201_text
+    as u201_text′, u95_text as u95_text′, u153_text as u153_text′, u214_text as u214_text′,
+    u180_text as u180_text′, u43_text as u43_text′, u203_text as u203_text′, u108_text as
+    u108_text′, u155_text as u155_text′, u171_text as u171_text′, u20_text as u20_text′, u5_text as
+    u5_text′, u163_text as u163_text′, u66_text as u66_text′, u57_text as u57_text′, u164_text as
+    u164_text′, u173_text as u173_text′, u54_text as u54_text′, u200_text as u200_text′, u147_text
+    as u147_text′, u156_text as u156_text′, u199_text as u199_text′, u125_text as u125_text′,
+    u52_text as u52_text′, u87_text as u87_text′, u97_text as u97_text′, u151_text as u151_text′,
+    u83_text as u83_text′, Muwatta-Azami-K02-count as Muwatta-Azami-K02-count′, u84_text as
+    u84_text′, u86_text as u86_text′, u138_text as u138_text′, u105_text as u105_text′, u48_text as
+    u48_text′, u74_text as u74_text′, u76_text as u76_text′, u33_text as u33_text′, u79_text as
+    u79_text′, u58_text as u58_text′, u75_text as u75_text′, u182_text as u182_text′, u157_text as
+    u157_text′, u100_text as u100_text′, u11_text as u11_text′, u107_text as u107_text′, u177_text
+    as u177_text′, u110_text as u110_text′, u77_text as u77_text′, u21_text as u21_text′, u4_text as
+    u4_text′, u190_text as u190_text′, u90_text as u90_text′, u51_text as u51_text′, u174_text as
+    u174_text′, u10_text as u10_text′, u167_text as u167_text′, u139_text as u139_text′, u85_text as
+    u85_text′, u185_text as u185_text′, u9_text as u9_text′, u82_text as u82_text′, u115_text as
+    u115_text′, u15_text as u15_text′, u127_text as u127_text′, u209_text as u209_text′, u62_text as
+    u62_text′, u69_text as u69_text′, u112_text as u112_text′, u45_text as u45_text′, u89_text as
+    u89_text′, u78_text as u78_text′, u102_text as u102_text′, u128_text as u128_text′, u154_text as
+    u154_text′, u130_text as u130_text′, u8_text as u8_text′, u56_text as u56_text′, u55_text as
+    u55_text′, u14_text as u14_text′, u7_text as u7_text′, u93_text as u93_text′, u101_text as
+    u101_text′, u195_text as u195_text′, u135_text as u135_text′, u161_text as u161_text′, u38_text
+    as u38_text′, u122_text as u122_text′, u207_text as u207_text′, u32_text as u32_text′, u114_text
+    as u114_text′, u31_text as u31_text′, u17_text as u17_text′, u145_text as u145_text′, u60_text
+    as u60_text′, u134_text as u134_text′, u198_text as u198_text′, u71_text as u71_text′, u186_text
+    as u186_text′, u42_text as u42_text′, u6_text as u6_text′, u39_text as u39_text′, u146_text as
+    u146_text′, u184_text as u184_text′, u103_text as u103_text′, u204_text as u204_text′, u194_text
+    as u194_text′, u170_text as u170_text′, u169_text as u169_text′, u202_text as u202_text′,
+    u111_text as u111_text′, u124_text as u124_text′, u35_text as u35_text′, u50_text as u50_text′,
+    u47_text as u47_text′, u25_text as u25_text′, u23_text as u23_text′, u61_text as u61_text′,
+    u29_text as u29_text′, u172_text as u172_text′, u206_text as u206_text′, u132_text as
+    u132_text′, u176_text as u176_text′, u181_text as u181_text′, u187_text as u187_text′, u131_text
+    as u131_text′, u65_text as u65_text′, u191_text as u191_text′, u165_text as u165_text′,
+    u140_text as u140_text′, u28_text as u28_text′, u68_text as u68_text′, u99_text as u99_text′,
+    u12_text as u12_text′, u22_text as u22_text′, u196_text as u196_text′, u150_text as u150_text′,
+    u36_text as u36_text′
+
+pub u63_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 50) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "كان", "يقول:", "إن",
+       "كان", "الرجال",
+       "والنساء", "في",
+       "زمان", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "ليتوضؤون",
+       "جميعا", "." ])
+u63_text = u63_text′
+
+pub u81_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 65) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "أن", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "سئل",
+       "عن",
+       "الاستطابة،",
+       "فقال:", "«أولا",
+       "يجد", "أحدكم",
+       "ثلاثة", "أحجار؟»." ])
+u81_text = u81_text′
+
+pub u3_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "حدثنا", "الفقيه",
+       "أبو", "عبد", "الله",
+       "محمد", "بن", "فرج،",
+       "رضي", "الله", "عنه،",
+       "قراءة", "عليه",
+       "وأنا", "أسمع", "في",
+       "مسجده",
+       "بقرطبة،", "في",
+       "صدر", "ربيع",
+       "الآخر", "سنة",
+       "أربع", "وتسعين",
+       "وأربع", "مئة،",
+       "قال:", "حدثنا",
+       "القاضي", "أبو",
+       "الوليد،", "يونس",
+       "بن", "عبد", "الله",
+       "بن", "مغيث،", "قاضي",
+       "الجماعة",
+       "بقرطبة،",
+       "المعروف", "بابن",
+       "الصفار،", "رحمه",
+       "الله،", "قال:",
+       "حدثنا", "أبو",
+       "عيسى،", "يحيى", "بن",
+       "عبد", "الله", "بن",
+       "أبي", "عيسى،", "عن",
+       "عم", "أبيه", "عبيد",
+       "الله", "بن", "يحيى،",
+       "عن", "أبيه:" ])
+u3_text = u3_text′
+
+pub u72_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 57) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "عن",
+       "بشير", "بن", "يسار،",
+       "مولى", "بني",
+       "حارثة،", "عن",
+       "سويد", "بن",
+       "النعمان،", "أنه",
+       "أخبره", "أنه", "خرج",
+       "مع", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "عام", "خيبر.",
+       "حتى", "إذا", "كانوا",
+       "بالصهباء", "،",
+       "وهي", "من", "أدنى",
+       "خيبر،", "نزل",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "فصلى",
+       "العصر.", "ثم", "دعا",
+       "بالأزواد،",
+       "فلم", "يؤت", "إلا",
+       "بالسويق،",
+       "فأمر", "به", "فثري", ".",
+       "فأكل", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "وأكلنا.", "ثم", "قام",
+       "إلى", "المغرب",
+       "فمضمض",
+       "ومضمضنا.", "ثم",
+       "صلى", "ولم", "يتوضأ." ])
+u72_text = u72_text′
+
+pub u120_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 97) (Option-some-con [ "مالك،", "عن", "أبي",
+       "النضر،", "مولى",
+       "عمر", "بن", "عبيد",
+       "الله،", "عن",
+       "سليمان", "بن",
+       "يسار،", "عن",
+       "المقداد", "بن",
+       "الأسود،", "أن",
+       "علي", "بن", "أبي",
+       "طالب", "أمره", "أن",
+       "يسأل", "له", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "عن",
+       "الرجل،", "إذا",
+       "دنا", "من", "أهله", "،",
+       "فخرج", "منه",
+       "المذي،", "ماذا",
+       "عليه؟", "قال", "علي:",
+       "فإن", "عندي", "بنت",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "وأنا",
+       "أستحي", "أن",
+       "أسأله.", "قال",
+       "المقداد:",
+       "فسألت", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،", "عن",
+       "ذلك،", "فقال:",
+       "«إذا", "وجد", "ذلك",
+       "أحدكم", "فلينضح",
+       "فرجه", "بالماء",
+       "وليتوضأ",
+       "وضوءه", "للصلاة»." ])
+u120_text = u120_text′
+
+pub u92_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 75) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "كان", "يأخذ",
+       "الماء",
+       "بأصبعيه",
+       "لأذنيه." ])
+u92_text = u92_text′
+
+pub u144_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 116) (Option-some-con [ "مالك،", "عن", "أبي",
+       "النضر،", "مولى",
+       "عمر", "بن", "عبيد",
+       "الله،", "عن", "أبي",
+       "سلمة", "بن", "عبد",
+       "الرحمن", "بن",
+       "عوف،", "أنه", "قال:",
+       "سألت", "عائشة،",
+       "زوج", "النبي،", "ما",
+       "يوجب", "الغسل؟",
+       "فقالت:", "هل", "تدري",
+       "ما", "مثلك", "يا",
+       "أبا", "سلمة؟", "مثل",
+       "الفروج،", "يسمع",
+       "الديكة", "تصرخ،",
+       "فيصرخ", "معها.",
+       "إذا", "جاوز",
+       "الختان",
+       "الختان", "فقد",
+       "وجب", "الغسل." ])
+u144_text = u144_text′
+
+pub u26_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 20) (Option-some-con [ "مالك،", "عن", "داود",
+       "بن", "الحصين،",
+       "قال:", "أخبرني",
+       "مخبر", "،", "أن", "عبد",
+       "الله", "بن", "عباس",
+       "كان", "يقول:", "دلوك",
+       "الشمس:", "إذا", "فاء",
+       "الفيء.", "وغسق",
+       "الليل:", "اجتماع",
+       "الليل", "وظلمته." ])
+u26_text = u26_text′
+
+pub u141_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 114) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن",
+       "عائشة،", "أم",
+       "المؤمنين",
+       "سئلت", "عن", "غسل",
+       "المرأة", "من",
+       "الجنابة،",
+       "فقالت:", "لتحفن",
+       "على", "رأسها",
+       "ثلاث", "حفنات", "من",
+       "الماء،",
+       "ولتضغث", "رأسها",
+       "بيديها." ])
+u141_text = u141_text′
+
+pub u213_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 171) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "ابن",
+       "السباق،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال", "في",
+       "جمعة", "من", "الجمع:",
+       "يا", "معشر",
+       "المسلمين،", "إن",
+       "هذا", "يوم", "جعله",
+       "الله", "عيدا",
+       "فاغتسلوا.", "ومن",
+       "كان", "عنده", "طيب",
+       "فلا", "يضره", "أن",
+       "يمس", "منه.",
+       "وعليكم",
+       "بالسواك." ])
+u213_text = u213_text′
+
+pub u18_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 14) (Option-some-con [ "مالك،", "عن", "عمرو",
+       "بن", "يحيى",
+       "المازني،", "عن",
+       "ابن", "أبي", "سليط،",
+       "أن", "عثمان", "بن",
+       "عفان", "صلى",
+       "الجمعة",
+       "بالمدينة.",
+       "وصلى", "العصر",
+       "بملل", ".", "قال",
+       "مالك:", "وذلك",
+       "للتهجير،",
+       "وسرعة", "السير." ])
+u18_text = u18_text′
+
+pub u46_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 35) (Option-some-con [ "مالك،", "عن", "أبي",
+       "الزناد،", "عن",
+       "الأعرج،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«إذا",
+       "توضأ", "أحدكم",
+       "فليجعل", "في",
+       "أنفه", "ماء", "،", "ثم",
+       "لينثر،", "ومن",
+       "استجمر",
+       "فليوتر»." ])
+u46_text = u46_text′
+
+pub u30_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 23) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "أنه",
+       "كان", "يقول:", "إن",
+       "المصلي", "ليصلي",
+       "الصلاة", "وما",
+       "فاته", "وقتها،",
+       "ولما", "فاته", "من",
+       "وقتها", "أعظم،",
+       "أو", "أفضل", "من",
+       "أهله", "وماله." ])
+u30_text = u30_text′
+
+pub u94_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 77) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "أن",
+       "أباه", "عروة", "بن",
+       "الزبير", "كان",
+       "ينزع",
+       "العمامة،", "و",
+       "يمسح", "رأسه",
+       "بالماء." ])
+u94_text = u94_text′
+
+pub u117_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 95) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "أن",
+       "المسور", "بن",
+       "مخرمة،",
+       "أخبره،", "أنه",
+       "دخل", "على", "عمر",
+       "بن", "الخطاب", "من",
+       "الليلة", "التي",
+       "طعن", "فيها.",
+       "فأيقظ", "عمر",
+       "لصلاة", "الصبح.",
+       "فقال", "عمر:", "نعم.",
+       "ولا", "حظ", "في",
+       "الإسلام", "لمن",
+       "ترك", "الصلاة.",
+       "فصلى", "عمر،",
+       "وجرحه", "يثعب",
+       "دما." ])
+u117_text = u117_text′
+
+pub u13_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 10) (Option-some-con [ "مالك،", "عن",
+       "إسحاق", "بن", "عبد",
+       "الله", "بن", "أبي",
+       "طلحة،", "عن", "أنس",
+       "بن", "مالك،", "أنه",
+       "قال:", "كنا", "نصلي",
+       "العصر،", "ثم",
+       "يخرج", "الإنسان",
+       "إلى", "بني", "عمرو",
+       "بن", "عوف،",
+       "فيجدهم", "يصلون",
+       "العصر." ])
+u13_text = u13_text′
+
+pub u96_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 79) (Option-some-con [ "قال", "يحيى:", "وسئل",
+       "مالك", "عن", "المسح",
+       "على", "العمامة",
+       "والخمار.", "فقال:",
+       "لا", "ينبغي", "أن",
+       "يمسح", "الرجل",
+       "ولا", "المرأة",
+       "على", "عمامة", "ولا",
+       "خمار.", "وليمسحا",
+       "على", "رؤوسهما." ])
+u96_text = u96_text′
+
+pub u189_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 152) (Option-some-con [ "مالك،", "عن",
+       "علقمة", "بن", "أبي",
+       "علقمة،", "عن",
+       "أمه،", "مولاة",
+       "عائشة", "أم",
+       "المؤمنين",
+       "أنها", "قالت:", "كان",
+       "النساء", "يبعثن",
+       "إلى", "عائشة",
+       "بالدرجة", "فيها",
+       "الكرسف،", "فيه",
+       "الصفرة", "من", "دم",
+       "الحيضة،",
+       "يسألنها", "عن",
+       "الصلاة.", "فتقول",
+       "لهن:", "لا", "تعجلن",
+       "حتى", "ترين",
+       "القصة",
+       "البيضاء.", "تريد",
+       "بذلك", "الطهر", "من",
+       "الحيضة." ])
+u189_text = u189_text′
+
+pub u158_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 128) (Option-some-con [ "قال", "يحيى،", "قال",
+       "مالك", "في", "رجل",
+       "وجد", "في", "ثوبه",
+       "أثر", "احتلام،",
+       "ولا", "يدري", "متى",
+       "كان،", "ولا", "يذكر",
+       "شيئا", "رآه", "في",
+       "منامه.", "قال:",
+       "ليغتسل", "من",
+       "أحدث", "نوم", "نامه.",
+       "فإن", "كان", "قد",
+       "صلى", "بعد", "ذلك",
+       "النوم،", "فليعد",
+       "ما", "كان", "صلى",
+       "بعد", "ذلك", "النوم.",
+       "من", "أجل", "أن",
+       "الرجل", "ربما",
+       "احتلم،", "ولا",
+       "يرى", "شيئا،",
+       "ويرى", "ولا",
+       "يحتلم.", "فإذا",
+       "وجد", "في", "ثوبه",
+       "ماء،", "فعليه",
+       "الغسل.", "وذلك", "أن",
+       "عمر", "بن", "الخطاب",
+       "أعاد", "ما", "كان",
+       "صلى،", "لآخر", "نوم",
+       "نامه،", "ولم", "يعد",
+       "ما", "كان", "قبله." ])
+u158_text = u158_text′
+
+pub u136_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 110) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "أنه", "كان",
+       "يقول:", "من", "قبلة",
+       "الرجل", "امرأته",
+       "الوضوء", "." ])
+u136_text = u136_text′
+
+pub u143_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 115) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "سعيد",
+       "بن", "المسيب،", "أن",
+       "عمر", "بن", "الخطاب",
+       "وعثمان", "بن",
+       "عفان", "وعائشة", "،",
+       "زوج", "النبي،",
+       "كانوا", "يقولون:",
+       "إذا", "مس", "الختان",
+       "الختان", "فقد",
+       "وجب", "الغسل." ])
+u143_text = u143_text′
+
+pub u49_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 38) (Option-some-con [ "مالك،", "أنه",
+       "بلغه،", "أن", "عبد",
+       "الرحمن", "بن", "أبي",
+       "بكر،", "دخل", "على",
+       "عائشة،", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "يوم", "مات",
+       "سعد", "بن", "أبي",
+       "وقاص،", "فدعا",
+       "بوضوء.", "فقالت",
+       "له", "عائشة:", "يا",
+       "عبد", "الرحمن،",
+       "أسبغ", "الوضوء.",
+       "فإني", "سمعت",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "يقول:",
+       "«ويل", "للأعقاب",
+       "من", "النار»." ])
+u49_text = u49_text′
+
+pub u210_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 169) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الله", "بن",
+       "دينار،", "أنه",
+       "قال:", "رأيت", "عبد",
+       "الله", "بن", "عمر",
+       "يبول", "قائما." ])
+u210_text = u210_text′
+
+pub u118_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 96) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "أن",
+       "سعيد", "بن",
+       "المسيب", "قال:", "ما",
+       "ترون", "في", "من",
+       "غلبه", "الدم", "من",
+       "رعاف", "فلم",
+       "ينقطع", "عنه؟",
+       "قال", "يحيى", "بن",
+       "سعيد:", "ثم", "قال",
+       "سعيد", "بن",
+       "المسيب:", "أرى", "أن",
+       "يومئ", "برأسه",
+       "إيماء", "قال",
+       "يحيى:", "قال",
+       "مالك:", "وذلك", "أحب",
+       "ما", "سمعت", "إلي",
+       "في", "ذلك", "." ])
+u118_text = u118_text′
+
+pub u121_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 98) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "عن",
+       "أبيه،", "أن", "عمر",
+       "بن", "الخطاب،",
+       "قال:", "إني", "لأجده",
+       "ينحدر", "مني", "مثل",
+       "الخريزة", ".", "فإذا",
+       "وجد", "ذلك", "أحدكم",
+       "فليغسل", "ذكره،",
+       "وليتوضأ",
+       "وضوءه", "للصلاة.",
+       "يعني", "المذي." ])
+u121_text = u121_text′
+
+pub u104_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 86) (Option-some-con [ "قال", "يحيى،",
+       "وسئل", "مالك", "عن",
+       "رجل", "توضأ",
+       "وعليه", "خفاه،",
+       "فسها", "عن", "المسح",
+       "على", "الخفين،",
+       "حتى", "جف", "وضوءه",
+       "وصلى.", "قال:",
+       "ليمسح", "على",
+       "خفيه،", "وليعد",
+       "الصلاة،", "ولا",
+       "يعد", "الوضوء", "." ])
+u104_text = u104_text′
+
+pub u215_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 173) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "حميد",
+       "بن", "عبد", "الرحمن",
+       "بن", "عوف،", "عن",
+       "أبي", "هريرة،",
+       "أنه", "قال:", "لولا",
+       "أن", "يشق", "على",
+       "أمته", "لأمرهم",
+       "بالسواك،", "مع",
+       "كل", "وضوء", "." ])
+u215_text = u215_text′
+
+pub u40_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 31) (Option-some-con [ "مالك،", "عن", "أبي",
+       "الزناد،", "عن",
+       "الأعرج،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«إذا",
+       "اشتد", "الحر،",
+       "فأبردوا", "عن",
+       "الصلاة.", "فإن",
+       "شدة", "الحر", "من",
+       "فيح", "جهنم»." ])
+u40_text = u40_text′
+
+pub u160_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 129) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "عروة",
+       "بن", "الزبير،", "أن",
+       "أم", "سليم", "قالت",
+       "لرسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم:", "المرأة",
+       "ترى", "في", "المنام",
+       "مثل", "ما", "يرى",
+       "الرجل،",
+       "أتغتسل؟", "فقال",
+       "لها", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم:", "«نعم.",
+       "فلتغتسل»،",
+       "فقالت", "لها",
+       "عائشة:", "أف", "لك،",
+       "وهل", "ترى", "ذلك",
+       "المرأة؟", "فقال",
+       "لها", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم:", "«تربت",
+       "يمينك.", "ومن", "أين",
+       "يكون", "الشبه»", "؟." ])
+u160_text = u160_text′
+
+pub u211_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 170) (Option-some-con [ "قال", "يحيى:", "وسئل",
+       "مالك", "عن", "غسل",
+       "الفرج", "من",
+       "البول",
+       "والغائط،", "هل",
+       "جاء", "فيه", "أثر؟",
+       "فقال:", "بلغني", "أن",
+       "بعض", "من", "مضى",
+       "كانوا", "يتوضؤن",
+       "من", "الغائط",
+       "وأنا", "أحب", "غسل",
+       "الفرج", "من",
+       "البول." ])
+u211_text = u211_text′
+
+pub u129_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 104) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "كان", "يقول:", "إذا",
+       "مس", "أحدكم", "ذكره",
+       "فقد", "وجب", "عليه",
+       "الوضوء", "." ])
+u129_text = u129_text′
+
+pub u193_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 155) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "عائشة",
+       "زوج", "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "قالت", "في",
+       "المرأة",
+       "الحامل", "ترى",
+       "الدم:", "إنها", "تدع",
+       "الصلاة." ])
+u193_text = u193_text′
+
+pub u166_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 134) (Option-some-con [ "وسئل", "مالك", "عن",
+       "رجل", "له", "نسوة",
+       "وجواري،", "هل",
+       "يطؤهن", "جميعا",
+       "قبل", "أن", "يغتسل؟",
+       "فقال:", "لا", "بأس",
+       "بأن", "يصيب",
+       "الرجل", "جاريته",
+       "قبل", "أن", "يغتسل.",
+       "فأما", "النساء",
+       "الحرائر،",
+       "فإنه", "يكره", "أن",
+       "يصيب", "الرجل",
+       "المرأة", "الحرة",
+       "في", "يوم", "الأخرى.",
+       "فأما", "أن", "يصيب",
+       "الرجل",
+       "الجارية،", "ثم",
+       "يصيب", "الأخرى",
+       "وهو", "جنب،", "فلا",
+       "بأس", "بذلك." ])
+u166_text = u166_text′
+
+pub u149_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 120) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الله", "بن",
+       "دينار،", "عن", "عبد",
+       "الله", "بن", "عمر،",
+       "أنه", "قال:", "ذكر",
+       "عمر", "بن",
+       "الخطاب،",
+       "لرسول", "الله،",
+       "أنه", "تصيبه",
+       "جنابة", "من",
+       "الليل.", "فقال", "له",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم:", "«توضأ،",
+       "واغسل", "ذكرك،",
+       "ثم", "نم»." ])
+u149_text = u149_text′
+
+pub u73_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 58) (Option-some-con [ "مالك،", "عن", "محمد",
+       "بن", "المنكدر",
+       "وعن", "صفوان", "بن",
+       "سليم،", "أنهما",
+       "أخبراه", "عن",
+       "محمد", "بن",
+       "إبراهيم", "بن",
+       "الحارث",
+       "التيمي،", "عن",
+       "ربيعة", "بن", "عبد",
+       "الله", "بن",
+       "الهدير", "،", "أنه",
+       "تعشى", "مع", "عمر",
+       "بن", "الخطاب،", "ثم",
+       "صلى", "ولم", "يتوضأ." ])
+u73_text = u73_text′
+
+pub u67_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 53) (Option-some-con [ "قال", "يحيى:", "وسئل",
+       "مالك", "عن", "رجل",
+       "قلس", "طعاما،", "هل",
+       "عليه", "وضوء؟",
+       "فقال:", "ليس", "عليه",
+       "وضوء.", "وليمضمض",
+       "من", "ذلك،",
+       "وليغسل", "فاه." ])
+u67_text = u67_text′
+
+pub u178_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 144) (Option-some-con [ "[قال", "يحيى،]",
+       "وسئل", "مالك", "كيف",
+       "التيمم", "وأين",
+       "يبلغ", "به؟", "فقال:",
+       "يضرب", "ضربة",
+       "للوجه", "،", "وضربة",
+       "ليديه،",
+       "ويمسحهما", "إلى",
+       "المرفقين." ])
+u178_text = u178_text′
+
+pub u88_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 72) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "أنه",
+       "سمع", "سعيد", "بن",
+       "المسيب", "يسأل",
+       "عن", "الوضوء", "من",
+       "الغائط",
+       "بالماء.", "فقال",
+       "سعيد:", "إنما", "ذلك",
+       "وضوء", "النساء." ])
+u88_text = u88_text′
+
+pub u201_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 162) (Option-some-con [ "مالك،", "عن", "سمي،",
+       "مولى", "أبي", "بكر",
+       "،", "أن", "القعقاع",
+       "بن", "حكيم", "وزيد",
+       "بن", "أسلم",
+       "أرسلاه", "إلى",
+       "سعيد", "بن",
+       "المسيب،",
+       "يسأله", "كيف",
+       "تغتسل",
+       "المستحاضة؟",
+       "فقال:", "تغتسل", "من",
+       "طهر", "إلى", "طهر", "،",
+       "وتتوضأ", "لكل",
+       "صلاة،", "فإن",
+       "غلبها", "الدم",
+       "استثفرت." ])
+u201_text = u201_text′
+
+pub u95_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 78) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أنه", "رأى",
+       "صفية", "بنت", "أبي",
+       "عبيد", "،", "امرأة",
+       "عبد", "الله", "بن",
+       "عمر،", "تنزع",
+       "خمارها،",
+       "وتمسح", "على",
+       "رأسها", "بالماء",
+       "ونافع", "يومئذ",
+       "صغير." ])
+u95_text = u95_text′
+
+pub u153_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 123) (Option-some-con [ "مالك،", "عن",
+       "إسماعيل", "بن",
+       "أبي", "حكيم،", "أن",
+       "عطاء", "بن", "يسار",
+       "أخبره", "أن", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "كبر",
+       "في", "صلاة", "من",
+       "الصلوات،", "ثم",
+       "أشار", "إليهم",
+       "بيده", "أن",
+       "امكثوا،",
+       "فذهب،", "ثم", "رجع",
+       "وعلى", "جلده", "أثر",
+       "الماء." ])
+u153_text = u153_text′
+
+pub u214_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 172) (Option-some-con [ "مالك،", "عن", "أبي",
+       "الزناد،", "عن",
+       "الأعرج،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:",
+       "«لولا", "أن", "أشق",
+       "على", "أمتي",
+       "لأمرتهم",
+       "بالسواك»", "." ])
+u214_text = u214_text′
+
+pub u180_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 145) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الرحمن", "بن",
+       "حرملة،", "أن",
+       "رجلا", "سأل", "سعيد",
+       "بن", "المسيب،", "عن",
+       "الرجل", "الجنب",
+       "يتيمم", "ثم", "يدرك",
+       "الماء؟", "فقال",
+       "سعيد:", "إذا", "أدرك",
+       "الماء،", "فعليه",
+       "الغسل", "لما",
+       "يستقبل." ])
+u180_text = u180_text′
+
+pub u43_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 33) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الرحمن", "بن",
+       "المجبر", "،", "أنه",
+       "كان", "يرى", "سالم",
+       "بن", "عبد", "الله،",
+       "إذا", "رأى",
+       "الإنسان", "يغطي",
+       "فاه،", "وهو",
+       "يصلي،", "جبذ",
+       "الثوب", "عن", "فيه",
+       "جبذا", "شديدا،",
+       "حتى", "ينزعه", "عن",
+       "فيه." ])
+u43_text = u43_text′
+
+pub u203_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 164) (Option-some-con [ "قال", "يحيى", "،",
+       "وقال", "مالك:",
+       "الأمر", "عندنا،",
+       "أن", "المستحاضة",
+       "إذا", "صلت،", "إن",
+       "لزوجها", "أن",
+       "يصيبها.", "وكذلك",
+       "النفساء،", "إذا",
+       "بلغت", "أقصى", "ما",
+       "يمسك", "النساء",
+       "الدم،", "فإن", "رأت",
+       "الدم", "بعد", "ذلك،",
+       "فإنه", "يصيبها",
+       "زوجها؛", "وإنما",
+       "هي", "بمنزلة",
+       "المستحاضة." ])
+u203_text = u203_text′
+
+pub u108_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 89) (Option-some-con [ "مالك", "أنه", "سأل",
+       "ابن", "شهاب", "عن",
+       "المسح", "على",
+       "الخفين", "كيف",
+       "هو؟", "فأدخل", "ابن",
+       "شهاب", "إحدى",
+       "يديه", "تحت",
+       "الخف،",
+       "والأخرى",
+       "فوقه،", "ثم",
+       "أمرهما", "قال",
+       "يحيى:", "قال",
+       "مالك:", "وقول", "ابن",
+       "شهاب", "أحب", "ما",
+       "سمعت", "إلي", "في",
+       "ذلك", "." ])
+u108_text = u108_text′
+
+pub u155_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 125) (Option-some-con [ "مالك،", "عن",
+       "إسماعيل", "بن",
+       "أبي", "حكيم،", "عن",
+       "سليمان", "بن",
+       "يسار،", "أن", "عمر",
+       "بن", "الخطاب", "غدا",
+       "إلى", "أرضه",
+       "بالجرف،", "فرأى",
+       "في", "ثوبه",
+       "احتلاما.", "فقال:",
+       "لقد", "ابتليت",
+       "بالاحتلام",
+       "منذ", "وليت", "أمر",
+       "الناس.",
+       "فاغتسل،", "وغسل",
+       "ما", "رأى", "في",
+       "ثوبه", "من",
+       "الاحتلام،", "ثم",
+       "صلى", "بعد", "أن",
+       "طلعت", "الشمس." ])
+u155_text = u155_text′
+
+pub u171_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 138) (Option-some-con [ "قال:", "وسئل", "مالك",
+       "عن", "رجل", "تيمم،",
+       "أيؤم", "أصحابه",
+       "وهم", "على", "وضوء؟",
+       "قال:", "يؤمهم",
+       "غيره", "أحب", "إلي.",
+       "ولو", "أمهم", "هو",
+       "لم", "أر", "بذلك",
+       "بأسا." ])
+u171_text = u171_text′
+
+pub u20_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 15) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "أبي",
+       "سلمة", "بن", "عبد",
+       "الرحمن،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«من",
+       "أدرك", "ركعة", "من",
+       "الصلاة،", "فقد",
+       "أدرك", "الصلاة»." ])
+u20_text = u20_text′
+
+pub u5_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 2) (Option-some-con [ "قال", "عروة:", "ولقد",
+       "حدثتني",
+       "عائشة،", "زوج",
+       "النبي،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "كان",
+       "يصلي", "العصر",
+       "والشمس", "في",
+       "حجرتها", "قبل", "أن",
+       "تظهر." ])
+u5_text = u5_text′
+
+pub u163_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 131) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر،",
+       "كان", "يقول:", "لا",
+       "بأس", "بأن", "يغتسل",
+       "بفضل", "المرأة،",
+       "ما", "لم", "تكن",
+       "حائضا،", "أو",
+       "جنبا." ])
+u163_text = u163_text′
+
+pub u66_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 52) (Option-some-con [ "مالك،", "أنه", "رأى",
+       "ربيعة", "بن", "أبي",
+       "عبد", "الرحمن",
+       "يقلس", "مرارا",
+       "ماء", "،", "وهو", "في",
+       "المسجد،", "فلا",
+       "ينصرف،", "ولا",
+       "يتوضأ،", "حتى",
+       "يصلي." ])
+u66_text = u66_text′
+
+pub u57_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 45) (Option-some-con [ "قال", "يحيى:", "قال",
+       "مالك:", "الأمر",
+       "عندنا", "أنه", "لا",
+       "يتوضأ", "من",
+       "رعاف،", "ولا", "من",
+       "دم", "،", "ولا", "من",
+       "قيح", "يسيل", "من",
+       "الجسد،", "ولا",
+       "يتوضأ", "إلا", "من",
+       "حدث", "يخرج", "من",
+       "ذكر،", "أو", "دبر،",
+       "أو", "نوم", "." ])
+u57_text = u57_text′
+
+pub u164_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 132) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر", "،",
+       "كان", "يعرق", "في",
+       "الثوب", "وهو", "جنب",
+       "ثم", "يصلى", "فيه." ])
+u164_text = u164_text′
+
+pub u173_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 140) (Option-some-con [ "قال", "يحيى،", "قال",
+       "مالك:", "من", "قام",
+       "إلى", "الصلاة،",
+       "فلم", "يجد", "ماء،",
+       "فعمل", "بما", "أمره",
+       "الله", "به", "من",
+       "التيمم،", "فقد",
+       "أطاع", "الله.",
+       "وليس", "الذي", "وجد",
+       "الماء", "بأطهر",
+       "منه،", "ولا", "أتم",
+       "صلاة.", "لأنهما",
+       "أمرا", "جميعا.",
+       "فكل", "عمل", "بما",
+       "أمره", "الله", "به.",
+       "وإنما", "العمل",
+       "بما", "أمر", "الله",
+       "به", "من", "الوضوء،",
+       "لمن", "وجد", "الماء.",
+       "والتيمم", "لمن",
+       "لم", "يجد", "الماء",
+       "قبل", "أن", "يدخل",
+       "في", "الصلاة." ])
+u173_text = u173_text′
+
+pub u54_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 42) (Option-some-con [ "مالك،", "عن", "أبي",
+       "الزناد،", "عن",
+       "الأعرج،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«إذا",
+       "استيقظ", "أحدكم",
+       "من", "نومه",
+       "فليغسل", "يده",
+       "قبل", "أن", "يدخلها",
+       "في", "وضوئه،", "فإن",
+       "أحدكم", "لا", "يدري",
+       "أين", "باتت", "يده»." ])
+u54_text = u54_text′
+
+pub u200_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 161) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن", "زينب",
+       "بنت", "أبي", "سلمة",
+       "،", "أنها", "رأت",
+       "زينب", "بنت", "جحش",
+       "،", "التي", "كانت",
+       "تحت", "عبد",
+       "الرحمن", "بن",
+       "عوف،", "وكانت",
+       "تستحاض،",
+       "فكانت", "تغتسل",
+       "وتصلي." ])
+u200_text = u200_text′
+
+pub u147_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 119) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر،",
+       "كان", "يقول:", "إذا",
+       "جاوز", "الختان",
+       "الختان،", "فقد",
+       "وجب", "الغسل." ])
+u147_text = u147_text′
+
+pub u156_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 126) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "عن",
+       "سليمان", "بن",
+       "يسار،", "أن", "عمر",
+       "بن", "الخطاب", "صلى",
+       "بالناس", "الصبح.",
+       "ثم", "غدا", "إلى",
+       "أرضه", "بالجرف،",
+       "فوجد", "في", "ثوبه",
+       "احتلاما.", "فقال:",
+       "إنا", "لما", "أصبنا",
+       "الودك", "لانت",
+       "العروق.",
+       "فاغتسل،", "وغسل",
+       "الاحتلام", "من",
+       "ثوبه،", "وعاد",
+       "لصلاته." ])
+u156_text = u156_text′
+
+pub u199_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 160) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "عن",
+       "سليمان", "بن",
+       "يسار", "،", "عن", "أم",
+       "سلمة،", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "أن",
+       "امرأة", "كانت",
+       "تهراق", "الدماء",
+       "في", "عهد", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "فاستفتت", "لها",
+       "أم", "سلمة", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم.",
+       "فقال:", "لتنظر",
+       "إلى", "عدد",
+       "الليالي",
+       "والأيام", "التي",
+       "كانت", "تحيضهن",
+       "من", "الشهر،", "قبل",
+       "أن", "يصيبها",
+       "الذي", "أصابها،",
+       "فتترك", "الصلاة",
+       "قدر", "ذلك", "من",
+       "الشهر.", "فإذا",
+       "خلفت", "ذلك",
+       "فلتغتسل،", "ثم",
+       "لتستثفر",
+       "بثوب،", "ثم",
+       "لتصلي." ])
+u199_text = u199_text′
+
+pub u125_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 101) (Option-some-con [ "وحدثني", "عن",
+       "مالك،", "عن",
+       "الصلت", "بن", "زييد",
+       "،", "أنه", "قال:",
+       "سألت", "سليمان",
+       "بن", "يسار", "عن",
+       "البلل", "أجده،",
+       "فقال:", "انضح", "ما",
+       "تحت", "ثوبك",
+       "بالماء", "واله",
+       "عنه." ])
+u125_text = u125_text′
+
+pub u52_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 41) (Option-some-con [ "قال", "يحيى:", "وسئل",
+       "مالك", "عن", "رجل",
+       "نسي", "أن", "يمضمض",
+       "أو", "يستنثر", "حتى",
+       "صلى.", "فقال", ":", "ليس",
+       "عليه", "أن", "يعيد",
+       "صلاته", ".",
+       "وليمضمض", "أو",
+       "ليستنثر", "لما",
+       "يستقبل،", "إن",
+       "كان", "يريد", "أن",
+       "يصلي." ])
+u52_text = u52_text′
+
+pub u87_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 71) (Option-some-con [ "مالك،", "عن", "نعيم",
+       "بن", "عبد", "الله",
+       "المجمر،", "أنه",
+       "سمع", "أبا", "هريرة",
+       "يقول:", "من", "توضأ",
+       "فأحسن", "وضوءه،",
+       "ثم", "خرج", "عامدا",
+       "إلى", "الصلاة", "،",
+       "فإنه", "في", "صلاة",
+       "ما", "كان", "يعمد",
+       "إلى", "الصلاة.",
+       "وإنه", "تكتب", "له",
+       "بإحدى", "خطوتيه",
+       "حسنة،", "وتمحى",
+       "عنه", "[بالأخرى]",
+       "سيئة.", "فإذا", "سمع",
+       "أحدكم",
+       "الإقامة", "فلا",
+       "يسع", ".", "فإن",
+       "أعظمكم", "أجرا",
+       "أبعدكم", "دارا.",
+       "قالوا:", "لم", "يا",
+       "أبا", "هريرة؟",
+       "قال:", "من", "أجل",
+       "كثرة", "الخطا." ])
+u87_text = u87_text′
+
+pub u97_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 80) (Option-some-con [ "قال", "يحيى:", "و", "سئل",
+       "مالك", "عن", "رجل",
+       "توضأ،", "فنسي", "أن",
+       "يمسح", "رأسه", "،",
+       "حتى", "جف", "وضوءه؟",
+       "قال:", "أرى", "أن",
+       "يمسح", "برأسه.",
+       "وإن", "كان", "قد",
+       "صلى،", "أن", "يعيد",
+       "الصلاة." ])
+u97_text = u97_text′
+
+pub u151_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 122) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر،",
+       "كان", "إذا", "أراد",
+       "أن", "ينام،", "أو",
+       "يطعم،", "وهو",
+       "جنب،", "غسل", "وجهه",
+       "ويديه", "إلى",
+       "المرفقين،",
+       "ومسح", "برأسه،",
+       "ثم", "طعم،", "أو",
+       "نام." ])
+u151_text = u151_text′
+
+pub u83_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 67) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن",
+       "حمران،", "مولى",
+       "عثمان", "بن",
+       "عفان،", "أن",
+       "عثمان", "بن",
+       "عفان،", "جلس", "على",
+       "المقاعد.",
+       "فجاءه", "المؤذن",
+       "فآذنه", "بصلاة",
+       "العصر.", "فدعا",
+       "بماء", "فتوضأ.", "ثم",
+       "قال:", "والله",
+       "لأحدثنكم",
+       "حديثا،", "لولا",
+       "أنه", "في", "كتاب",
+       "الله", "ما",
+       "حدثتكموه.", "ثم",
+       "قال:", "سمعت", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم",
+       "يقول:", "«ما", "من",
+       "امرىء", "يتوضأ،",
+       "فيحسن", "وضوءه،",
+       "ثم", "يصلي",
+       "الصلاة،", "إلا",
+       "غفر", "له", "ما",
+       "بينه", "وبين",
+       "الصلاة",
+       "الأخرى", "حتى",
+       "يصليها».", "يحيى",
+       "عن", "مالك", "قال:",
+       "أراه", "يريد", "هذه",
+       "الآية", "{وأقم",
+       "الصلوة", "طرفي",
+       "النهار", "وزلفا",
+       "من", "الليل", "إن",
+       "الحسنات",
+       "يذهبن",
+       "السيئات", "ذلك",
+       "ذكرى",
+       "للذاكرين}", "." ])
+u83_text = u83_text′
+
+pub Muwatta-Azami-K02-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 174
+Muwatta-Azami-K02-count = Muwatta-Azami-K02-count′
+
+pub u84_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 68) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "عن",
+       "عطاء", "بن", "يسار،",
+       "عن", "عبد", "الله",
+       "الصنابحي", "،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«إذا",
+       "توضأ", "العبد",
+       "المؤمن،",
+       "فمضمض،", "خرجت",
+       "الخطايا", "من",
+       "فيه.", "وإذا",
+       "استنثر", "خرجت",
+       "الخطايا", "من",
+       "أنفه.", "فإذا", "غسل",
+       "وجهه", "خرجت",
+       "الخطايا", "من",
+       "وجهه.", "حتى", "تخرج",
+       "من", "تحت", "أشفار",
+       "عينيه.", "فإذا",
+       "غسل", "يديه", "خرجت",
+       "الخطايا", "من",
+       "يديه.", "حتى", "تخرج",
+       "من", "تحت", "أظفار",
+       "يديه.", "فإذا", "مسح",
+       "برأسه", "خرجت",
+       "الخطايا", "من",
+       "رأسه", "حتى", "تخرج",
+       "من", "أذنيه.", "فإذا",
+       "غسل", "رجليه،",
+       "خرجت", "الخطايا",
+       "من", "رجليه.", "حتى",
+       "تخرج", "من", "تحت",
+       "أظفار", "رجليه،",
+       "قال:", "ثم", "كان",
+       "مشيه", "إلى",
+       "المسجد،",
+       "وصلاته", "نافلة",
+       "له»." ])
+u84_text = u84_text′
+
+pub u86_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 70) (Option-some-con [ "مالك،", "عن",
+       "إسحاق", "بن", "عبد",
+       "الله", "بن", "أبي",
+       "طلحة،", "عن", "أنس",
+       "بن", "مالك،", "أنه",
+       "قال:", "رأيت", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "وحانت", "صلاة",
+       "العصر،",
+       "فالتمس", "الناس",
+       "وضوءا", "فلم",
+       "يجدوه.", "فأتي",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "بوضوء", "في",
+       "إناء.", "فوضع",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "في", "ذلك",
+       "الإناء", "يده.", "ثم",
+       "أمر", "الناس",
+       "يتوضؤون", "منه.",
+       "قال", "أنس:", "فرأيت",
+       "الماء", "ينبع", "من",
+       "تحت", "أصابعه.",
+       "فتوضأ", "الناس",
+       "حتى", "توضؤوا", "من",
+       "عند", "آخرهم", "." ])
+u86_text = u86_text′
+
+pub u138_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 111) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن",
+       "عائشة", "أم",
+       "المؤمنين", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "كان", "إذا",
+       "اغتسل", "من",
+       "الجنابة،", "بدأ",
+       "فغسل", "يديه،", "ثم",
+       "توضأ", "كما",
+       "يتوضأ",
+       "للصلاة،", "ثم",
+       "يدخل", "أصابعه",
+       "في", "الماء،",
+       "فيخلل", "بها",
+       "أصول", "شعره،", "ثم",
+       "يصب", "على", "رأسه",
+       "ثلاث", "غرفات",
+       "بيديه", "،", "ثم",
+       "يفيض", "الماء",
+       "على", "جلده", "كله." ])
+u138_text = u138_text′
+
+pub u105_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 87) (Option-some-con [ "قال", "يحيى،", "سئل",
+       "مالك", "عن", "رجل",
+       "غسل", "قدميه،", "ثم",
+       "لبس", "خفيه،", "ثم",
+       "استأنف",
+       "الوضوء.", "قال:",
+       "لينزع", "خفيه،",
+       "ثم", "ليتوضأ،",
+       "ويغسل", "رجليه." ])
+u105_text = u105_text′
+
+pub u48_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 37) (Option-some-con [ "قال", "يحيى:", "سمعت",
+       "مالكا", "يقول،",
+       "في", "الرجل",
+       "يتمضمض",
+       "ويستنثر", "من",
+       "غرفة", "واحدة:",
+       "إنه", "لا", "بأس",
+       "بذلك." ])
+u48_text = u48_text′
+
+pub u74_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 59) (Option-some-con [ "مالك،", "عن", "ضمرة",
+       "بن", "سعيد",
+       "المازني،", "عن",
+       "أبان", "بن",
+       "عثمان،", "أن",
+       "عثمان", "بن", "عفان",
+       "أكل", "خبزا",
+       "ولحما،", "ثم",
+       "مضمض،", "وغسل",
+       "يديه،", "ومسح",
+       "بهما", "وجهه،", "ثم",
+       "صلى", "ولم", "يتوضأ",
+       "." ])
+u74_text = u74_text′
+
+pub u76_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 61) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "أنه",
+       "سأل", "عبد", "الله",
+       "بن", "عامر", "بن",
+       "ربيعة،", "عن",
+       "الرجل", "يتوضأ",
+       "للصلاة،", "ثم",
+       "يصيب", "طعاما", "قد",
+       "مسته", "النار،",
+       "أيتوضأ؟", "فقال:",
+       "رأيت", "أبي", "يفعل",
+       "ذلك", "،", "ولا",
+       "يتوضأ." ])
+u76_text = u76_text′
+
+pub u33_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 26) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "أغمي", "عليه،",
+       "فذهب", "عقله.", "فلم",
+       "يقض", "الصلاة.",
+       "قال", "مالك:", "وذلك",
+       "فيما", "نرى", "-",
+       "والله", "أعلم", "-",
+       "أن", "الوقت", "ذهب", ".",
+       "فأما", "من", "أفاق",
+       "وهو", "في", "وقت", "،",
+       "فإنه", "يصلي." ])
+u33_text = u33_text′
+
+pub u79_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 64) (Option-some-con [ "مالك،", "عن", "موسى",
+       "بن", "عقبة،", "عن",
+       "عبد", "الرحمن", "بن",
+       "زيد", "الأنصاري",
+       "،", "أن", "أنس", "بن",
+       "مالك", "قدم", "من",
+       "العراق،", "فدخل",
+       "عليه", "أبو", "طلحة",
+       "وأبي", "بن", "كعب،",
+       "فقرب", "لهما",
+       "طعاما", "قد", "مسته",
+       "النار،",
+       "فأكلوا", "منه.",
+       "فقام", "أنس",
+       "فتوضأ،", "فقال",
+       "أبو", "طلحة", "وأبي",
+       "بن", "كعب:", "ما", "هذا",
+       "يا", "أنس",
+       "أعراقية؟",
+       "فقال", "أنس:",
+       "ليتني", "لم",
+       "أفعل،", "وقام",
+       "أبو", "طلحة", "وأبي",
+       "بن", "كعب،", "فصليا",
+       "ولم", "يتوضآ", "." ])
+u79_text = u79_text′
+
+pub u58_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 46) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "ابن",
+       "عمر", "كان", "ينام",
+       "جالسا،", "ثم",
+       "يصلي", "ولا",
+       "يتوضأ." ])
+u58_text = u58_text′
+
+pub u75_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 60) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "علي",
+       "بن", "أبي", "طالب",
+       "وعبد", "الله", "بن",
+       "عباس،", "كانا", "لا",
+       "يتوضيان", "مما",
+       "مست", "النار." ])
+u75_text = u75_text′
+
+pub u182_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 147) (Option-some-con [ "قال", "يحيى:", "وسئل",
+       "مالك", "عن", "رجل",
+       "جنب", "أراد", "أن",
+       "يتيمم", "فلم", "يجد",
+       "ترابا", "إلا",
+       "تراب", "سبخة،", "هل",
+       "يتيمم",
+       "بالسباخ؟", "وهل",
+       "تكره", "الصلاة",
+       "في", "السباخ؟", ".",
+       "قال", "مالك:", "لا",
+       "بأس", "بالصلاة",
+       "في", "السباخ،",
+       "والتيمم", "منها.",
+       "لأن", "الله",
+       "تبارك", "وتعالى",
+       "قال:", "{فتيمموا",
+       "صعيدا", "طيبا}",
+       "فكل", "ما", "كان",
+       "صعيدا", "فهو",
+       "يتيمم", "به.",
+       "سباخا", "كان", "أو",
+       "غيره." ])
+u182_text = u182_text′
+
+pub u157_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 127) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن", "يحيى",
+       "بن", "عبد", "الرحمن",
+       "بن", "حاطب", "،", "أنه",
+       "اعتمر", "مع", "عمر",
+       "بن", "الخطاب،", "في",
+       "ركب", "فيهم", "عمرو",
+       "بن", "العاصي", ".",
+       "وأن", "عمر", "بن",
+       "الخطاب", "عرس",
+       "ببعض", "الطريق،",
+       "قريبا", "من", "بعض",
+       "المياه.",
+       "فاحتلم", "عمر،",
+       "وقد", "كاد", "أن",
+       "يصبح،", "فلم", "يجد",
+       "مع", "الركب", "ماء.",
+       "فركب،", "حتى", "جاء",
+       "الماء", ".", "فجعل",
+       "يغسل", "ما", "رأى",
+       "من", "ذلك",
+       "الاحتلام،",
+       "حتى", "أسفر.", "فقال",
+       "له", "عمرو", "بن",
+       "العاصي:", "أصبحت",
+       "ومعنا", "ثياب،",
+       "فدع", "ثوبك", "يغسل.",
+       "فقال", "له", "عمر",
+       "بن", "الخطاب:", "وا",
+       "عجبا", "لك", "يا",
+       "ابن", "العاصي،",
+       "لئن", "كنت", "تجد",
+       "ثيابا", "أفكل",
+       "الناس", "يجد",
+       "ثيابا؟", "والله",
+       "لو", "فعلتها",
+       "لكانت", "سنة.", "بل",
+       "أغسل", "ما", "رأيت،",
+       "وأنضح", "ما", "لم",
+       "أر." ])
+u157_text = u157_text′
+
+pub u100_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 82) (Option-some-con [ "مالك،", "عن", "نافع",
+       "وعبد", "الله", "بن",
+       "دينار،", "أنهما",
+       "أخبراه", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "قدم", "الكوفة",
+       "على", "سعد", "بن",
+       "أبي", "وقاص", "وهو",
+       "أميرها،", "فرآه",
+       "عبد", "الله", "بن",
+       "عمر", "يمسح", "على",
+       "الخفين.", "فأنكر",
+       "ذلك", "عليه.", "فقال",
+       "له", "سعد:", "سل",
+       "أباك", "إذا", "قدمت",
+       "عليه.", "فقدم", "عبد",
+       "الله،", "فنسي", "أن",
+       "يسأل", "عمر", "عن",
+       "ذلك،", "حتى", "قدم",
+       "سعد.", "فقال:",
+       "أسألت", "أباك؟",
+       "فقال:", "لا.",
+       "فسأله", "عبد",
+       "الله", ".", "فقال",
+       "عمر:", "إذا", "أدخلت",
+       "رجليك", "في",
+       "الخفين،", "وهما",
+       "طاهرتان،",
+       "فامسح", "عليهما.",
+       "قال", "عبد", "الله:",
+       "وإن", "جاء", "أحدنا",
+       "من", "الغائط؟",
+       "فقال", "عمر:", "نعم.",
+       "وإن", "جاء", "أحدكم",
+       "من", "الغائط." ])
+u100_text = u100_text′
+
+pub u11_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 8) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "أن", "عمر",
+       "بن", "الخطاب", "كتب",
+       "إلى", "أبي", "موسى",
+       "الأشعري:", "أن", "صل",
+       "العصر،",
+       "والشمس", "بيضاء",
+       "نقية،", "قدر", "ما",
+       "يسير", "الراكب",
+       "ثلاثة", "فراسخ.",
+       "وأن", "صل",
+       "العشاء،", "ما",
+       "بينك", "وبين", "ثلث",
+       "الليل.", "فإن",
+       "أخرت", "فإلى", "شطر",
+       "الليل،", "ولا",
+       "تكن", "من",
+       "الغافلين." ])
+u11_text = u11_text′
+
+pub u107_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 88) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة", "أنه",
+       "رأى", "أباه", "يمسح",
+       "على", "الخفين.",
+       "قال:", "وكان", "لا",
+       "يزيد", "إذا", "مسح",
+       "على", "الخفين،",
+       "على", "أن", "يمسح",
+       "ظهورهما.", "ولا",
+       "يمسح", "بطونهما." ])
+u107_text = u107_text′
+
+pub u177_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 143) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "كان", "يتيمم", "إلى",
+       "المرفقين." ])
+u177_text = u177_text′
+
+pub u110_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 90) (Option-some-con [ "مالك", "عن", "نافع",
+       "أن", "عبد", "الله",
+       "بن", "عمر", "كان",
+       "إذا", "رعف،",
+       "انصرف", "فتوضأ،",
+       "ثم", "رجع", "فبنى",
+       "ولم", "يتكلم." ])
+u110_text = u110_text′
+
+pub u77_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 62) (Option-some-con [ "مالك،", "عن", "أبي",
+       "نعيم،", "وهب", "بن",
+       "كيسان", "أنه", "سمع",
+       "جابر", "بن", "عبد",
+       "الله",
+       "الأنصاري،",
+       "يقول:", "رأيت", "أبا",
+       "بكر", "الصديق،",
+       "أكل", "لحما", "ثم",
+       "صلى", "ولم", "يتوضأ." ])
+u77_text = u77_text′
+
+pub u21_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 16) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "بن", "الخطاب،",
+       "كان", "يقول:", "إذا",
+       "فاتتك", "الركعة",
+       "فقد", "فاتتك",
+       "السجدة." ])
+u21_text = u21_text′
+
+pub u4_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 1) (Option-some-con [ "يحيى،", "عن", "مالك",
+       "بن", "أنس،", "عن",
+       "ابن", "شهاب،", "أن",
+       "عمر", "بن", "عبد",
+       "العزيز", "[أخر",
+       "الصلاة", "يوما،",
+       "فدخل", "عليه",
+       "عروة", "بن",
+       "الزبير",
+       "فأخبره", "أن",
+       "المغيرة", "بن",
+       "شعبة]", "أخر",
+       "الصلاة", "يوما،",
+       "وهو", "بالكوفة،",
+       "فدخل", "عليه", "أبو",
+       "مسعود",
+       "الأنصاري،",
+       "فقال:", "ما", "هذا",
+       "يا", "مغيرة،",
+       "أليس", "قد", "علمت",
+       "أن", "جبريل", "نزل",
+       "فصلى،", "فصلى",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم.", "ثم", "صلى،",
+       "فصلى", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،", "ثم",
+       "صلى،", "فصلى",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "ثم", "صلى،",
+       "فصلى", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،", "ثم",
+       "صلى،", "فصلى",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم.", "فقال:",
+       "بهذا", "أمرت", "؟",
+       "فقال", "عمر", "بن",
+       "عبد", "العزيز:",
+       "اعلم", "ما", "تحدث",
+       "يا", "عروة،", "أو",
+       "إن", "جبريل", "هو",
+       "الذي", "أقام",
+       "لرسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "وقت",
+       "الصلاة؟", "قال",
+       "عروة:", "كذلك", "كان",
+       "بشير", "بن", "أبي",
+       "مسعود",
+       "الأنصاري،",
+       "يحدث", "عن", "أبيه." ])
+u4_text = u4_text′
+
+pub u190_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 153) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الله", "بن", "أبي",
+       "بكر،", "عن", "عمته،",
+       "عن", "ابنة", "زيد",
+       "بن", "ثابت،", "أنه",
+       "بلغها،", "أن",
+       "نساء", "كن", "يدعون",
+       "بالمصابيح", "من",
+       "جوف", "الليل،",
+       "ينظرن", "إلى",
+       "الطهر", ".", "فكانت",
+       "تعيب", "ذلك",
+       "عليهن.", "وتقول:",
+       "ما", "كان", "النساء",
+       "يصنعن", "هذا." ])
+u190_text = u190_text′
+
+pub u90_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 74) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "قال:",
+       "«استقيموا", "ولن",
+       "تحصوا.",
+       "واعملوا،",
+       "وخير", "أعمالكم",
+       "الصلاة.", "ولا",
+       "يحافظ", "على",
+       "الوضوء", "إلا",
+       "مؤمن»." ])
+u90_text = u90_text′
+
+pub u51_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 40) (Option-some-con [ "قال", "يحيى:", "سئل",
+       "مالك", "عن", "رجل",
+       "توضأ", "فنسي،",
+       "فغسل", "وجهه", "قبل",
+       "أن", "يمضمض", "،", "أو",
+       "غسل", "ذراعيه",
+       "قبل", "أن", "يغسل",
+       "وجهه", "،", "فقال:",
+       "أما", "الذي", "غسل",
+       "وجهه", "قبل", "أن",
+       "يمضمض",
+       "فليمضمض", "ولا",
+       "يعد", "غسل", "وجهه", ".",
+       "وأما", "الذي", "غسل",
+       "ذراعيه", "قبل",
+       "وجهه،", "فليغسل",
+       "وجهه", "ثم", "ليعد",
+       "غسل", "ذراعيه،",
+       "حتى", "يكون",
+       "غسلهما", "بعد",
+       "وجهه،", "إذا", "كان",
+       "في", "مكانه،", "أو",
+       "بحضرة", "ذلك." ])
+u51_text = u51_text′
+
+pub u174_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 141) (Option-some-con [ "قال", "يحيى،", "قال",
+       "مالك", "في", "الرجل",
+       "الجنب:", "إنه",
+       "يتيمم،", "ويقرأ",
+       "حزبه", "من",
+       "القرآن،",
+       "ويتنفل،", "ما", "لم",
+       "يجد", "ماء", ".",
+       "وإنما", "ذلك", "في",
+       "المكان", "الذي",
+       "يجوز", "له", "أن",
+       "يصلي", "فيه",
+       "بالتيمم." ])
+u174_text = u174_text′
+
+pub u10_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 7) (Option-some-con [ "مالك،", "عن", "عمه",
+       "أبي", "سهيل", "بن",
+       "مالك،", "عن",
+       "أبيه،", "أن", "عمر",
+       "بن", "الخطاب", "كتب",
+       "إلى", "أبي", "موسى",
+       "الأشعري:", "أن", "صل",
+       "الظهر", "إذا",
+       "زاغت", "الشمس،",
+       "والعصر،",
+       "والشمس", "بيضاء",
+       "نقية،", "قبل", "أن",
+       "تدخلها", "صفرة،",
+       "والمغرب،", "إذا",
+       "غربت", "الشمس،",
+       "وأخر", "العشاء",
+       "ما", "لم", "تنم.", "وصل",
+       "الصبح،",
+       "والنجوم",
+       "بادية",
+       "مشتبكة،",
+       "واقرأ", "فيها",
+       "بسورتين",
+       "طويلتين", "من",
+       "المفصل." ])
+u10_text = u10_text′
+
+pub u167_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 135) (Option-some-con [ "قال:", "وسئل", "مالك",
+       "عن", "رجل", "جنب،",
+       "وضع", "له", "ماء",
+       "يغتسل", "به،",
+       "فسها،", "فأدخل",
+       "أصبعه", "فيه،",
+       "ليعرف", "حر",
+       "الماء", "من", "برده.",
+       "فقال", "مالك:", "إن",
+       "لم", "يكن", "أصاب",
+       "أصابعه", "أذى،",
+       "فلا", "أرى", "ذلك",
+       "ينجس", "عليه",
+       "الماء", "." ])
+u167_text = u167_text′
+
+pub u139_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 112) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "عروة",
+       "بن", "الزبير،", "عن",
+       "عائشة", "أم",
+       "المؤمنين", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "كان",
+       "يغتسل", "من", "إناء",
+       "-", "هو", "الفرق", "-", "من",
+       "الجنابة." ])
+u139_text = u139_text′
+
+pub u85_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 69) (Option-some-con [ "مالك،", "عن", "سهيل",
+       "بن", "أبي", "صالح،",
+       "عن", "أبيه،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«إذا",
+       "توضأ", "العبد",
+       "المسلم", "-", "أو",
+       "المؤمن", "-", "فغسل",
+       "وجهه،", "خرجت", "من",
+       "وجهه", "كل", "خطيئة",
+       "نظر", "إليها",
+       "بعينيه", "مع",
+       "الماء", "-", "أو", "مع",
+       "آخر", "قطر",
+       "الماء،", "أو", "نحو",
+       "هذا.", "فإذا", "غسل",
+       "يديه،", "خرجت", "من",
+       "يديه", "كل", "خطيئة",
+       "بطشتها", "يداه",
+       "مع", "الماء", "-", "أو",
+       "مع", "آخر", "قطر",
+       "الماء", "-", "حتى",
+       "يخرج", "نقيا", "من",
+       "الذنوب»." ])
+u85_text = u85_text′
+
+pub u185_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 149) (Option-some-con [ "مالك،", "عن",
+       "ربيعة", "بن", "أبي",
+       "عبد", "الرحمن،",
+       "أن", "عائشة،", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "كانت",
+       "مضطجعة", "مع",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "في", "ثوب",
+       "واحد،", "وأنها",
+       "وثبت", "وثبة",
+       "شديدة.", "فقال",
+       "لها", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم:", "«ما", "لك؟",
+       "لعلك", "نفست»", "،",
+       "يعني", "الحيضة", ".",
+       "قالت:", "نعم.", "قال:",
+       "«شدي", "على", "نفسك",
+       "إزارك،", "ثم",
+       "عودي", "إلى",
+       "مضجعك»", "." ])
+u185_text = u185_text′
+
+pub u9_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 6) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "مولى",
+       "عبد", "الله", "بن",
+       "عمر،", "أن", "عمر",
+       "بن", "الخطاب", "كتب",
+       "إلى", "عماله:", "إن",
+       "أهم", "أمركم",
+       "عندي", "الصلاة،",
+       "من", "حفظها",
+       "وحافظ", "عليها،",
+       "حفظ", "دينه،", "ومن",
+       "ضيعها،", "فهو",
+       "لما", "سواها",
+       "أضيع.", "ثم", "كتب:",
+       "أن", "صلوا",
+       "الظهر،", "إذا",
+       "كان", "الفيء",
+       "ذراعا،", "إلى", "أن",
+       "يكون", "ظل", "أحدكم",
+       "مثله،",
+       "والعصر،",
+       "والشمس",
+       "مرتفعة،",
+       "بيضاء", "نقية،",
+       "قدر", "ما", "يسير",
+       "الراكب",
+       "فرسخين", "أو",
+       "ثلاثة،", "قبل",
+       "غروب", "الشمس.",
+       "والمغرب،", "إذا",
+       "غربت", "الشمس.",
+       "والعشاء،", "إذا",
+       "غاب", "الشفق،",
+       "إلى", "ثلث",
+       "الليل،", "فمن",
+       "نام", "فلا", "نامت",
+       "عينه،", "فمن", "نام",
+       "فلا", "نامت",
+       "عينه،", "فمن", "نام",
+       "فلا", "نامت", "عينه.",
+       "والصبح،",
+       "والنجوم",
+       "بادية", "مشتبكة." ])
+u9_text = u9_text′
+
+pub u82_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 66) (Option-some-con [ "مالك،", "عن",
+       "العلاء", "بن", "عبد",
+       "الرحمن،", "عن",
+       "أبيه،", "عن", "أبي",
+       "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "خرج", "إلى",
+       "المقبرة", "،",
+       "فقال:", "«السلام",
+       "عليكم", "دار", "قوم",
+       "مؤمنين،", "وإنا",
+       "إن", "شاء", "الله،",
+       "بكم", "لاحقون.",
+       "وددت", "أني", "قد",
+       "رأيت",
+       "إخواننا»،",
+       "فقالوا:", "يا",
+       "رسول", "الله،",
+       "ألسنا",
+       "بإخوانك؟", "قال:",
+       "«بل", "أنتم",
+       "أصحابي.",
+       "وإخواننا",
+       "الذين", "لم",
+       "يأتوا", "بعد.",
+       "وأنا", "فرطهم",
+       "على", "الحوض»،",
+       "فقالوا:", "يا",
+       "رسول", "الله،",
+       "كيف", "تعرف", "من",
+       "يأتي", "بعدك", "من",
+       "أمتك؟", "قال:",
+       "«أرأيت", "لو", "كان",
+       "لرجل", "خيل", "غر،",
+       "محجلة،", "في", "خيل",
+       "دهم", "بهم،", "ألا",
+       "يعرف", "خيله؟»",
+       "قالوا:", "بلى،", "يا",
+       "رسول", "الله،",
+       "قال:", "«فإنهم",
+       "يأتون", "يوم",
+       "القيامة،", "غرا",
+       "محجلين،", "من",
+       "الوضوء.", "وأنا",
+       "فرطهم", "على",
+       "الحوض.", "فلا",
+       "يذادن", "رجل", "عن",
+       "حوضي،", "كما",
+       "يذاد", "البعير",
+       "الضال،",
+       "أناديهم:", "ألا",
+       "هلم،", "ألا", "هلم،",
+       "ألا", "هلم،",
+       "فيقال:", "إنهم", "قد",
+       "بدلوا", "بعدك.",
+       "فأقول:", "فسحقا.",
+       "فسحقا.", "فسحقا»." ])
+u82_text = u82_text′
+
+pub u115_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 94) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الرحمن", "بن",
+       "المجبر،", "أنه",
+       "رأى", "سالم", "بن",
+       "عبد", "الله", "يخرج",
+       "من", "أنفه", "الدم",
+       "،", "حتى", "تختضب",
+       "أصابعه،", "[ثم",
+       "يفتله]", "،", "ثم",
+       "يصلي،", "ولا",
+       "يتوضأ." ])
+u115_text = u115_text′
+
+pub u15_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 12) (Option-some-con [ "مالك،", "عن",
+       "ربيعة", "بن", "أبي",
+       "عبد", "الرحمن،",
+       "عن", "القاسم", "بن",
+       "محمد،", "أنه", "قال:",
+       "ما", "أدركت",
+       "الناس", "إلا", "وهم",
+       "يصلون", "الظهر",
+       "بعشي." ])
+u15_text = u15_text′
+
+pub u127_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 102) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الله", "بن", "أبي",
+       "بكر", "بن", "محمد",
+       "بن", "عمرو", "بن",
+       "حزم", "،", "أنه", "سمع",
+       "عروة", "بن",
+       "الزبير", "يقول:",
+       "دخلت", "على",
+       "مروان", "بن",
+       "الحكم،",
+       "فتذاكرنا", "ما",
+       "يكون", "منه",
+       "الوضوء.", "فقال",
+       "مروان:", "ومن", "مس",
+       "الذكر", "الوضوء.",
+       "قال", "عروة:", "ما",
+       "علمت", "بهذا", ".",
+       "فقال", "مروان", "بن",
+       "الحكم:",
+       "أخبرتني", "بسرة",
+       "بنت", "صفوان،",
+       "أنها", "سمعت",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "يقول:",
+       "«إذا", "مس", "أحدكم",
+       "ذكره", "فليتوضأ»",
+       "." ])
+u127_text = u127_text′
+
+pub u209_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 168) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "أنه",
+       "قال:", "دخل",
+       "أعرابي",
+       "المسجد،", "فكشف",
+       "عن", "فرجه",
+       "ليبول،", "فصاح",
+       "الناس", "به،", "حتى",
+       "علا", "الصوت.",
+       "فقال", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم:",
+       "«اتركوه»،",
+       "فتركوه،", "فبال", ".",
+       "ثم", "أمر", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم",
+       "بذنوب", "من", "ماء،",
+       "فصب", "على", "ذلك",
+       "المكان." ])
+u209_text = u209_text′
+
+pub u62_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 49) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "عن",
+       "محمد", "بن",
+       "إبراهيم", "بن",
+       "الحارثالتيمي،",
+       "عن", "يحيى", "بن",
+       "عبد", "الرحمن", "بن",
+       "حاطب،", "أن", "عمر",
+       "بن", "الخطاب", "خرج",
+       "في", "ركب،", "فيهم",
+       "عمرو", "بن",
+       "العاصي", "،", "حتى",
+       "وردوا", "حوضا.",
+       "فقال", "عمرو", "بن",
+       "العاصي", "لصاحب",
+       "الحوض:", "يا", "صاحب",
+       "الحوض،", "هل", "ترد",
+       "حوضك", "السباع؟",
+       "فقال", "عمر", "بن",
+       "الخطاب:", "يا",
+       "صاحب", "الحوض،",
+       "لا", "تخبرنا،",
+       "فإنا", "نرد", "على",
+       "السباع،", "وترد",
+       "علينا." ])
+u62_text = u62_text′
+
+pub u69_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 55) (Option-some-con [ "قال", "يحيى:", "و", "سئل",
+       "مالك،", "هل", "في",
+       "القيء", "وضوء؟",
+       "قال:", "لا.", "ولكن،",
+       "ليتمضمض", "من",
+       "ذلك،", "وليغسل",
+       "فاه،", "وليس",
+       "عليه", "وضوء." ])
+u69_text = u69_text′
+
+pub u112_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 92) (Option-some-con [ "مالك،", "عن", "يزيد",
+       "بن", "عبد", "الله",
+       "بن", "قسيط",
+       "الليثي،", "أنه",
+       "رأى", "سعيد", "بن",
+       "المسيب", "رعف",
+       "وهو", "يصلي،",
+       "فأتى", "حجرة", "أم",
+       "سلمة،", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "فأتي",
+       "بوضوء", "فتوضأ.",
+       "ثم", "رجع", "فبنى",
+       "على", "ما", "قد", "صلى." ])
+u112_text = u112_text′
+
+pub u45_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 34) (Option-some-con [ "مالك،", "عن", "عمرو",
+       "بن", "يحيى",
+       "المازني،", "عن",
+       "أبيه،", "أنه", "قال",
+       "لعبد", "الله", "بن",
+       "زيد", "بن", "عاصم", "،",
+       "وهو", "جد", "عمرو",
+       "بن", "يحيى،", "وكان",
+       "من", "أصحاب", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم:", "هل",
+       "تستطيع", "أن",
+       "تريني", "كيف", "كان",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "يتوضأ؟",
+       "قال", "عبد", "الله",
+       "بن", "زيد:", "نعم.",
+       "فدعا", "بوضوء.",
+       "فأفرغ", "على",
+       "يديه", "،", "فغسل",
+       "يديه", "مرتين",
+       "مرتين", "،", "ثم",
+       "مضمض،",
+       "واستنثر",
+       "ثلاثا.", "ثم", "غسل",
+       "وجهه", "ثلاثا.", "ثم",
+       "غسل", "يديه",
+       "مرتين", "مرتين،",
+       "إلى",
+       "المرفقين،", "ثم",
+       "مسح", "رأسه",
+       "بيديه،", "فأقبل",
+       "بهما", "وأدبر،",
+       "بدأ", "بمقدم",
+       "رأسه،", "ثم", "ذهب",
+       "بهما", "إلى",
+       "قفاه،", "ثم",
+       "ردهما،", "حتى",
+       "رجع", "إلى",
+       "المكان", "الذي",
+       "بدأ", "منه،", "ثم",
+       "غسل", "رجليه." ])
+u45_text = u45_text′
+
+pub u89_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 73) (Option-some-con [ "مالك،", "عن", "أبي",
+       "الزناد،", "عن",
+       "الأعرج،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«إذا",
+       "شرب", "الكلب", "في",
+       "إناء", "أحدكم",
+       "فليغسله", "سبع",
+       "مرات»." ])
+u89_text = u89_text′
+
+pub u78_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 63) (Option-some-con [ "مالك", "عن", "محمد",
+       "بن", "المنكدر،",
+       "أن", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم،", "دعي",
+       "لطعام،", "فقرب",
+       "إليه", "خبز",
+       "ولحم،", "فأكل",
+       "منه،", "ثم", "توضأ",
+       "ثم", "صلى.", "ثم", "أتي",
+       "بفضل", "ذلك",
+       "الطعام،", "فأكل",
+       "منه", "ثم", "صلى",
+       "ولم", "يتوضأ." ])
+u78_text = u78_text′
+
+pub u102_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 84) (Option-some-con [ "مالك،", "عن", "سعيد",
+       "بن", "عبد", "الرحمن",
+       "بن", "رقيش",
+       "الأشعري،", "أنه",
+       "قال:", "رأيت", "أنس",
+       "بن", "مالك", "أتى",
+       "قباء", "فبال.", "ثم",
+       "أتي", "بوضوء",
+       "فتوضأ.", "فغسل",
+       "وجهه", "ويديه",
+       "إلى", "المرفقين.",
+       "ومسح", "برأسه.",
+       "ومسح", "على",
+       "الخفين.", "ثم", "جاء",
+       "المسجد", "فصلى." ])
+u102_text = u102_text′
+
+pub u128_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 103) (Option-some-con [ "مالك،", "عن",
+       "إسماعيل", "بن",
+       "محمد", "بن", "سعد",
+       "بن", "أبي", "وقاص،",
+       "عن", "مصعب", "بن",
+       "سعد", "بن", "أبي",
+       "وقاص،", "أنه", "قال:",
+       "كنت", "أمسك",
+       "المصحف", "على",
+       "سعد", "بن", "أبي",
+       "وقاص،",
+       "فاحتككت.", "فقال",
+       "لي", "سعد:", "لعلك",
+       "مسست", "ذكرك؟",
+       "قال،", "قلت:", "نعم.",
+       "فقال:", "فقم،",
+       "فتوضأ.", "فقمت،",
+       "فتوضأت،", "ثم",
+       "رجعت." ])
+u128_text = u128_text′
+
+pub u154_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 124) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "زييد", "بن",
+       "الصلت،", "أنه",
+       "قال:", "خرجت", "مع",
+       "عمر", "بن", "الخطاب",
+       "إلى", "الجرف", "،",
+       "فنظر", "فإذا", "هو",
+       "قد", "احتلم", "،",
+       "وصلى", "ولم",
+       "يغتسل.", "فقال:",
+       "والله", "ما",
+       "أراني", "إلا", "قد",
+       "احتلمت", "وما",
+       "شعرت،", "وصليت",
+       "وما", "اغتسلت.",
+       "قال:", "فاغتسل،",
+       "وغسل", "ما", "رأى",
+       "في", "ثوبه،", "ونضح",
+       "ما", "لم", "ير.", "وأذن",
+       "أو", "أقام.", "ثم",
+       "صلى", "بعد",
+       "ارتفاع", "الضحى",
+       "متمكنا." ])
+u154_text = u154_text′
+
+pub u130_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 105) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "أنه", "كان",
+       "يقول:", "من", "مس",
+       "ذكره", "فقد", "وجب",
+       "عليه", "الوضوء", "." ])
+u130_text = u130_text′
+
+pub u8_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 5) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "عن",
+       "عطاء", "بن", "يسار",
+       "وعن", "بسر", "بن",
+       "سعيد", "وعن",
+       "الأعرج،", "كلهم",
+       "يحدثه", "عن", "أبي",
+       "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«من",
+       "أدرك", "ركعة", "من",
+       "الصبح،", "قبل", "أن",
+       "تطلع", "الشمس",
+       "فقد", "أدرك",
+       "الصبح،", "ومن",
+       "أدرك", "ركعة", "من",
+       "العصر", "قبل", "أن",
+       "تغرب", "الشمس",
+       "فقد", "أدرك",
+       "العصر»." ])
+u8_text = u8_text′
+
+pub u56_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 44) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "أن",
+       "تفسير", "هذه",
+       "الآية", "{يا", "أيها",
+       "الذين", "آمنوا",
+       "إذا", "قمتم", "إلى",
+       "الصلوة",
+       "فاغسلوا",
+       "وجوهكم",
+       "وأيديكم", "إلى",
+       "المرافق",
+       "وامسحوا",
+       "برءوسكم",
+       "وأرجلكم", "إلى",
+       "الكعبين}", "أن",
+       "ذلك", "إذا", "قمتم",
+       "من", "المضاجع،",
+       "يعني", "النوم." ])
+u56_text = u56_text′
+
+pub u55_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 43) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "أن",
+       "عمر", "بن", "الخطاب",
+       "قال:", "إذا", "نام",
+       "أحدكم", "مضطجعا",
+       "فليتوضأ." ])
+u55_text = u55_text′
+
+pub u14_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 11) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "أنس",
+       "بن", "مالك،", "قال:",
+       "كنا", "نصلي",
+       "العصر،", "ثم",
+       "يذهب", "الذاهب",
+       "إلى", "قباء",
+       "فيأتيهم",
+       "والشمس",
+       "مرتفعة." ])
+u14_text = u14_text′
+
+pub u7_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 4) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "عن",
+       "عمرة", "بنت", "عبد",
+       "الرحمن،", "عن",
+       "عائشة", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "أنها",
+       "قالت:", "إن", "كان",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "ليصلي",
+       "الصبح،",
+       "فينصرف",
+       "النساء",
+       "متلففات",
+       "بمروطهن،", "ما",
+       "يعرفن", "من",
+       "الغلس." ])
+u7_text = u7_text′
+
+pub u93_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 76) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "جابر",
+       "بن", "عبد", "الله",
+       "الأنصاري،",
+       "سئل", "عن", "المسح",
+       "على", "العمامة،",
+       "فقال:", "لا.", "حتى",
+       "يمسح", "الشعر",
+       "بالماء." ])
+u93_text = u93_text′
+
+pub u101_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 83) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "بال", "بالسوق.", "ثم",
+       "توضأ،", "وغسل",
+       "وجهه،", "ويديه،",
+       "و", "مسح", "برأسه.",
+       "ثم", "دعي", "لجنازة",
+       "ليصليعليها",
+       "حين", "دخل",
+       "المسجد،", "فمسح",
+       "على", "خفيه،", "ثم",
+       "صلى", "عليها." ])
+u101_text = u101_text′
+
+pub u195_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 157) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن",
+       "عائشة", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "أنها",
+       "قالت:", "كنت", "أرجل",
+       "رأس", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "وأنا",
+       "حائض." ])
+u195_text = u195_text′
+
+pub u135_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 109) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "عبد",
+       "الله", "بن", "مسعود",
+       "كان", "يقول:", "من",
+       "قبلة", "الرجل",
+       "امرأته",
+       "الوضوء", "." ])
+u135_text = u135_text′
+
+pub u161_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 130) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن", "زينب",
+       "بنت", "أبي", "سلمة،",
+       "عن", "أم", "سلمة،",
+       "زوج", "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "أنها",
+       "قالت:", "جاءت", "أم",
+       "سليم", "،", "امرأة",
+       "أبي", "طلحة",
+       "الأنصاري،",
+       "إلى", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم،", "فقالت:",
+       "يا", "رسول", "الله،",
+       "إن", "الله", "لا",
+       "يستحيي", "من",
+       "الحق،", "هل", "على",
+       "المرأة", "من", "غسل",
+       "إذا", "هي",
+       "احتلمت؟", "فقال", ":",
+       "«نعم.", "إذا", "رأت",
+       "الماء»." ])
+u161_text = u161_text′
+
+pub u38_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 29) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "عن",
+       "عطاء", "بن", "يسار،",
+       "أن", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "قال:", "«إن",
+       "شدة", "الحر", "من",
+       "فيح", "جهنم،",
+       "فإذا", "اشتد",
+       "الحر", "فأبردوا",
+       "عن", "الصلاة».",
+       "وقال:", "«اشتكت",
+       "النار", "إلى",
+       "ربها،", "فقالت:",
+       "يا", "رب،", "أكل",
+       "بعضي", "بعضا.",
+       "فأذن", "لها",
+       "بنفسين", "في", "كل",
+       "عام:", "نفس", "في",
+       "الشتاء،", "ونفس",
+       "في", "الصيف»." ])
+u38_text = u38_text′
+
+pub u122_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 99) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "عن",
+       "جندب", "،", "مولى",
+       "عبد", "الله", "بن",
+       "عياش", "،", "أنه",
+       "قال:", "سألت", "عبد",
+       "الله", "بن", "عمر",
+       "عن", "المذي،",
+       "فقال:", "إذا",
+       "وجدته،", "فاغسل",
+       "فرجك،", "وتوضأ",
+       "وضوءك", "للصلاة." ])
+u122_text = u122_text′
+
+pub u207_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 167) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "عبيد",
+       "الله", "بن", "عبد",
+       "الله", "بن", "عتبة",
+       "بن", "مسعود،", "عن",
+       "أم", "قيس", "بنت",
+       "محصن،", "أنها",
+       "أتت", "بابن", "لها",
+       "صغير", "-", "لم", "يأكل",
+       "الطعام", "-", "إلى",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "فأجلسه",
+       "في", "حجره،", "فبال",
+       "على", "ثوبه،",
+       "فدعا", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم",
+       "بماء،", "فنضحه",
+       "ولم", "يغسله." ])
+u207_text = u207_text′
+
+pub u32_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 25) (Option-some-con [ "قال", "مالك:",
+       "الشفق", "الحمرة",
+       "التي", "في",
+       "المغرب.", "فإذا",
+       "ذهبت", "الحمرة،",
+       "فقد", "وجبت", "صلاة",
+       "العشاء،",
+       "وخرجت", "من", "وقت",
+       "المغرب." ])
+u32_text = u32_text′
+
+pub u114_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 93) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الرحمن", "بن",
+       "حرملة",
+       "الأسلمي،", "أنه",
+       "قال:", "رأيت", "سعيد",
+       "بن", "المسيب",
+       "يرعف،", "فيخرج",
+       "منه", "الدم،", "حتى",
+       "تختضب", "أصابعه",
+       "من", "الدم", "الذي",
+       "يخرج", "من", "أنفه،",
+       "ثم", "يصلي،", "ولا",
+       "يتوضأ." ])
+u114_text = u114_text′
+
+pub u31_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 24) (Option-some-con [ "قال", "يحيى:", "قال",
+       "مالك:", "من", "أدركه",
+       "الوقت", "وهو", "في",
+       "سفر،", "فأخر",
+       "الصلاة", "ساهيا",
+       "أو", "ناسيا،", "حتى",
+       "قدم", "على", "أهله،",
+       "إنه", "إن", "كان",
+       "قدم", "على", "أهله",
+       "وهو", "في", "الوقت،",
+       "فإنه", "يصلي",
+       "صلاة", "المقيم.",
+       "وإن", "كان", "قدم",
+       "وقد", "ذهب",
+       "الوقت،",
+       "فليصلي", "صلاة",
+       "المسافر.", "لأنه",
+       "إنما", "يقضي", "مثل",
+       "الذي", "كان", "عليه.",
+       "قال", "مالك:", "وهذا",
+       "الأمر", "الذي",
+       "أدركت", "عليه",
+       "الناس،", "وأهل",
+       "العلم", "ببلدنا", "." ])
+u31_text = u31_text′
+
+pub u17_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 13) (Option-some-con [ "مالك،", "عن", "عمه",
+       "أبي", "سهيل", "بن",
+       "مالك،", "عن",
+       "أبيه،", "أنه", "قال:",
+       "كنت", "أرى", "طنفسة",
+       "لعقيل", "بن", "أبي",
+       "طالب", "،", "يوم",
+       "الجمعة،", "تطرح",
+       "إلى", "جدار",
+       "المسجد",
+       "الغربي.", "فإذا",
+       "غشي", "الطنفسة",
+       "كلها", "ظل",
+       "الجدار،", "خرج",
+       "عمر", "بن",
+       "الخطاب،", "فصلى",
+       "الجمعة.", "قال:",
+       "ثم", "نرجع", "بعد",
+       "صلاة", "الجمعة",
+       "فنقيل", "قائلة",
+       "الضحاء." ])
+u17_text = u17_text′
+
+pub u145_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 117) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "عن",
+       "سعيد", "بن",
+       "المسيب،", "أن",
+       "أبا", "موسى",
+       "الأشعري", "أتى",
+       "عائشة،", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "فقال",
+       "لها:", "لقد", "شق",
+       "علي", "اختلاف",
+       "أصحاب", "رسول",
+       "الله", "في", "أمر",
+       "إني", "لأعظم", "أن",
+       "أستقبلك", "به.",
+       "فقالت:", "ما", "هو؟",
+       "ما", "كنت", "سائلا",
+       "عنه", "أمك،",
+       "فاسألني", "عنه.",
+       "فقال:", "الرجل",
+       "يصيب", "أهله", "ثم",
+       "يكسل", "ولا",
+       "ينزل؟", "فقالت:",
+       "إذا", "جاوز",
+       "الختان",
+       "الختان،", "فقد",
+       "وجب", "الغسل.",
+       "فقال", "أبو", "موسى",
+       "الأشعري:", "لا",
+       "أسأل", "عن", "هذا",
+       "أحدا،", "بعدك",
+       "أبدا." ])
+u145_text = u145_text′
+
+pub u60_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 47) (Option-some-con [ "مالك،", "عن",
+       "صفوان", "بن",
+       "سليم،", "عن", "سعيد",
+       "بن", "سلمة،", "من",
+       "آل", "بني", "الأزرق",
+       "عن", "المغيرة", "بن",
+       "أبي", "بردة", "-", "وهو",
+       "من", "بني", "عبد",
+       "الدار", "-", "أنه",
+       "أخبره،", "أنه",
+       "سمع", "أبا", "هريرة",
+       "يقول:", "جاء", "رجل",
+       "إلى", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم،", "فقال:", "يا",
+       "رسول", "الله!", "إنا",
+       "نركب", "البحر،",
+       "ونحمل", "معنا",
+       "القليل", "من",
+       "الماء،", "فإن",
+       "توضأنا", "به",
+       "عطشنا،",
+       "أفنتوضأ", "من",
+       "ماء", "البحر؟",
+       "فقال", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم:", ":", "«هو",
+       "الطهور", "ماؤه،",
+       "الحل", "ميتته»", "." ])
+u60_text = u60_text′
+
+pub u134_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 108) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "سالم",
+       "بن", "عبد", "الله،",
+       "عن", "أبيه", "عبد",
+       "الله", "بن", "عمر،",
+       "أنه", "كان", "يقول:",
+       "قبلة", "الرجل",
+       "امرأته،",
+       "وجسها", "بيده،",
+       "من", "الملامسة.",
+       "فمن", "قبل",
+       "امرأته،", "أو",
+       "جسها", "بيده،",
+       "فعليه", "الوضوء", "." ])
+u134_text = u134_text′
+
+pub u198_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 159) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن",
+       "عائشة", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "أنها",
+       "قالت:", "قالت",
+       "فاطمة", "بنت", "أبي",
+       "حبيش:", "يا", "رسول",
+       "الله،", "إني", "لا",
+       "أطهر،", "أفأدع",
+       "الصلاة؟", "فقال",
+       "لها", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم:", "«إنما",
+       "ذلك", "عرق،", "وليس",
+       "بالحيضة،",
+       "فإذا", "أقبلت",
+       "الحيضة",
+       "فاتركي",
+       "الصلاة.", "فإذا",
+       "ذهب", "قدرها،",
+       "فاغسلي", "الدم",
+       "عنك", "وصلي»." ])
+u198_text = u198_text′
+
+pub u71_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 56) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "عن",
+       "عطاء", "بن", "يسار،",
+       "عن", "عبد", "الله",
+       "بن", "عباس،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "أكل", "كتف",
+       "شاة،", "ثم", "صلى",
+       "ولم", "يتوضأ." ])
+u71_text = u71_text′
+
+pub u186_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 150) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عبد",
+       "الله", "بن", "عمر", "،",
+       "أرسل", "إلى",
+       "عائشة،",
+       "يسألها:", "هل",
+       "يباشر", "الرجل",
+       "امرأته", "وهي",
+       "حائض؟", "فقال:",
+       "لتشد", "إزارها",
+       "على", "أسفلها،",
+       "ثم", "يباشرها", "إن",
+       "شاء." ])
+u186_text = u186_text′
+
+pub u42_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 32) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "سعيد",
+       "بن", "المسيب،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«من",
+       "أكل", "هذه",
+       "الشجرة،", "فلا",
+       "يقرب", "مساجدنا",
+       "،", "يؤذينا", "بريح",
+       "الثوم»." ])
+u42_text = u42_text′
+
+pub u6_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 3) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم", "،", "عن",
+       "عطاء", "بن", "يسار،",
+       "أنه", "قال:", "جاء",
+       "رجل", "إلى", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "فسأله", "عن", "وقت",
+       "صلاة", "الصبح،",
+       "قال:", "فسكت", "عنه",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم.", "حتى", "إذا",
+       "كان", "من", "الغد",
+       "صلى", "الصبح", "حين",
+       "طلع", "الفجر.", "ثم",
+       "صلى", "الصبح", "من",
+       "الغد", "بعد", "أن",
+       "أسفر.", "ثم", "قال:",
+       "«أين", "السائل", "عن",
+       "وقت", "الصلاة»", "؟",
+       "قال:", "ها", "أنذا",
+       "يا", "رسول", "الله،",
+       "قال:", "«ما", "بين",
+       "هذين", "وقت»." ])
+u6_text = u6_text′
+
+pub u39_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 30) (Option-some-con [ "مالك", "عن", "عبد",
+       "الله", "بن", "يزيد",
+       "،", "مولى", "الأسود",
+       "بن", "سفيان،", "عن",
+       "أبي", "سلمة", "بن",
+       "عبد", "الرحمن",
+       "وعن", "محمد", "بن",
+       "عبد", "الرحمن", "بن",
+       "ثوبان،", "عن", "أبي",
+       "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«إذا",
+       "اشتد", "الحر",
+       "فأبردوا", "عن",
+       "الصلاة،", "فإن",
+       "شدة", "الحر", "من",
+       "فيح", "جهنم».",
+       "وذكر:", "«أن",
+       "النار", "اشتكت",
+       "إلى", "ربها،",
+       "فأذن", "لها", "في",
+       "كل", "عام", "بنفسين:",
+       "نفس", "في", "الشتاء",
+       "ونفس", "في",
+       "الصيف»." ])
+u39_text = u39_text′
+
+pub u146_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 118) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "عن",
+       "عبد", "الله", "بن",
+       "كعب،", "مولى",
+       "عثمان", "بن",
+       "عفان،", "أن",
+       "محمود", "بن", "لبيد",
+       "الأنصاري،",
+       "سأل", "زيد", "بن",
+       "ثابت،", "عن",
+       "الرجل", "يصيب",
+       "أهله", "ثم", "يكسل",
+       "ولا", "ينزل؟",
+       "فقال", "زيد:",
+       "يغتسل.", "فقال", "له",
+       "محمود:", "إن", "أبي",
+       "بن", "كعب،", "كان",
+       "لا", "يرى", "الغسل.",
+       "فقال", "له", "زيد:",
+       "إن", "أبي", "بن", "كعب",
+       "نزع", "عن", "ذلك",
+       "قبل", "أن", "يموت", "." ])
+u146_text = u146_text′
+
+pub u184_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 148) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "أن",
+       "رجلا", "سأل", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "فقال:", "ما", "يحل",
+       "لي", "من", "امرأتي",
+       "وهي", "حائض؟",
+       "فقال", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم:",
+       "«لتشد", "عليها",
+       "إزارها،", "ثم",
+       "شأنك", "بأعلاها»." ])
+u184_text = u184_text′
+
+pub u103_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 85) (Option-some-con [ "قال", "يحيى:", "سئل",
+       "مالك", "عن", "رجل",
+       "توضأ", "وضوء",
+       "الصلاة،", "ثم",
+       "لبس", "خفيه،", "ثم",
+       "بال،", "ثم",
+       "نزعهما،", "ثم",
+       "ردهما", "في",
+       "رجليه.",
+       "أيستأنف",
+       "الوضوء؟", "قال:",
+       "لينزع", "خفيه،",
+       "ثم", "ليتوضأ،",
+       "وليغسل", "رجليه.",
+       "وإنما", "يمسح",
+       "على", "الخفين،",
+       "من", "أدخل", "رجليه",
+       "في", "الخفين",
+       "وهما", "طاهرتان",
+       "بطهر", "الوضوء،",
+       "فلا", "يمسح", "على",
+       "الخفين", "..", "فأما",
+       "من", "أدخل", "رجليه",
+       "في", "الخفين",
+       "وهما", "غير",
+       "طاهرتين", "بطهر",
+       "الوضوء،", "فلا",
+       "يمسح", "على",
+       "الخفين." ])
+u103_text = u103_text′
+
+pub u204_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 165) (Option-some-con [ "قال", "يحيى", "،",
+       "وقال", "مالك:",
+       "الأمر", "عندنا",
+       "في",
+       "المستحاضة،",
+       "على", "حديث", "هشام",
+       "بن", "عروة", "عن",
+       "أبيه.", "وهو", "أحب",
+       "ما", "سمعت", "إلي",
+       "في", "ذلك." ])
+u204_text = u204_text′
+
+pub u194_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 156) (Option-some-con [ "مالك،", "أنه", "سأل",
+       "ابن", "شهاب،", "عن",
+       "المرأة",
+       "الحامل", "ترى",
+       "الدم.", "قال:", "تكف",
+       "عن", "الصلاة.", "قال",
+       "يحيى", "قال", "مالك:",
+       "وذلك", "الأمر",
+       "عندنا." ])
+u194_text = u194_text′
+
+pub u170_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 137) (Option-some-con [ "قال", "يحيى:", "سئل",
+       "مالك", "عن", "رجل",
+       "تيمم", "لصلاة",
+       "حضرت،", "ثم", "حضرت",
+       "صلاة", "أخرى،",
+       "أيتيمم", "لها", "أم",
+       "يكفيه", "تيممه",
+       "ذلك؟", "فقال:", "بل",
+       "يتيمم", "لكل",
+       "صلاة.", "لأن", "عليه",
+       "أن", "يبتغي",
+       "الماء", "لكل",
+       "صلاة.", "فمن",
+       "ابتغى", "الماء",
+       "فلم", "يجده،",
+       "فإنه", "يتيمم." ])
+u170_text = u170_text′
+
+pub u169_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 136) (Option-some-con [ "مالك،", "عن", "عبد",
+       "الرحمن", "بن",
+       "القاسم،", "عن",
+       "أبيه،", "عن",
+       "عائشة", "أم",
+       "المؤمنين،",
+       "أنها", "قالت:",
+       "خرجنا", "مع", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "في",
+       "بعض", "أسفاره،",
+       "حتى", "إذا", "كنا",
+       "بالبيداء،", "أو",
+       "بذات", "الجيش،",
+       "انقطع", "عقد", "لي.",
+       "فأقام", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "على",
+       "التماسه.",
+       "وأقام", "الناس",
+       "معه.", "وليسوا",
+       "على", "ماء.", "وليس",
+       "معهم", "ماء.", "فأتى",
+       "الناس", "إلى", "أبي",
+       "بكر", "الصديق،",
+       "فقالوا:", "ألا",
+       "ترى", "ما", "صنعت",
+       "عائشة؟", "أقامت",
+       "برسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم،",
+       "وبالناس",
+       "وليسوا", "على",
+       "ماء.", "وليس", "معهم",
+       "ماء.", "قالت:",
+       "فجاء", "أبو", "بكر",
+       "ورسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "واضع",
+       "رأسه", "على",
+       "فخذي،", "قد", "نام.",
+       "فقال:", "حبست",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "والناس",
+       "وليسوا", "على",
+       "ماء.", "وليس", "معهم",
+       "ماء.", "قالت",
+       "عائشة:",
+       "فعاتبني", "أبو",
+       "بكر،", "وقال", "ما",
+       "شاء", "الله", "أن",
+       "يقول.", "وجعل",
+       "يطعن", "بيده", "في",
+       "خاصرتي.", "فلا",
+       "يمنعني", "من",
+       "التحرك", "إلا",
+       "مكان", "رأس", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "على",
+       "فخذي.", "فنام",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "حتى", "أصبح",
+       "على", "غير", "ماء.",
+       "فأنزل", "الله",
+       "تبارك", "وتعالى",
+       "آية", "التيمم.",
+       "فقال", "أسيد", "بن",
+       "الحضير:", "ما", "هي",
+       "بأول", "بركتكم",
+       "يا", "آل", "أبي", "بكر.",
+       "قالت:", "فبعثنا",
+       "البعير", "الذي",
+       "كنت", "عليه،",
+       "فوجدنا", "العقد",
+       "تحته." ])
+u169_text = u169_text′
+
+pub u202_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 163) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "أنه", "قال:",
+       "ليس", "على",
+       "المستحاضة",
+       "إلا", "أن", "تغتسل",
+       "غسلا", "واحدا،",
+       "ثم", "تتوضأ", "بعد",
+       "ذلك", "لكل", "صلاة." ])
+u202_text = u202_text′
+
+pub u111_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 91) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "عبد",
+       "الله", "بن", "عباس،",
+       "كان", "يرعف",
+       "فيخرج", "فيغسل",
+       "الدم", "،", "ثم",
+       "يرجع", "فيبني",
+       "على", "ما", "قد", "صلى." ])
+u111_text = u111_text′
+
+pub u124_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 100) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "عن",
+       "سعيد", "بن",
+       "المسيب،", "أنه",
+       "سمعه،", "ورجل",
+       "يسأله،", "فقال:",
+       "إني", "لأجد",
+       "البلل", "وأنا",
+       "أصلي،",
+       "أفأنصرف؟",
+       "فقال", "له", "سعيد:",
+       "لو", "سال", "على",
+       "فخذي", "ما",
+       "انصرفت", "حتى",
+       "أقضي", "صلاتي", "." ])
+u124_text = u124_text′
+
+pub u35_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 27) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "سعيد",
+       "بن", "المسيب", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "حين", "قفل",
+       "من", "خيبر،", "أسرى.",
+       "حتى", "إذا", "كان",
+       "من", "آخر", "الليل،",
+       "عرس.", "وقال",
+       "لبلال:", "«اكلأ",
+       "لنا", "الصبح»،",
+       "ونام", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم",
+       "وأصحابه", ".", "وكلأ",
+       "بلال", "ما", "قدر",
+       "له.", "ثم", "استسند",
+       "إلى", "راحلته،",
+       "وهو", "مقابل",
+       "الفجر", "،",
+       "فغلبته",
+       "عيناه،", "فلم",
+       "يستيقظ", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "ولا", "بلال،", "ولا",
+       "أحد", "من", "الركب،",
+       "حتى", "ضربتهم",
+       "الشمس.", "ففزع",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم.", "فقال",
+       "بلال:", "يا", "رسول",
+       "الله،", "أخذ",
+       "بنفسي", "الذي",
+       "أخذ", "بنفسك.",
+       "فقال", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم:",
+       "«اقتادوا».",
+       "فبعثوا",
+       "رواحلهم،",
+       "واقتادوا",
+       "شيئا.", "ثم", "أمر",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "بلالا،",
+       "فأقام",
+       "الصلاة،", "فصلى",
+       "بهم", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "الصبح.", "ثم",
+       "قال،", "حين", "قضى",
+       "الصلاة:", "«من",
+       "نسي", "الصلاة،",
+       "فليصلها", "إذا",
+       "ذكرها،", "فإن",
+       "الله", "تبارك",
+       "وتعالى،", "يقول",
+       "في", "كتابه:",
+       "{وأقم", "الصلوة",
+       "لذكرى}»", "." ])
+u35_text = u35_text′
+
+pub u50_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 39) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "محمد", "بن",
+       "طحلاء،", "عن",
+       "عثمان", "بن", "عبد",
+       "الرحمن،", "أن",
+       "أباه", "حدثه،",
+       "أنه", "سمع", "عمر",
+       "بن", "الخطاب",
+       "يتوضأ", "بالماء",
+       "وضوءا", "لما", "تحت",
+       "إزاره." ])
+u50_text = u50_text′
+
+pub u47_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 36) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "أبي",
+       "إدريس",
+       "الخولاني،", "عن",
+       "أبي", "هريرة،", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«من",
+       "توضأ",
+       "فليستنثر،",
+       "ومن", "استجمر",
+       "فليوتر»." ])
+u47_text = u47_text′
+
+pub u25_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 19) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "كان", "يقول:", "دلوك",
+       "الشمس:", "ميلها", "." ])
+u25_text = u25_text′
+
+pub u23_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 18) (Option-some-con [ "مالك،", "أنه",
+       "بلغه،", "أن", "أبا",
+       "هريرة", "كان",
+       "يقول:", "من", "أدرك",
+       "الركعة", "فقد",
+       "أدرك", "السجدة", ".",
+       "ومن", "فاته",
+       "قراءة", "أم",
+       "القرآن،", "فقد",
+       "فاته", "خير", "كثير." ])
+u23_text = u23_text′
+
+pub u61_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 48) (Option-some-con [ "مالك،", "عن",
+       "إسحاق", "بن", "عبد",
+       "الله", "بن", "أبي",
+       "طلحة",
+       "الأنصاري", "عن",
+       "حميدة", "ابنة",
+       "أبي", "عبيدة", "بن",
+       "فروة،", "عن",
+       "خالتها", "،", "كبشة",
+       "بنت", "كعب", "بن",
+       "مالك،", "وكانت",
+       "تحت", "ابن", "أبي",
+       "قتادة", "أنها",
+       "أخبرتها:", "أن",
+       "أبا", "قتادة", "دخل",
+       "عليها", "فسكبت",
+       "له", "وضوءا.",
+       "فجاءت", "هرة",
+       "لتشرب", "منه،",
+       "فأصغى", "لها",
+       "الإناء", "حتى",
+       "شربت.", "قالت",
+       "كبشة:", "فرآني",
+       "أنظر", "إليه.",
+       "فقال:", "أتعجبين",
+       "يا", "ابنة", "أخي؟",
+       "قالت:", "فقلت:",
+       "نعم.", "فقال:", "إن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:",
+       "«إنها", "ليست",
+       "بنجس،", "إنما", "هي",
+       "من", "الطوافين",
+       "عليكم", "أو",
+       "الطوافات».", "قال",
+       "يحيى،", "قال",
+       "مالك:", "لا", "بأس",
+       "به،", "إلا", "أن",
+       "يرى", "في", "فمها",
+       "نجاسة." ])
+u61_text = u61_text′
+
+pub u29_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 22) (Option-some-con [ "مالك،", "عن", "يحيى",
+       "بن", "سعيد،", "أن",
+       "عمر", "بن", "الخطاب",
+       "انصرف", "من", "صلاة",
+       "العصر", "فلقي",
+       "رجلا", "لم", "يشهد",
+       "العصر،", "فقال:",
+       "ما", "حبسك", "عن",
+       "صلاة", "العصر؟",
+       "فذكر", "له", "الرجل",
+       "عذرا.", "فقال", "له",
+       "عمر:", "طففت.", "قال",
+       "يحيى", "،", "قال",
+       "مالك:", "ويقال",
+       "لكل", "شيء:", "وفاء",
+       "وتطفيف." ])
+u29_text = u29_text′
+
+pub u172_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 139) (Option-some-con [ "قال", "يحيى:", "قال",
+       "مالك", "في", "رجل",
+       "تيمم", "حين", "لم",
+       "يجد", "ماء،", "فقام",
+       "وكبر،", "ودخل", "في",
+       "الصلاة،", "فطلع",
+       "عليه", "إنسان",
+       "معه", "ماء؟", "قال:",
+       "لا", "يقطع", "صلاته",
+       "،", "بل", "يتمها",
+       "بالتيمم،",
+       "وليتوضأ", "لما",
+       "يستقبل", "من",
+       "الصلوات", "." ])
+u172_text = u172_text′
+
+pub u206_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 166) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن",
+       "عائشة", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "أنها",
+       "قالت:", "أتي", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،",
+       "بصبي", "فبال", "على",
+       "ثوبه،", "فدعا",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "بماء",
+       "فأتبعه", "إياه", "." ])
+u206_text = u206_text′
+
+pub u132_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 107) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "عن", "سالم",
+       "بن", "عبد", "الله،",
+       "أنه", "قال:", "كنت",
+       "مع", "عبد", "الله",
+       "بن", "عمر", "في",
+       "سفر،", "فرأيته،",
+       "بعد", "أن", "طلعت",
+       "الشمس،", "توضأ",
+       "ثم", "صلى.", "قال:",
+       "فقلت", "له:", "إن",
+       "هذه", "لصلاة", "ما",
+       "كنت", "تصليها.",
+       "قال", "أبي:", "بعد",
+       "أن", "توضأت",
+       "لصلاة", "الصبح",
+       "مسست", "فرجي.", "ثم",
+       "نسيت", "أن",
+       "أتوضأ،",
+       "فتوضأت،", "وعدت",
+       "لصلاتي." ])
+u132_text = u132_text′
+
+pub u176_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 142) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أنه",
+       "أقبل", "هو", "وعبد",
+       "الله", "بن", "عمر", "،",
+       "حتى", "إذا", "كان",
+       "بالمربد،", "نزل",
+       "عبد", "الله،",
+       "فتيمم", "صعيدا",
+       "طيبا،", "فمسح",
+       "بوجهه", "ويديه",
+       "إلى",
+       "المرفقين،", "ثم",
+       "صلى." ])
+u176_text = u176_text′
+
+pub u181_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 146) (Option-some-con [ "قال", "يحيى،", "قال",
+       "مالك،", "في", "من",
+       "احتلم", "وهو", "في",
+       "سفر،", "ولا", "يقدر",
+       "على", "الماء،",
+       "إلا", "قدر",
+       "الوضوء،", "وهو",
+       "لا", "يعطش", "حتى",
+       "يأتي", "الماء،",
+       "قال:", "يغسل", "بذلك",
+       "الماء", "فرجه،",
+       "وما", "أصابه", "من",
+       "ذلك", "الأذى،", "ثم",
+       "يتيمم", "صعيدا",
+       "طيبا،", "كما",
+       "أمره", "الله", "عز",
+       "وجل." ])
+u181_text = u181_text′
+
+pub u187_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 151) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "سالم",
+       "بن", "عبد", "الله",
+       "وسليمان", "بن",
+       "يسار،", "سئلا", "عن",
+       "الحائض،", "هل",
+       "يصيبها", "زوجها",
+       "إذا", "رأت", "الطهر",
+       "قبل", "أن", "تغتسل؟",
+       "فقالا:", "لا،", "حتى",
+       "تغتسل", "." ])
+u187_text = u187_text′
+
+pub u131_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 106) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "سالم",
+       "بن", "عبد", "الله،",
+       "أنه", "قال:", "رأيت",
+       "أبي،", "عبد", "الله",
+       "بن", "عمر،", "يغتسل",
+       "ثم", "يتوضأ.",
+       "فقلت:", "يا", "أبت،",
+       "أما", "يجزيك",
+       "الغسل", "من",
+       "الوضوء", "؟", "قال:",
+       "بلى.", "ولكني",
+       "أحيانا", "أمس",
+       "ذكري،", "فأتوضأ." ])
+u131_text = u131_text′
+
+pub u65_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 51) (Option-some-con [ "مالك،", "عن", "محمد",
+       "بن", "عمارة،", "عن",
+       "محمد", "بن",
+       "إبراهيم،", "عن",
+       "أم", "ولد",
+       "لإبراهيم", "بن",
+       "عبد", "الرحمن", "بن",
+       "عوف", "،", "أنها",
+       "سألت", "أم", "سلمة،",
+       "زوج", "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "فقالت:",
+       "إني", "امرأة",
+       "أطيل", "ذيلي،",
+       "وأمشي", "في",
+       "المكان", "القذر.",
+       "قالت", "أم", "سلمة:",
+       "قال", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم:", "«يطهره",
+       "ما", "بعده»", "." ])
+u65_text = u65_text′
+
+pub u191_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 154) (Option-some-con [ "قال", "يحيى،",
+       "وسئل", "مالك:", "عن",
+       "الحائض", "تطهر",
+       "فلا", "تجد", "ماء،",
+       "هل", "تتيمم؟",
+       "فقال:", "نعم.",
+       "لتتيمم.", "فإن",
+       "مثلها", "مثل",
+       "الجنب،", "إذا", "لم",
+       "يجد", "ماء", "تيمم." ])
+u191_text = u191_text′
+
+pub u165_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 133) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "ابن",
+       "عمر", "،", "كان",
+       "يغسل", "جواريه",
+       "رجليه،",
+       "ويعطينه",
+       "الخمرة", "،", "وهن",
+       "حيض." ])
+u165_text = u165_text′
+
+pub u140_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 113) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "كان", "إذا", "اغتسل",
+       "من", "الجنابة،",
+       "بدأ", "فأفرغ", "على",
+       "يده", "اليمنى،",
+       "فغسلها.", "ثم", "غسل",
+       "فرجه.", "ثم", "مضمض",
+       "واستنثر.", "ثم",
+       "غسل", "وجهه.", "ونضح",
+       "في", "عينيه.", "ثم",
+       "غسل", "يده",
+       "اليمنى،", "ثم",
+       "غسل", "يده",
+       "اليسرى.", "ثم", "غسل",
+       "رأسه.", "ثم",
+       "اغتسل،", "وأفاض",
+       "عليه", "الماء." ])
+u140_text = u140_text′
+
+pub u28_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 21) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "عن", "عبد",
+       "الله", "بن", "عمر،",
+       "أن", "رسول", "الله",
+       "صلى", "الله", "عليه",
+       "وسلم", "قال:", "الذي",
+       "تفوته", "صلاة",
+       "العصر", "كأنما",
+       "وتر", "أهله",
+       "وماله", "." ])
+u28_text = u28_text′
+
+pub u68_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 54) (Option-some-con [ "مالك،", "عن",
+       "نافع،", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "حنط", "ابنا",
+       "لسعيد", "بن", "زيد،",
+       "وحمله", "ثم", "دخل",
+       "المسجد،", "فصلى",
+       "ولم", "يتوضأ." ])
+u68_text = u68_text′
+
+pub u99_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 81) (Option-some-con [ "مالك،", "عن", "ابن",
+       "شهاب،", "عن", "عباد",
+       "بن", "زياد،", "وهو",
+       "من", "ولد",
+       "المغيرة", "بن",
+       "شعبة", "عن", "أبيه",
+       "،", "المغيرة", "بن",
+       "شعبة،", "أن", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "ذهب",
+       "لحاجته", "في",
+       "غزوة", "تبوك", ".",
+       "قال", "المغيرة:",
+       "فذهبت", "معه",
+       "بماء،", "فجاء",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "فسكبت",
+       "عليه", "الماء،",
+       "فغسل", "وجهه.", "ثم",
+       "ذهب", "يخرج", "يديه",
+       "من", "كمي", "جبته،",
+       "فلم", "يستطع", "من",
+       "ضيق", "كمي", "الجبة.",
+       "فأخرجهما", "من",
+       "تحت", "الجبة", ".",
+       "فغسل", "يديه،",
+       "ومسح", "برأسه،",
+       "ومسح", "على",
+       "الخفين.", "فجاء",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم،", "وعبد",
+       "الرحمن", "بن", "عوف",
+       "يؤمهم،", "وقد",
+       "صلى", "لهم", "ركعة،",
+       "فصلى", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم",
+       "الركعة", "التي",
+       "بقيت", "عليهم", "،",
+       "ففزع", "الناس،",
+       "فلما", "قضى", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم",
+       "صلاته،", "قال:",
+       "«أحسنتم»." ])
+u99_text = u99_text′
+
+pub u12_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 9) (Option-some-con [ "مالك،", "عن", "يزيد",
+       "بن", "زياد،", "عن",
+       "عبد", "الله", "بن",
+       "رافع،", "مولى", "أم",
+       "سلمة،", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم", "أنه", "سأل",
+       "أبا", "هريرة", "عن",
+       "وقت", "الصلاة.",
+       "فقال", "أبو",
+       "هريرة:", "أنا",
+       "أخبرك،", "صل",
+       "الظهر،", "إذا",
+       "كان", "ظلك", "مثلك.",
+       "والعصر،", "إذا",
+       "كان", "ظلك", "مثليك.",
+       "والمغرب،", "إذا",
+       "غربت", "الشمس.",
+       "والعشاء", "ما",
+       "بينك", "وبين", "ثلث",
+       "الليل.", "وصل",
+       "الصبح", "بغبش.",
+       "يعني", "الغلس." ])
+u12_text = u12_text′
+
+pub u22_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 17) (Option-some-con [ "مالك،", "أنه",
+       "بلغه", "أن", "عبد",
+       "الله", "بن", "عمر",
+       "وزيد", "بن", "ثابت،",
+       "كانا", "يقولان:",
+       "من", "أدرك",
+       "الركعة", "فقد",
+       "أدرك", "السجدة." ])
+u22_text = u22_text′
+
+pub u196_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 158) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه", "،", "عن",
+       "فاطمة", "بنت",
+       "المنذر", "بن",
+       "الزبير،", "عن",
+       "أسماء", "بنت", "أبي",
+       "بكر", "الصديق،",
+       "أنها", "قالت:",
+       "سألت", "امرأة",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "فقالت:",
+       "أرأيت",
+       "إحدانا،", "إذا",
+       "أصاب", "ثوبها",
+       "الدم", "من",
+       "الحيضة،", "كيف",
+       "تصنع؟", "فقال",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم:", "«إذا",
+       "أصاب", "ثوب",
+       "إحداكن", "الدم",
+       "من", "الحيضة",
+       "فلتقرصه", "ثم",
+       "لتنضحه",
+       "بالماء", "ثم",
+       "لتصلي", "فيه»." ])
+u196_text = u196_text′
+
+pub u150_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 121) (Option-some-con [ "مالك،", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه،", "عن",
+       "عائشة،", "زوج",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم،", "أنها",
+       "كانت", "تقول:", "إذا",
+       "أصاب", "أحدكم",
+       "المرأة،", "ثم",
+       "أراد", "أن", "ينام",
+       "قبل", "أن", "يغتسل،",
+       "فلا", "ينم", "حتى",
+       "يتوضأ", "وضوءه",
+       "للصلاة." ])
+u150_text = u150_text′
+
+pub u36_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 28) (Option-some-con [ "مالك،", "عن", "زيد",
+       "بن", "أسلم،", "أنه",
+       "قال:", "عرس", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم",
+       "ليلة،", "بطريق",
+       "مكة،", "ووكل",
+       "بلالا", "أن",
+       "يوقظهم",
+       "للصلاة.", "فرقد",
+       "بلال،", "ورقدوا.",
+       "حتى", "استيقظوا",
+       "وقد", "طلعت",
+       "عليهم", "الشمس.",
+       "فاستيقظ",
+       "القوم،", "وقد",
+       "فزعوا", ".", "فأمرهم",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "أن",
+       "يركبوا", "حتى",
+       "يخرجوا", "من", "ذلك",
+       "الوادي.", "وقال:",
+       "«إن", "هذا", "واد", "به",
+       "شيطان»،",
+       "فركبوا", "حتى",
+       "خرجوا", "من", "ذلك",
+       "الوادي.", "ثم",
+       "أمرهم", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم،", "أن",
+       "ينزلوا،", "وأن",
+       "يتوضؤوا.", "وأمر",
+       "بلالا", "أن",
+       "ينادي",
+       "بالصلاة،", "أو",
+       "يقيم", ".", "فصلى",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "بالناس.",
+       "ثم", "انصرف",
+       "إليهم،", "وقد",
+       "رأى", "من", "فزعهم.",
+       "فقال:", "«يا", "أيها",
+       "الناس،", "إن",
+       "الله", "قبض",
+       "أرواحنا،", "ولو",
+       "شاء", "لردها",
+       "إلينا", "في", "حين",
+       "غير", "هذا.", "فإذا",
+       "رقد", "أحدكم", "عن",
+       "الصلاة،", "أو",
+       "نسيها،", "ثم", "فزع",
+       "إليها،",
+       "فليصلها،", "كما",
+       "كان", "يصليها", "في",
+       "وقتها»،", "ثم",
+       "التفت", "رسول",
+       "الله", "صلى", "الله",
+       "عليه", "وسلم", "إلى",
+       "أبي", "بكر",
+       "الصديق", "فقال:",
+       "«إن", "الشيطان",
+       "أتى", "بلالا", "وهو",
+       "قائم", "يصلي،",
+       "فأضجعه،", "فلم",
+       "يزل", "يهدئه", "،",
+       "كما", "يهدأ",
+       "الصبي", "حتى",
+       "نام».", "ثم", "دعا",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "بلالا.",
+       "فأخبر", "بلال",
+       "رسول", "الله",
+       "بمثل", "الذي",
+       "أخبر", "رسول",
+       "الله", "أبا", "بكر.",
+       "فقال", "أبو", "بكر:",
+       "أشهد", "أنك", "رسول",
+       "الله." ])
+u36_text = u36_text′

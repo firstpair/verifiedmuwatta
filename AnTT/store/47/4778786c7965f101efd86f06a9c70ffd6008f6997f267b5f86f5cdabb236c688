@@ -1,0 +1,127 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedMuwatta.Azami.K30 use h2623u1, u2624, u2625, u2626, u2627, u2628, u2629, u2630,
+    units, u2629_text as u2629_text′, h2623u1_text as h2623u1_text′, u2628_text as u2628_text′,
+    u2624_text as u2624_text′, u2625_text as u2625_text′, u2626_text as u2626_text′, u2627_text as
+    u2627_text′, Muwatta-Azami-K30-count as Muwatta-Azami-K30-count′, u2630_text as u2630_text′
+
+pub u2629_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 6) (Option-some-con [ "قال", "يحيى،",
+       "وسئل", "مالك،", "عن",
+       "رجل", "أكرى",
+       "مزرعته", "بمائة",
+       "صاع", "من", "تمر.", "أو",
+       "مما", "يخرج", "منها",
+       "من", "الحنطة", "أو",
+       "من", "غير", "ما",
+       "يخرج", "منها.",
+       "فكره", "ذلك." ])
+u2629_text = u2629_text′
+
+pub h2623u1_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "بسم", "الله",
+       "الرحمن",
+       "الرحيم", "صلى",
+       "الله", "على", "محمد",
+       "وعلى", "آله", "وسلم." ])
+h2623u1_text = h2623u1_text′
+
+pub u2628_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ units 5) (Option-some-con [ "مالك", "عن", "هشام",
+       "بن", "عروة،", "عن",
+       "أبيه؛", "أنه", "كان",
+       "يكري", "أرضه",
+       "بالذهب",
+       "والورق." ])
+u2628_text = u2628_text′
+
+pub u2624_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 1) (Option-some-con [ "مالك،", "عن",
+       "ربيعة", "بن", "أبي",
+       "عبد", "الرحمن،",
+       "عن", "حنظلة", "بن",
+       "قيس", "الزرقي،",
+       "عن", "رافع", "بن",
+       "خديج", "؛", "أن",
+       "رسول", "الله", "صلى",
+       "الله", "عليه",
+       "وسلم", "نهى", "عن",
+       "كراء", "المزارع",
+       "قال", "حنظلة:",
+       "فسألت", "رافع", "بن",
+       "خديج،", "بالذهب",
+       "والورق؟", "فقال:",
+       "أما", "بالذهب",
+       "والورق،", "فلا",
+       "بأس", "به." ])
+u2624_text = u2624_text′
+
+pub u2625_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 2) (Option-some-con [ "مالك", "عن", "ابن",
+       "شهاب؛", "أنه", "قال:",
+       "سألت", "سعيد", "بن",
+       "المسيب", "عن",
+       "كراء", "الأرض",
+       "بالذهب",
+       "والورق.", "فقال:",
+       "لا", "بأس", "به", "." ])
+u2625_text = u2625_text′
+
+pub u2626_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 3) (Option-some-con [ "مالك", "عن", "ابن",
+       "شهاب؛", "أنه", "سأل",
+       "سالم", "بن", "عبد",
+       "الله", "عن", "كراء",
+       "المزارع.", "فقال:",
+       "لا", "بأس", "بها",
+       "بالذهب",
+       "والورق", "قال",
+       "ابن", "شهاب:", "فقلت",
+       "له:", "أرأيت",
+       "الحديث", "يذكر",
+       "عن", "رافع", "بن",
+       "خديج؟", "فقال:",
+       "أكثر", "رافع.", "ولو",
+       "كانت", "لي", "مزرعة",
+       "أكريتها." ])
+u2626_text = u2626_text′
+
+pub u2627_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 4) (Option-some-con [ "مالك،", "أنه",
+       "بلغه؛", "أن", "عبد",
+       "الرحمن", "بن", "عوف",
+       "تكارى", "أرضا.",
+       "فلم", "تزل", "في",
+       "يديه", "بكراء",
+       "حتى", "مات.", "قال",
+       "ابنه:", "فما", "كنت",
+       "أراها", "إلا",
+       "لنا،", "من", "طول",
+       "ما", "مكثت", "في",
+       "يديه", "حتى",
+       "ذكرها", "لنا", "عند",
+       "موته.", "فأمرنا",
+       "بقضاء", "شيء", "كان",
+       "عليه", "من",
+       "كرائها.", "ذهب", "أو",
+       "ورق." ])
+u2627_text = u2627_text′
+
+pub Muwatta-Azami-K30-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 8
+Muwatta-Azami-K30-count = Muwatta-Azami-K30-count′
+
+pub u2630_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ units 7) (Option-some-con [ "كمل", "كتاب", "كراء",
+       "الأرض،",
+       "والحمد", "لله." ])
+u2630_text = u2630_text′

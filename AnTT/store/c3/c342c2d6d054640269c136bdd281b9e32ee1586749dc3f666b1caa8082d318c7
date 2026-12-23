@@ -1,0 +1,26 @@
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+
+abbrev pub u3670 : List {0} String
+u3670 =
+  [ "مالك؛", "أنه", "بلغه", "أن", "لقمان", "الحكيم", "أوصى", "ابنه،", "فقال:", "يا", "بني",
+       "جالس", "العلماء،", "وزاحمهم", "بركبتيك.", "فإن", "الله", "يحيي", "القلوب", "بنور",
+       "الحكمة.", "كما", "يحيي", "الأرض", "الميتة", "بوابل", "السماء." ]
+
+abbrev pub units : List {0} (List {0} String)
+units = List-cons-con u3670 List-nil-con
+
+pub Muwatta-Azami-K56-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 1
+Muwatta-Azami-K56-count = rfl {0} {α = ℕ} {a = List-length {0} {α = List {0} String} units}
+
+pub u3670_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "مالك؛", "أنه", "بلغه", "أن", "لقمان", "الحكيم", "أوصى", "ابنه،", "فقال:", "يا", "بني",
+       "جالس", "العلماء،", "وزاحمهم", "بركبتيك.", "فإن", "الله", "يحيي", "القلوب", "بنور",
+       "الحكمة.", "كما", "يحيي", "الأرض", "الميتة", "بوابل", "السماء." ])
+u3670_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 0}

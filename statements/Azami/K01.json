@@ -1,0 +1,37 @@
+[
+ {
+  "theorem": "Muwatta.Azami.K01.count",
+  "kind": "text",
+  "title": "Book 1 of al-A'zami's edition has 1 units",
+  "source": "Muwatta, al-A'zami, book 1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L10184-L10186",
+  "note": "Units are the numbered pieces of text of the edition, and unnumbered text under a heading, as the parser divides this witness. Headings take numbers in the edition and are not counted here."
+ },
+ {
+  "theorem": "Muwatta.Azami.K01.u1_text",
+  "kind": "text",
+  "title": "The wording of unit 1 in al-A'zami's edition",
+  "source": "Muwatta, al-A'zami 1",
+  "witness": "openiti-0179MalikIbnAnas.Muwatta.Shamela0028107-ara1",
+  "url": "https://github.com/OpenITI/0200AH/blob/2ed08acc15faa3f8211023528b4d9732b4483db3/data/0179MalikIbnAnas/0179MalikIbnAnas.Muwatta/0179MalikIbnAnas.Muwatta.Shamela0028107-ara1.completed#L10184-L10186",
+  "span": {
+   "book": 1,
+   "address": "1",
+   "place": 1,
+   "tokens": 13,
+   "hadith": null,
+   "under": null,
+   "page": null,
+   "lines": [
+    10184,
+    10186
+   ],
+   "marks_left_out": 1,
+   "beirut": [],
+   "words": 13,
+   "words_shared_with_beirut": 0
+  },
+  "note": "The unit at this place in the book is exactly these tokens, in the order the witness prints them, without the edition's footnote calls, folio marks and Quran references. The witness has no vowel marks. The pairing with the Beirut printing is not part of the theorem."
+ }
+]

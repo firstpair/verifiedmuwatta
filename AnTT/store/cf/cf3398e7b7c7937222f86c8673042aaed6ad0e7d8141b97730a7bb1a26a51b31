@@ -1,0 +1,33 @@
+from ml.LeanText use [], ◌∷◌
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+from ml.VerifiedMuwatta.Azami.K58 use u3676, units, Muwatta-Azami-K58-count as
+    Muwatta-Azami-K58-count′, u3676_text as u3676_text′
+
+pub Muwatta-Azami-K58-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 1
+Muwatta-Azami-K58-count = Muwatta-Azami-K58-count′
+
+pub u3676_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "مالك", "عن", "ابن",
+       "شهاب،", "عن", "محمد",
+       "بن", "جبير", "بن",
+       "مطعم؛", "أن",
+       "النبي", "صلى",
+       "الله", "عليه",
+       "وسلم", "قال:", "«لي",
+       "خمسة", "أسماء:",
+       "أنا", "محمد.", "وأنا",
+       "أحمد.", "وأنا",
+       "الماحي", "الذي",
+       "يمحو", "الله", "بي",
+       "الكفر.", "وأنا",
+       "الحاشر", "الذي",
+       "يحشر", "الناس",
+       "على", "قدمي.", "وأنا",
+       "العاقب", "»." ])
+u3676_text = u3676_text′

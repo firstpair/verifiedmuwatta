@@ -1,0 +1,21 @@
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal as get?
+from ml.Init.Prelude use List, List-length as length, Option-some-con as some, String
+from ml.VerifiedMuwatta.Notation use [], string-code, verses, words, words-code, ◌∷◌
+from std.Path use ◌≡◌
+
+abbrev pub Muwatta-Azami-K01-u1 : List String
+Muwatta-Azami-K01-u1 =
+  [ "بسم", "الله", "الرحمن", "الرحيم", "صلى", "الله", "على", "نبينا", "محمد", "وعلى", "آله،",
+  "وسلم", "تسليما." ]
+
+abbrev pub units : List (List String)
+units = [ Muwatta-Azami-K01-u1 ]
+
+pub Muwatta-Azami-K01-count : length units ≡ 1
+Muwatta-Azami-K01-count = rfl
+
+pub u1_text :
+  get? units 0 ≡ some [ "بسم", "الله", "الرحمن", "الرحيم", "صلى", "الله", "على", "نبينا", "محمد",
+    "وعلى", "آله،", "وسلم", "تسليما." ]
+u1_text = rfl

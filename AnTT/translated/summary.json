@@ -1,9 +1,9 @@
 {
- "batches": 122,
- "targets": 4894,
- "items": 584604,
- "store_files": 1122,
+ "batches": 180,
+ "targets": 7900,
+ "items": 869864,
+ "store_files": 1304,
  "by_axioms": {
-  "Prim.Axiom.lem": 4894
+  "Prim.Axiom.lem": 7900
  }
 }

@@ -1,0 +1,152 @@
+from ml.Base.Data use ℕ
+from ml.Base.Lemmas use rfl
+from ml.Init.GetElem use List-get?internal
+from ml.Init.Prelude use List, List-coded, List-cons-con, List-length, List-nil-con, Option,
+    Option-some-con, String, String-coded
+from std.Path use ◌≡◌
+
+abbrev pub h1836u1 : List {0} String
+h1836u1 =
+  [ "بسم", "الله", "الرحمن", "الرحيم", "صلى", "الله", "على", "محمد،", "وعلى", "آله", "وسلم",
+       "تسليما." ]
+
+abbrev pub u1838 : List {0} String
+u1838 =
+  [ "مالك،", "عن", "زيد", "بن", "أسلم،", "عن", "رجل", "من", "بني", "ضمرة،", "عن", "أبيه؛", "أنه",
+       "قال:", "سئل", "رسول", "الله", "صلى", "الله", "عليه", "وسلم،", "عن", "العقيقة؟", "فقال:",
+       "«لا", "أحب", "العقوق».", "وكأنه", "إنما", "كره", "الاسم.", "وقال:", "«من", "ولد", "له",
+       "ولد،", "فأحب", "أن", "ينسك", "عن", "ولده،", "فليفعل»." ]
+
+abbrev pub u1839 : List {0} String
+u1839 =
+  [ "مالك،", "عن", "جعفر", "بن", "محمد", "،", "عن", "أبيه؛", "أنه", "قال:", "وزنت", "فاطمة",
+       "بنت", "رسول", "الله،", "صلى", "الله", "عليه", "وسلم،", "شعر", "حسن", "وحسين", "وزينب",
+       "وأم", "كلثوم،", "فتصدقت", "بزنة", "ذلك", "فضة", "." ]
+
+abbrev pub u1840 : List {0} String
+u1840 =
+  [ "مالك،", "عن", "ربيعة", "بن", "أبي", "عبد", "الرحمن،", "عن", "محمد", "بن", "علي", "بن",
+       "الحسين؛", "أنه", "قال:", "وزنت", "فاطمة", "بنت", "رسول", "الله،", "صلى", "الله", "عليه",
+       "وسلم،", "شعر", "حسن", "وحسين،", "فصدقت", "بزنته", "فضة." ]
+
+abbrev pub u1842 : List {0} String
+u1842 =
+  [ "مالك،", "عن", "نافع؛", "أن", "عبد", "الله", "بن", "عمر،", "لم", "يكن", "يسأله", "أحد", "من",
+       "أهله", "عقيقة،", "إلا", "أعطاه", "إياها.", "وكان", "يعق", "عن", "ولده", "بشاة", "شاة.",
+       "عن", "الذكور،", "والإناث." ]
+
+abbrev pub u1843 : List {0} String
+u1843 =
+  [ "مالك،", "عن", "ربيعة", "بن", "أبي", "عبد", "الرحمن،", "عن", "محمد", "بن", "إبراهيم", "بن",
+       "الحارث", "التيمي؛", "أنه", "قال:", "سمعت", "أبي", "؛", "تستحب", "العقيقة،", "ولو",
+       "بعصفور." ]
+
+abbrev pub u1844 : List {0} String
+u1844 =
+  [ "مالك؛", "أنه", "بلغه", "أنه", "عق", "عن", "حسن", "وحسين،", "ابني", "علي", "بن", "أبي",
+       "طالب." ]
+
+abbrev pub u1845 : List {0} String
+u1845 =
+  [ "مالك،", "عن", "هشام", "بن", "عروة؛", "أن", "أباه", "عروة", "بن", "الزبير،", "كان", "يعق",
+       "عن", "بنيه.", "الذكور،", "والإناث،", "بشاة", "شاة." ]
+
+abbrev pub u1846 : List {0} String
+u1846 =
+  [ "قال", "مالك:", "الأمر", "عندنا", "في", "العقيقة،", "أن", "من", "عق،", "فإنما", "يعق", "عن",
+       "ولده", "بشاة", "شاة.", "الذكور،", "والإناث.", "وليست", "العقيقة", "بواجبة.", "ولكنها",
+       "يستحب", "العمل", "بها.", "وهي", "من", "الأمر", "الذي", "لم", "يزل", "عليه", "الناس",
+       "عندنا.", "فمن", "عق", "عن", "ولده.", "فإنما", "هي", "بمنزلة", "النسك،", "والضحايا.",
+       "لا", "يجوز", "فيها", "عوراء،", "ولا", "عجفاء،", "ولا", "مكسورة،", "ولا", "مريضة", "،",
+       "ولا", "يباع", "من", "لحمها", "شيء،", "ولا", "جلدها،", "وتكسر", "عظامها،", "ويأكل",
+       "أهلها", "من", "لحمها،", "ويتصدقون", "منها،", "ولا", "يمس", "الصبي", "بشيء", "من",
+       "دمها." ]
+
+abbrev pub u1847 : List {0} String
+u1847 =
+  [ "تمت", "العقيقة،", "والحمد", "لله", "." ]
+
+abbrev pub units : List {0} (List {0} String)
+units = List-cons-con h1836u1 (List-cons-con u1838 (List-cons-con u1839 (List-cons-con u1840 (List-cons-con u1842
+  (List-cons-con u1843 (List-cons-con u1844 (List-cons-con u1845 (List-cons-con u1846 (List-cons-con u1847 List-nil-con)))))))))
+
+pub u1845_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 7) (Option-some-con [ "مالك،", "عن", "هشام", "بن", "عروة؛", "أن", "أباه", "عروة", "بن", "الزبير،", "كان", "يعق",
+       "عن", "بنيه.", "الذكور،", "والإناث،", "بشاة", "شاة." ])
+u1845_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 7}
+
+pub Muwatta-Azami-K22-count : ◌≡◌ {0} {A = ℕ} (List-length {0} {α = List {0} String} units) 10
+Muwatta-Azami-K22-count = rfl {0} {α = ℕ} {a = List-length {0} {α = List {0} String} units}
+
+pub u1846_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 8) (Option-some-con [ "قال", "مالك:", "الأمر", "عندنا", "في", "العقيقة،", "أن", "من", "عق،", "فإنما", "يعق", "عن",
+       "ولده", "بشاة", "شاة.", "الذكور،", "والإناث.", "وليست", "العقيقة", "بواجبة.", "ولكنها",
+       "يستحب", "العمل", "بها.", "وهي", "من", "الأمر", "الذي", "لم", "يزل", "عليه", "الناس",
+       "عندنا.", "فمن", "عق", "عن", "ولده.", "فإنما", "هي", "بمنزلة", "النسك،", "والضحايا.",
+       "لا", "يجوز", "فيها", "عوراء،", "ولا", "عجفاء،", "ولا", "مكسورة،", "ولا", "مريضة", "،",
+       "ولا", "يباع", "من", "لحمها", "شيء،", "ولا", "جلدها،", "وتكسر", "عظامها،", "ويأكل",
+       "أهلها", "من", "لحمها،", "ويتصدقون", "منها،", "ولا", "يمس", "الصبي", "بشيء", "من",
+       "دمها." ])
+u1846_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 8}
+
+pub u1840_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 3) (Option-some-con [ "مالك،", "عن", "ربيعة", "بن", "أبي", "عبد", "الرحمن،", "عن", "محمد", "بن", "علي", "بن",
+       "الحسين؛", "أنه", "قال:", "وزنت", "فاطمة", "بنت", "رسول", "الله،", "صلى", "الله", "عليه",
+       "وسلم،", "شعر", "حسن", "وحسين،", "فصدقت", "بزنته", "فضة." ])
+u1840_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 3}
+
+pub u1838_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 1) (Option-some-con [ "مالك،", "عن", "زيد", "بن", "أسلم،", "عن", "رجل", "من", "بني", "ضمرة،", "عن", "أبيه؛", "أنه",
+       "قال:", "سئل", "رسول", "الله", "صلى", "الله", "عليه", "وسلم،", "عن", "العقيقة؟", "فقال:",
+       "«لا", "أحب", "العقوق».", "وكأنه", "إنما", "كره", "الاسم.", "وقال:", "«من", "ولد", "له",
+       "ولد،", "فأحب", "أن", "ينسك", "عن", "ولده،", "فليفعل»." ])
+u1838_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 1}
+
+pub u1847_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ units 9) (Option-some-con [ "تمت", "العقيقة،", "والحمد", "لله", "." ])
+u1847_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 9}
+
+pub u1844_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ units 6) (Option-some-con [ "مالك؛", "أنه", "بلغه", "أنه", "عق", "عن", "حسن", "وحسين،", "ابني", "علي", "بن", "أبي",
+       "طالب." ])
+u1844_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 6}
+
+pub u1843_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 5) (Option-some-con [ "مالك،", "عن", "ربيعة", "بن", "أبي", "عبد", "الرحمن،", "عن", "محمد", "بن", "إبراهيم", "بن",
+       "الحارث", "التيمي؛", "أنه", "قال:", "سمعت", "أبي", "؛", "تستحب", "العقيقة،", "ولو",
+       "بعصفور." ])
+u1843_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 5}
+
+pub h1836u1_text : ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String}
+    ⦃cα = List-coded {0} {α = String} ⦃cα = String-coded⦄⦄ units 0) (Option-some-con [ "بسم", "الله", "الرحمن", "الرحيم", "صلى", "الله", "على", "محمد،", "وعلى", "آله", "وسلم",
+       "تسليما." ])
+h1836u1_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 0}
+
+pub u1839_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 2) (Option-some-con [ "مالك،", "عن", "جعفر", "بن", "محمد", "،", "عن", "أبيه؛", "أنه", "قال:", "وزنت", "فاطمة",
+       "بنت", "رسول", "الله،", "صلى", "الله", "عليه", "وسلم،", "شعر", "حسن", "وحسين", "وزينب",
+       "وأم", "كلثوم،", "فتصدقت", "بزنة", "ذلك", "فضة", "." ])
+u1839_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 2}
+
+pub u1842_text :
+    ◌≡◌ {0} {A = Option {0} (List {0} String)} (List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+    {α = String} ⦃cα = String-coded⦄⦄ units 4) (Option-some-con [ "مالك،", "عن", "نافع؛", "أن", "عبد", "الله", "بن", "عمر،", "لم", "يكن", "يسأله", "أحد", "من",
+       "أهله", "عقيقة،", "إلا", "أعطاه", "إياها.", "وكان", "يعق", "عن", "ولده", "بشاة", "شاة.",
+       "عن", "الذكور،", "والإناث." ])
+u1842_text = rfl {0} {α = Option {0} (List {0} String)} {a = List-get?internal {0} {α = List {0} String} ⦃cα = List-coded {0}
+  {α = String} ⦃cα = String-coded⦄⦄ units 4}
