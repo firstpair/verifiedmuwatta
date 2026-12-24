@@ -1,0 +1,36 @@
+{
+ "book": 4,
+ "language": "en",
+ "title": "The Book of Forgetfulness",
+ "chapters": {
+  "1": "The practice in forgetfulness"
+ },
+ "reports": {
+  "4.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Abu Salama ibn Abd al-Rahman ibn Awf, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “When one of you stands to pray, Satan comes to him and confuses him, until he does not know how much he has prayed. When one of you finds that, let him make two prostrations while sitting.”"
+   ],
+   "notes": [],
+   "source_sha256": "fff6244f8e8d0389e9f4fa0321f7753ee8910062148f9051bf9ba942c8ad11c9"
+  },
+  "4.2": {
+   "text": [
+    "He related to me from Malik that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, said: “I forget, or I am made to forget, so that I may lay down a sunna.”"
+   ],
+   "notes": [
+    "The same unvowelled word stands twice in the Arabic; it is read here first as “I forget” and then as “I am made to forget”."
+   ],
+   "source_sha256": "2f67f5caced05c2c91cf7f6bd710dbd463fc84e618df03e325a1418aaa6f9eaf"
+  },
+  "4.3": {
+   "text": [
+    "He related to me from Malik that it had reached him that a man asked al-Qasim ibn Muhammad and said: “I fall into doubt in my prayer, and it happens to me often.” Al-Qasim ibn Muhammad said: “Go on with your prayer, for it will not leave you until you finish while saying: ‘I have not completed my prayer.’”"
+   ],
+   "notes": [
+    "“I fall into doubt” renders a verb that can also be read “I imagine things” or “I make mistakes”."
+   ],
+   "source_sha256": "5954ee811ee5ea3ec5603b9d2d24bb7c4624a13cebac7f6b7b4f1413b7c0331a"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

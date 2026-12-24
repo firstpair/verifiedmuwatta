@@ -1,0 +1,192 @@
+{
+ "book": 5,
+ "language": "en",
+ "title": "The Book of Friday",
+ "chapters": {
+  "1": "The practice in the full washing on Friday",
+  "2": "What has come down about keeping silent on Friday while the imam is preaching",
+  "3": "One who catches a rak'a on Friday",
+  "4": "What has come down about one who has a nosebleed on Friday",
+  "5": "What has come down about striving (sa'y) on Friday",
+  "6": "What has come down about an imam who halts at a village on Friday while on a journey",
+  "7": "What has come down about the hour that is in Friday",
+  "8": "Appearance, stepping over people's necks, and facing the imam on Friday",
+  "9": "Recitation in the Friday prayer, sitting with the knees drawn up, and one who leaves the Friday prayer without excuse"
+ },
+ "reports": {
+  "5.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Sumayy, the freedman of Abu Bakr ibn Abd al-Rahman, from Abu Salih al-Samman, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever performs on Friday the full washing of major impurity and then goes in the first hour, it is as though he had offered a camel. Whoever goes in the second hour, it is as though he had offered a cow. Whoever goes in the third hour, it is as though he had offered a horned ram. Whoever goes in the fourth hour, it is as though he had offered a hen. Whoever goes in the fifth hour, it is as though he had offered an egg. And when the imam comes out, the angels are present, listening to the remembrance.”"
+   ],
+   "notes": [],
+   "source_sha256": "1a8ba2ac9697102da634aa1f7cabbee406390ee4d1f5767718a325cf54820d37"
+  },
+  "5.2": {
+   "text": [
+    "He related to me from Malik, from Sa'id ibn Abi Sa'id al-Maqburi, from Abu Hurayra, that he used to say: “The full washing on Friday is obligatory for everyone who has reached puberty, like the full washing of major impurity.”"
+   ],
+   "notes": [],
+   "source_sha256": "055d835c2415a13aae6852168ec6b0c868bd823f02e3930d7f3d21be5e91df02"
+  },
+  "5.3": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Salim ibn Abdullah, that he said: A man from among the Companions of the Messenger of Allah, may Allah bless him and grant him peace, entered the mosque on Friday while Umar ibn al-Khattab was preaching. Umar said: “What hour is this?” He said: “Commander of the Believers, I came back from the market and heard the call to prayer, and I did no more than perform ablution.” Umar said: “And only ablution, too? When you know that the Messenger of Allah, may Allah bless him and grant him peace, used to order the full washing.”"
+   ],
+   "notes": [],
+   "source_sha256": "7e6e21dcf1e6dba11e8b8f489facd273e3c2e35ab247b7779900899186d2fed3"
+  },
+  "5.4": {
+   "text": [
+    "He related to me from Malik, from Safwan ibn Sulaym, from Ata ibn Yasar, from Abu Sa'id al-Khudri, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The full washing on Friday is obligatory for everyone who has reached puberty.”"
+   ],
+   "notes": [],
+   "source_sha256": "ce2995ed293e6b8e31b1d9d7a34b76460b49de83e21bb38e5f21fce343ecea90"
+  },
+  "5.5": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “When one of you comes to the Friday prayer, let him perform the full washing.” Malik said: “Whoever performs the full washing on Friday at the beginning of the day, intending by it the washing for Friday, that washing does not suffice him until he washes for his setting out. That is because the Messenger of Allah, may Allah bless him and grant him peace, said in the hadith of Ibn Umar: ‘When one of you comes to the Friday prayer, let him perform the full washing.’” Malik said: “Whoever performs the full washing on Friday, early or late, intending by it the washing for Friday, and then something happens to him that breaks his ablution, he owes nothing but ablution, and that washing of his suffices him.”"
+   ],
+   "notes": [],
+   "source_sha256": "97108b432bba68779007fe775558a99b86d8869cc1bfd734bac12a373abc8e51"
+  },
+  "5.6": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “If you say to your companion ‘Be quiet’ while the imam is preaching on Friday, you have spoken idly.”"
+   ],
+   "notes": [],
+   "source_sha256": "a2fab06989889be3f51e65a57d696dcaaf9be48507250072f3bae284bf24c2f2"
+  },
+  "5.7": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Tha'laba ibn Abi Malik al-Qurazi, that he informed him that in the time of Umar ibn al-Khattab they used to pray on Friday until Umar came out. When Umar came out and sat on the pulpit and the muezzins gave the call to prayer, Tha'laba said, we would sit and talk. “Then when the muezzins fell silent and Umar stood to preach, we kept quiet and not one of us spoke.” Ibn Shihab said: “So the coming out of the imam cuts off the prayer, and his speaking cuts off speech.”"
+   ],
+   "notes": [],
+   "source_sha256": "5e578494af461cb7be6641314b1ad6796b67b8d2c3096b8b6dc3d44a8afc34a5"
+  },
+  "5.8": {
+   "text": [
+    "He related to me from Malik, from Abu al-Nadr, the freedman of Umar ibn Ubaydullah, from Malik ibn Abi Amir, that Uthman ibn Affan used to say in his sermon, and he seldom left it out when he preached: “When the imam stands to preach on Friday, listen and keep quiet, for the one who keeps quiet and does not hear has the same share as the one who keeps quiet and hears. And when the prayer is established, make the rows even and stand shoulder to shoulder, for evenness of the rows is part of the completeness of the prayer.” Then he would not say the takbir until men whom he had charged with straightening the rows came to him and told him that they were straight, and then he would say the takbir."
+   ],
+   "notes": [
+    "The takbir is the saying of “Allah is greater” (Allahu akbar)."
+   ],
+   "source_sha256": "d7e4a6698dd1a8ccf0d9da3dc30f4f14346efe45948bfc55831898b87a553b26"
+  },
+  "5.9": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar saw two men talking while the imam was preaching on Friday, and he threw pebbles at them to make them be silent."
+   ],
+   "notes": [],
+   "source_sha256": "426cc7115ca6e3507a471c1b0810fcfc547e7be8b24725dd144846eb182b634b"
+  },
+  "5.10": {
+   "text": [
+    "He related to me from Malik that it had reached him that a man sneezed on Friday while the imam was preaching, and a person at his side invoked a blessing on him. He asked Sa'id ibn al-Musayyab about that, and he forbade him to do it and said: “Do not do it again.”",
+    "He related to me from Malik that he asked Ibn Shihab about speaking on Friday when the imam has come down from the pulpit, before he says the takbir. Ibn Shihab said: “There is no harm in that.”"
+   ],
+   "notes": [
+    "“Invoked a blessing on him” renders one Arabic verb for the customary reply to a person who sneezes."
+   ],
+   "source_sha256": "d4b5564eaa22210924432dc6592e12585be37e65be1f626d5f85352b795591db"
+  },
+  "5.11": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, that he used to say: “Whoever catches one rak'a of the Friday prayer, let him pray another with it.” Ibn Shihab said: “And that is the sunna.”",
+    "Malik said: “That is what I found the people of knowledge in our city following. That is because the Messenger of Allah, may Allah bless him and grant him peace, said: ‘Whoever catches a rak'a of the prayer has caught the prayer.’” Malik said, about one who is caught in a crush on Friday, and bows but is not able to prostrate until the imam stands up or the imam finishes his prayer: “If he is able to prostrate, having already bowed, let him prostrate when the people stand up. But if he is not able to prostrate until the imam finishes his prayer, then I prefer that he begin his prayer as a noon prayer, four.”"
+   ],
+   "notes": [],
+   "source_sha256": "e6dc48e0003dbe12cb6f13ef9a6d5175fdc0732182766a29ddcab4334b4ee778"
+  },
+  "5.12": {
+   "text": [
+    "Malik said: “Whoever has a nosebleed on Friday while the imam is preaching, and goes out and does not come back until the imam has finished his prayer, he prays four.” Malik said, about one who bows one rak'a with the imam on Friday, then has a nosebleed and goes out, and comes back when the imam has prayed both of the two rak'as: “He builds on it with another rak'a, so long as he has not spoken.” Malik said: “One who has a nosebleed, or to whom something happens that makes it unavoidable for him to go out, does not have to ask the imam's permission on Friday when he wants to go out.”"
+   ],
+   "notes": [],
+   "source_sha256": "78a4c66639c047856bba3482bee3a683b03c50a9eec0f325af4b84545266e202"
+  },
+  "5.13": {
+   "text": [
+    "Yahya related to me, from Malik, that he asked Ibn Shihab about the words of Allah, the Mighty and Majestic, ‘O you who believe, when the call is given for the prayer on Friday, strive towards the remembrance of Allah’ [al-Jumu'a: 9]. Ibn Shihab said: Umar ibn al-Khattab used to recite it: “When the call is given for the prayer on Friday, go on to the remembrance of Allah.” Malik said: “Striving, in the Book of Allah, is only deed and action. Allah, the Blessed and Exalted, says: ‘And when he turns away, he strives in the land’ [al-Baqara: 205]. And He, the Exalted, said: ‘But as for him who comes to you striving, and he is in fear’ [Abasa: 9]. And He said: ‘Then he turned his back, striving’ [al-Nazi'at: 22]. And He said: ‘Your striving is of many kinds’ [al-Layl: 4].” Malik said: “So the striving that Allah mentioned in His Book is not running on the feet, nor going at speed. He meant only deed and action.”"
+   ],
+   "notes": [
+    "“Strive” and “striving” render the Arabic word sa'y and its verb throughout; the same word also means to walk quickly or run, which is the sense Malik sets aside.",
+    "The verse references in square brackets are given as they stand in the Arabic edition."
+   ],
+   "source_sha256": "e7f40efdeb951fed8a1ba3a7b32ce3fe32ef7cc8e93f3c09ab7532ba974dddc8"
+  },
+  "5.14": {
+   "text": [
+    "Malik said: “When the imam halts at a village in which the Friday prayer is obligatory, and the imam is travelling, and he preaches and leads them in the Friday prayer, the people of that village and others pray the Friday prayer with him.” Malik said: “But if the imam, while travelling, holds the Friday prayer in a village in which the Friday prayer is not obligatory, there is no Friday prayer for him, nor for the people of that village, nor for those from elsewhere who held it with them. Let the people of that village and the others who are not travelling complete the prayer.” Malik said: “No Friday prayer is due from a traveller.”"
+   ],
+   "notes": [],
+   "source_sha256": "5b6feaf661edf52afa27d1f4ea88a5b72f10ff39c00e192e4058729715d82872"
+  },
+  "5.15": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, mentioned Friday and said: “In it there is an hour which no Muslim servant meets while he is standing in prayer, asking Allah for something, without His giving it to him.” And the Messenger of Allah, may Allah bless him and grant him peace, made a sign with his hand, showing how short it is."
+   ],
+   "notes": [],
+   "source_sha256": "deffe039063078327d7de95bd61242acb2676c2111c4ddee19894ec048d2a747"
+  },
+  "5.16": {
+   "text": [
+    "He related to me from Malik, from Yazid ibn Abdullah ibn al-Had, from Muhammad ibn Ibrahim ibn al-Harith al-Taymi, from Abu Salama ibn Abd al-Rahman ibn Awf, from Abu Hurayra, that he said: I went out to al-Tur and met Ka'b al-Ahbar and sat with him. He related to me from the Torah, and I related to him from the Messenger of Allah, may Allah bless him and grant him peace. Among the things I related to him was that I said: The Messenger of Allah, may Allah bless him and grant him peace, said: “The best day on which the sun has risen is Friday. On it Adam was created, on it he was sent down from the Garden, on it he was forgiven, and on it he died. On it the Hour will come. There is no beast that is not listening intently on Friday, from when morning comes until the sun rises, in dread of the Hour, except jinn and humans. And in it there is an hour which no Muslim servant comes upon while he is praying, asking Allah for something, without His giving it to him.” Ka'b said: “That is one day in every year.” I said: “No, in every Friday.” Then Ka'b read the Torah and said: “The Messenger of Allah, may Allah bless him and grant him peace, spoke the truth.” Abu Hurayra said: Then I met Basra ibn Abi Basra al-Ghifari, and he said: “Where have you come from?” I said: “From al-Tur.” He said: “Had I caught up with you before you went out to it, you would not have gone. I heard the Messenger of Allah, may Allah bless him and grant him peace, say: ‘Riding animals are not to be driven except to three mosques: to the Sacred Mosque, to this mosque of mine, and to the mosque of Iliya, or Bayt al-Maqdis.’” He was unsure which.",
+    "Abu Hurayra said: Then I met Abdullah ibn Salam and told him of my sitting with Ka'b al-Ahbar and of what I had related to him about Friday. I said: “Ka'b said: ‘That is one day in every year.’” He said: Abdullah ibn Salam said: “Ka'b was wrong.” I said: “Then Ka'b read the Torah and said: ‘No, it is in every Friday.’” Abdullah ibn Salam said: “Ka'b spoke the truth.” Then Abdullah ibn Salam said: “I know which hour it is.” Abu Hurayra said: I said to him: “Tell me of it, and do not be grudging with me.” Abdullah ibn Salam said: “It is the last hour of Friday.”",
+    "Abu Hurayra said: I said: “How can it be the last hour of Friday, when the Messenger of Allah, may Allah bless him and grant him peace, said: ‘No Muslim servant comes upon it while he is praying,’ and that hour is an hour in which no prayer is prayed?”",
+    "Abdullah ibn Salam said: “Did the Messenger of Allah, may Allah bless him and grant him peace, not say: ‘Whoever sits in a place waiting for the prayer is in prayer until he prays’?” Abu Hurayra said: I said: “Yes, he did.” He said: “Then that is it.”"
+   ],
+   "notes": [
+    "Al-Tur is “the Mount”; the Arabic does not say which mountain.",
+    "“He was forgiven” renders words that are literally “he was turned to”, that is, his repentance was accepted.",
+    "Iliya and Bayt al-Maqdis are two names for Jerusalem.",
+    "“Ka'b was wrong” renders a verb that also means “Ka'b lied”."
+   ],
+   "source_sha256": "4f37f826b4a8b8c7adb61b9f7b1687e7589dadb4e5bf08e7231233c8117a0a40"
+  },
+  "5.17": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, said: “What harm would it do any of you to get two garments for his Friday, other than his two working garments?”",
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar would not set out for the Friday prayer without having oiled and perfumed himself, unless he was in ihram."
+   ],
+   "notes": [
+    "Ihram is the consecrated state of a pilgrim, in which perfume is forbidden."
+   ],
+   "source_sha256": "930b1740ff1181e6471c75c3bfc90f2e6f5dbd5571fb6414208b5eda566c2d2a"
+  },
+  "5.18": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abi Bakr ibn Hazm, from someone who related to him from Abu Hurayra, that he used to say: “That one of you should pray on the open ground of al-Harra is better for him than that he should sit until, when the imam has stood up to preach, he comes stepping over people's necks on Friday.”",
+    "[p. 111]",
+    "Malik said: “The sunna among us is that the people face the imam on Friday when he intends to preach, both those of them who are next to the qibla and the others.”"
+   ],
+   "notes": [
+    "Al-Harra is the tract of black lava stones outside Medina.",
+    "The second paragraph is a page marker of the printed Arabic edition that stands in the source text.",
+    "The qibla is the direction of prayer, towards Mecca."
+   ],
+   "source_sha256": "eaf0bea98a4a936a0cabfc707c2a29f7dd5470e777d8ddb6348203a15a9abbae"
+  },
+  "5.19": {
+   "text": [
+    "Yahya related to me, from Malik, from Damra ibn Sa'id al-Mazini, from Ubaydullah ibn Abdullah ibn Utba ibn Mas'ud, that al-Dahhak ibn Qays asked al-Nu'man ibn Bashir: “What did the Messenger of Allah, may Allah bless him and grant him peace, recite on Friday, following sura al-Jumu'a?” He said: “He used to recite ‘Has the account of the Overwhelming reached you?’ [al-Ghashiya: 1]”"
+   ],
+   "notes": [],
+   "source_sha256": "0b960f935f3e92af63150d9e1bd31f9cd24d24a90498cf1c3fef30d31710412a"
+  },
+  "5.20": {
+   "text": [
+    "He related to me from Malik, from Safwan ibn Sulaym, and Malik said: “I do not know whether it is from the Prophet, may Allah bless him and grant him peace, or not,” that he said: “Whoever leaves the Friday prayer three times, without excuse or illness, Allah sets a seal upon his heart.”"
+   ],
+   "notes": [],
+   "source_sha256": "d1ec87e5667bf4ac026fa475002d00647652b2b67ac609e516287baec199fc05"
+  },
+  "5.21": {
+   "text": [
+    "He related to me from Malik, from Ja'far ibn Muhammad, from his father, that the Messenger of Allah, may Allah bless him and grant him peace, gave two sermons on Friday and sat between them."
+   ],
+   "notes": [],
+   "source_sha256": "10cb114aa612c582a0e9a3b23806f3f1ecc871b3dfa1d13f1873706472af31e6"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

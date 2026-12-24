@@ -1,0 +1,23 @@
+{
+ "book": 60,
+ "language": "en",
+ "title": "The Book of the Supplication of the Wronged",
+ "chapters": {
+  "1": "What is to be feared from the supplication of the wronged"
+ },
+ "reports": {
+  "60.1": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from his father, that Umar ibn al-Khattab appointed a freedman of his called Hunayy over the reserved pasture, and said: “Hunayy, keep your wing folded away from the people, and fear the supplication of the wronged, for the supplication of the wronged is answered. Let in the owner of the small herd of camels and the owner of the small flock of sheep, and keep from me the livestock of Ibn Awf and the livestock of Ibn Affan, for if their animals perish, the two of them will go back to palm trees and crops; but the owner of the small herd and the owner of the small flock, if their animals perish, will come to me with his children and say: ‘Commander of the Believers! Commander of the Believers!’ Am I then to abandon them, may you have no father? Water and pasture are easier for me than gold and silver. By Allah, they think that I have wronged them. It is their land and their waters; they fought for it in the Time of Ignorance and they accepted Islam upon it. By Him in whose hand my soul is, were it not for the animals on which I mount men in the way of Allah, I would not have reserved from them a single span of their land.”"
+   ],
+   "notes": [
+    "The reserved pasture (hima) is grazing land set aside by the ruler, here for animals kept for the public cause.",
+    "“Keep your wing folded away from the people” is literal; it means: be gentle with them and do not oppress them.",
+    "“May you have no father” is an Arabic exclamation of urging, not a real curse.",
+    "The word “men” is supplied."
+   ],
+   "source_sha256": "5ff4148696d67d41363ee087020ff3a0ea93e85d1c629d0a44a942f981e8d2b0"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

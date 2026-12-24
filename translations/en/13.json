@@ -1,0 +1,66 @@
+{
+ "book": 13,
+ "language": "en",
+ "title": "The Book of the Prayer for Rain",
+ "chapters": {
+  "1": "What is done in praying for rain",
+  "2": "What has come down about praying for rain",
+  "3": "Seeking rain by the stars"
+ },
+ "reports": {
+  "13.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Abi Bakr ibn Amr ibn Hazm, that he heard Abbad ibn Tamim say: I heard Abdullah ibn Zayd al-Mazini say: “The Messenger of Allah, may Allah bless him and grant him peace, went out to the place of prayer and prayed for rain, and he turned his cloak round when he faced the qibla.” Malik was asked about the prayer for rain, how much it is. He said: “Two rak'as. But the imam begins with the prayer before the sermon. He prays two rak'as, then he gives the sermon standing and supplicates. He faces the qibla, and he turns his cloak round when he faces the qibla. He recites aloud in the two rak'as. When he turns his cloak round, he puts what was on his right on his left and what was on his left on his right. The people turn their cloaks round when the imam turns his cloak round, and they face the qibla while sitting.”"
+   ],
+   "notes": [
+    "“The place of prayer” renders musalla, the open ground outside the town where such prayers are held.",
+    "The qibla is the direction of prayer, towards the Ka'ba."
+   ],
+   "source_sha256": "c89a0d775257c053574f828c28cd478c7922eb37be63a1dcc29cdc14a96832ed"
+  },
+  "13.2": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Amr ibn Shu'ayb, that the Messenger of Allah, may Allah bless him and grant him peace, when he prayed for rain, would say: “O Allah, give water to Your servants and Your beasts, spread Your mercy, and give life to Your dead land.”"
+   ],
+   "notes": [],
+   "source_sha256": "c8501011e9c689cd0ff4117bb7a8f53cd11f18c90f6ae63488ce5262efcc7100"
+  },
+  "13.3": {
+   "text": [
+    "He related to me from Malik, from Sharik ibn Abdullah ibn Abi Namir, from Anas ibn Malik, that he said: A man came to the Messenger of Allah, may Allah bless him and grant him peace, and said: “Messenger of Allah, the livestock have perished and the roads are cut off, so call upon Allah.” The Messenger of Allah, may Allah bless him and grant him peace, supplicated, and we were rained on from one Friday to the next. He said: Then a man came to the Messenger of Allah, may Allah bless him and grant him peace, and said: “Messenger of Allah, the houses have fallen down, the roads are cut off and the livestock have perished.” The Messenger of Allah, may Allah bless him and grant him peace, said: “O Allah, the tops of the mountains and the hills, the beds of the valleys and the places where trees grow.” He said: And it drew away from Medina as a garment is drawn off. Malik said, about a man who missed the prayer for rain but caught the sermon, and wanted to pray it in the mosque, or in his house when he returned: Malik said: “He has latitude in that. If he wishes he does it, or he leaves it.”"
+   ],
+   "notes": [
+    "The Arabic does not name what drew away from Medina; the clouds or the rain are meant."
+   ],
+   "source_sha256": "f90b44e271cae3190ffe41b10b417a932e3f99a6ea0328a8c2f702e613eb6720"
+  },
+  "13.4": {
+   "text": [
+    "Yahya related to me, from Malik, from Salih ibn Kaysan, from Ubaydullah ibn Abdullah ibn Utba ibn Mas'ud, from Zayd ibn Khalid al-Juhani, that he said: The Messenger of Allah, may Allah bless him and grant him peace, led us in the dawn prayer at al-Hudaybiya, after rain that had fallen in the night. When he finished he turned to the people and said: “Do you know what your Lord has said?” They said: “Allah and His Messenger know best.” He said: “He said: ‘Some of My servants have entered the morning believing in Me, and some disbelieving in Me. As for the one who said: We have been given rain by the bounty of Allah and His mercy, that one believes in Me and disbelieves in the star. And as for the one who said: We have been given rain by the naw' of such-and-such, that one disbelieves in Me and believes in the star.’”"
+   ],
+   "notes": [
+    "A naw' is the setting of one star at dawn as another rises opposite it; the Arabs before Islam attributed rain to these."
+   ],
+   "source_sha256": "1ddd3d8c7fde5aaa7d624426bf8e81d4b1b8057f023d727cec7e276f6776b40c"
+  },
+  "13.5": {
+   "text": [
+    "He related to me from Malik that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, used to say: “When it arises from the direction of the sea and then turns towards Syria, that is a copious spring.”"
+   ],
+   "notes": [
+    "The saying is terse and its subject is not named; a cloud is understood. “Turns towards Syria” means turns northward. The translation is literal and the sense is uncertain."
+   ],
+   "source_sha256": "6dcf8ee9765e262a5233268a96d858f37090bb7fa7bd5bf2953b192f63fa3e0e"
+  },
+  "13.6": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abu Hurayra used to say, when morning came and the people had been given rain: “We have been given rain by the naw' of the Opening.” Then he would recite this verse: ‘Whatever mercy Allah opens to the people, none can withhold it, and whatever He withholds, none can release it after Him’ [Fatir: 2]."
+   ],
+   "notes": [
+    "“The naw' of the Opening” plays on the star-names of the old sayings: the rain is credited to Allah's opening of mercy, in the words of the verse."
+   ],
+   "source_sha256": "542f65d56ad7a9450e4e78a4fc6d34d4082e685ddece515e9c144a0f5f4b881c"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

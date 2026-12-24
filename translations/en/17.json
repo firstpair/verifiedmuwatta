@@ -1,0 +1,532 @@
+{
+ "book": 17,
+ "language": "en",
+ "title": "The Book of Zakat",
+ "chapters": {
+  "1": "What zakat is due on",
+  "2": "Zakat on coin, of gold and silver",
+  "3": "Zakat on mines",
+  "4": "The zakat on buried treasure",
+  "5": "Jewellery, unworked gold and ambergris, on which there is no zakat",
+  "6": "The zakat on the property of orphans, and trading with it on their behalf",
+  "7": "The zakat on an inheritance",
+  "8": "Zakat on a debt",
+  "9": "The zakat on goods",
+  "10": "What has come down about hoarded treasure",
+  "11": "The zakat on livestock",
+  "12": "What has come down about the zakat on cattle",
+  "13": "The zakat of associates",
+  "14": "What has come down about the newborn lambs and kids that are counted in the zakat",
+  "15": "What is done about the zakat of two years when they come together",
+  "16": "The prohibition of making things hard for people in the zakat",
+  "17": "Taking the zakat, and who is permitted to take it",
+  "18": "What has come down about collecting the zakat and being strict about it",
+  "19": "The zakat on the fruit of date palms and vines that is estimated",
+  "20": "The zakat on grains and olives",
+  "21": "Produce on which there is no zakat",
+  "22": "Fruits, fodder plants and vegetables on which there is no zakat",
+  "23": "What has come down about the zakat on slaves, horses and honey",
+  "24": "The jizya of the People of the Book and the Magians",
+  "25": "The tenths taken from the people of the covenant of protection",
+  "26": "Buying back what was given as alms and going back on it",
+  "27": "Those on whom the zakat of the breaking of the fast is obligatory",
+  "28": "The measure of the zakat of the breaking of the fast",
+  "29": "The time for sending the zakat of the breaking of the fast",
+  "30": "Those for whom the zakat of the breaking of the fast is not obligatory"
+ },
+ "reports": {
+  "17.1": {
+   "text": [
+    "He related to me from Malik, from Amr ibn Yahya al-Mazini, from his father, that he said: I heard Abu Sa'id al-Khudri say: The Messenger of Allah, may Allah bless him and grant him peace, said: “There is no zakat on fewer than five camels, there is no zakat on less than five uqiyyas, and there is no zakat on less than five wasqs.”"
+   ],
+   "notes": [
+    "The Arabic word here is sadaqa, rendered “zakat” throughout this book where the obligatory due is meant.",
+    "The uqiyya is a weight of silver, and the wasq is a measure of volume for dates and grain."
+   ],
+   "source_sha256": "43cf6ebfe91a9e146c4607daca20743da306144168f2237fa70082bb284a9a11"
+  },
+  "17.2": {
+   "text": [
+    "He related to me from Malik, from Muhammad ibn Abdullah ibn Abd al-Rahman ibn Abi Sa'sa'a al-Ansari, then al-Mazini, from his father, from Abu Sa'id al-Khudri, that the Messenger of Allah, may Allah bless him and grant him peace, said: “There is no zakat on less than five wasqs of dates, there is no zakat on less than five uqiyyas of silver, and there is no zakat on fewer than five camels.”"
+   ],
+   "notes": [],
+   "source_sha256": "ef3868c32b5246a5689998c4a448f276c5752b70b1e46c29eabcf3350e306d13"
+  },
+  "17.3": {
+   "text": [
+    "He related to me from Malik that it had reached him that Umar ibn Abd al-Aziz wrote to his governor over Damascus about zakat: “Zakat is only on tilled crops, coin and livestock.” Malik said: “Zakat is due on three things only: on tilled crops, coin and livestock.”"
+   ],
+   "notes": [],
+   "source_sha256": "bb57fe55d39bd3aaabc0ce6ecd246fb5ad62005d85f7d9c98db496de0a93ada4"
+  },
+  "17.4": {
+   "text": [
+    "Yahya related to me, from Malik, from Muhammad ibn Uqba, the freedman of al-Zubayr, that he asked al-Qasim ibn Muhammad about a mukatab of his with whom he had settled for a great sum of money: did he owe zakat on it? Al-Qasim said that Abu Bakr al-Siddiq “did not take zakat from any wealth until a year had passed over it.”",
+    "Al-Qasim ibn Muhammad said: When Abu Bakr gave the people their stipends, he would ask a man: “Do you have any wealth on which zakat has fallen due from you?” If he said yes, “he took the zakat of that wealth out of his stipend,” and if he said no, “he handed him his stipend and took nothing from it.”"
+   ],
+   "notes": [
+    "A mukatab is a slave who has contracted with his master to buy his freedom by instalments; here the master had agreed to take a single sum in settlement of the contract."
+   ],
+   "source_sha256": "9c7cb69f9566c70c2a0d44b9f8aab09b02671d48c347c834f96df10c38abde22"
+  },
+  "17.5": {
+   "text": [
+    "He related to me from Malik, from Umar ibn Husayn, from A'isha bint Qudama, from her father, that he said: When I came to Uthman ibn Affan to collect my stipend, he would ask me: “Do you have any wealth on which zakat has fallen due from you?” He said: If I said yes, “he took the zakat of that wealth out of my stipend,” and if I said no, “he paid me my stipend.”"
+   ],
+   "notes": [],
+   "source_sha256": "53a546512c6eab2d9045225cf89077119f7173bc578b31adff696e1098c627a4"
+  },
+  "17.6": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar used to say: “No zakat is due on wealth until a year has passed over it.”"
+   ],
+   "notes": [],
+   "source_sha256": "18faebff11e4d6693dd46796738899370b38c6a19a3be1a92462aa55d2a10889"
+  },
+  "17.7": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, that he said: “The first to take zakat from the stipends was Mu'awiya ibn Abi Sufyan.” Malik said: “The sunna about which there is no disagreement among us is that zakat is due on twenty dinars in coin, just as it is due on two hundred dirhams.” Malik said: “There is no zakat on twenty dinars that are plainly short in weight. If they increase until, with the increase, they amount to twenty dinars of full weight, then zakat is due on them. There is no zakat on less than twenty dinars in coin. There is no zakat on two hundred dirhams that are plainly short in weight. If they increase until, with the increase, they amount to two hundred dirhams in full, then zakat is due on them. If they pass in trade as full-weight coins pass, I hold that zakat is due on them, whether they are dinars or dirhams.” Malik said, about a man who had one hundred and sixty dirhams of full weight, the rate of exchange for dirhams in his town being eight dirhams to the dinar: “No zakat is due on them. Zakat is due only on twenty dinars in coin or two hundred dirhams.” Malik said, about a man who had five dinars from a gain or from something else, and he traded with them, and the year had not come round before they reached the amount on which zakat is due: “He pays zakat on them, even if they became complete only one day before the year passed over them, or one day after the year passed over them. Then there is no zakat on them until a year has passed over them from the day zakat was paid on them.” Malik said, about a man who had ten dinars and traded with them, and the year passed over them when they had reached twenty dinars: “He pays zakat on them on the spot and does not wait for a year to pass over them from the day they reached the amount on which zakat is due, because the year has passed over them and he has twenty of them in his possession. Then there is no zakat on them until a year has passed over them from the day zakat was paid on them.” Malik said: “The agreed practice among us concerning the hire of slaves, their earnings paid to the master, the rent of dwellings and the payments of a mukatab is that no zakat is due on any of that, be it little or much, until a year has passed over it from the day its owner takes possession of it.” Malik said, about gold and silver held among partners: “Whoever among them has a share that reaches twenty dinars in coin or two hundred dirhams owes zakat on it, and whoever has a share that falls short of the amount on which zakat is due owes no zakat. If all their shares reach the amount on which zakat is due, and some of them have a larger portion in it than others, there is taken from each one of them in proportion to his share, provided that the share of each one of them holds the amount on which zakat is due. That is because the Messenger of Allah, may Allah bless him and grant him peace, said: ‘There is no zakat on less than five uqiyyas of silver.’” Malik said: “This is what I like best of what I have heard about that.” Malik said: “If a man has gold or silver scattered in the hands of various people, he should reckon it all up and then pay out the zakat that has fallen due from him on the whole of it.” Malik said: “Whoever acquires gold or silver owes no zakat on it until a year has passed over it from the day he acquired it.”"
+   ],
+   "notes": [
+    "The Arabic text has “the rent of the poor” (al-masakin), which appears to be a copyist's slip for “the rent of dwellings” (al-masakin without the long vowel); it is translated accordingly.",
+    "“Their earnings paid to the master” renders one word, kharaj, the fixed sum a slave pays his master out of his earnings."
+   ],
+   "source_sha256": "c210426895f13d7daabdaa5b3d5a878435d7e587002e221c6589f591b9b221e5"
+  },
+  "17.8": {
+   "text": [
+    "Yahya related to me, from Malik, from Rabi'a ibn Abi Abd al-Rahman, from more than one person, that the Messenger of Allah, may Allah bless him and grant him peace, “granted to Bilal ibn al-Harith al-Muzani the mines of al-Qabaliyya,” which lie in the direction of al-Fur'. Nothing is taken from those mines to this day except zakat. Malik said: “I hold, and Allah knows best, that nothing is taken from what comes out of mines until what comes out of them reaches the amount of twenty dinars in coin or two hundred dirhams. When it reaches that, zakat is due on it on the spot, and on whatever exceeds that, it is taken at the same rate for as long as the mine goes on yielding. If its vein gives out and a yield comes again after that, it is like the first: zakat begins on it afresh as it began on the first.” Malik said: “A mine is in the position of a sown crop. The same is taken from it as is taken from a sown crop. It is taken from it when it comes out of the mine, on that very day, and one does not wait for a year over it, just as the tenth is taken from a sown crop when it is reaped and one does not wait for a year to pass over it.”"
+   ],
+   "notes": [
+    "The place names al-Qabaliyya and al-Fur' are vowelled by conjecture, since the Arabic is unvowelled."
+   ],
+   "source_sha256": "5a416e76de78cc7bd591f7dd60263372800b65c3d9c2527bfec5ed09cd6e4f1e"
+  },
+  "17.9": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Sa'id ibn al-Musayyab and from Abu Salama ibn Abd al-Rahman, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “On buried treasure the fifth is due.” Malik said: “The practice about which there is no disagreement among us, and which I have heard the people of knowledge state, is that buried treasure is only what is found buried from the burials of the time of ignorance, so long as it was not sought by spending money and no expense, great labour or outlay was incurred for it. As for what was sought by spending money and for which great labour was incurred, so that it was struck one time and missed another, that is not buried treasure.”"
+   ],
+   "notes": [
+    "“Buried treasure” renders the Arabic term rikaz.",
+    "“The time of ignorance” is the period before Islam."
+   ],
+   "source_sha256": "57a5d253db9a9e37e6f59569c071f53076603bc05294e11d847d39486e6868e6"
+  },
+  "17.10": {
+   "text": [
+    "Yahya related to me, from Malik, from Abd al-Rahman ibn al-Qasim, from his father, that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, had charge of her brother's daughters, orphans in her care, who had jewellery, “and she did not pay zakat out of their jewellery.”"
+   ],
+   "notes": [],
+   "source_sha256": "b070140fff4944c9a3f84f0a12eb7d73779bbfab5b7c139361ade5971d56f9e0"
+  },
+  "17.11": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar used to adorn his daughters and his slave girls with gold, and then “he did not pay zakat out of their jewellery.” Malik said: “Whoever has unworked gold, or jewellery of gold or silver that is not put to use by being worn, owes zakat on it every year. It is weighed and a quarter of a tenth of it is taken, unless it falls short of the weight of twenty dinars in coin or two hundred dirhams; if it falls short of that, there is no zakat on it. Zakat is due on it only when he keeps it for something other than wearing. As for unworked gold and broken jewellery which its owners mean to repair and wear, it is in the position of the household goods that people keep, and its owners owe no zakat on it.” Malik said: “There is no zakat on pearls, nor on musk, nor on ambergris.”"
+   ],
+   "notes": [
+    "“Unworked gold” renders tibr, gold or silver not yet struck into coin or made into jewellery."
+   ],
+   "source_sha256": "0a1db8bccac77f62af8ee6032690927b21be30508b1cc3198622bcd6dd2ac600"
+  },
+  "17.12": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Umar ibn al-Khattab said: “Trade with the property of orphans, so that zakat does not eat it up.”"
+   ],
+   "notes": [],
+   "source_sha256": "82bbea3a48abb333633542e055cb6cf0b8dc578c1ad921f378adabfeebb5e703"
+  },
+  "17.13": {
+   "text": [
+    "He related to me from Malik, from Abd al-Rahman ibn al-Qasim, from his father, that he said: A'isha had charge of me and a brother of mine, two orphans in her care, and she “used to pay zakat out of our property.”"
+   ],
+   "notes": [],
+   "source_sha256": "9a1063b8bb91dae2739ec9a024b54972def7a95e21ee0c1bc5d2202388720486"
+  },
+  "17.14": {
+   "text": [
+    "He related to me from Malik that it had reached him that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, “used to give the property of the orphans who were in her care to someone who would trade with it on their behalf.”"
+   ],
+   "notes": [],
+   "source_sha256": "0e16f0391ce1f3145f44ea263dcb5cc94957a820feaed53a180d241d7401eefa"
+  },
+  "17.15": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he “bought some property for his brother's sons, orphans in his care, and that property was later sold for a great deal of money.” Malik said: “There is no harm in trading with the property of orphans on their behalf if the guardian is trustworthy, and I do not hold him liable for loss.”"
+   ],
+   "notes": [],
+   "source_sha256": "a45da530e77acb5b574f687c379f5366fb7e31d34d95f161ac9bcfe05b094c09"
+  },
+  "17.16": {
+   "text": [
+    "Yahya related to me, from Malik, that he said: “When a man dies without having paid the zakat on his wealth, I hold that it is taken from the third of his estate, and the third is not exceeded for it. It is given precedence over the bequests. I regard it as being in the position of a debt he owes, and for that reason I hold that it is given precedence over the bequests.” He said: “That is when the dead man made a bequest of it.” He said: “If the dead man made no bequest of it and his family do it, that is good; and if his family do not do it, it is not binding on them.” He said: “The sunna among us about which there is no disagreement is that an heir owes no zakat on wealth he has inherited, whether a debt, goods, a house, a slave or a slave girl, until a year has passed over the price of what he sold of it, or over what he collected, from the day he sold it and took possession.” Malik said: “The sunna among us is that an heir owes no zakat on wealth he has inherited until a year has passed over it.”"
+   ],
+   "notes": [],
+   "source_sha256": "d3ec8ca8f420b8bc227b98bf02ed54cdd49d50b656efdb3e3dec1e4a81fb7627"
+  },
+  "17.17": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from al-Sa'ib ibn Yazid, that Uthman ibn Affan used to say: “This is the month of your zakat. Whoever owes a debt, let him pay his debt, so that your wealth may be made clear and you pay the zakat from it.”"
+   ],
+   "notes": [],
+   "source_sha256": "d26d2241561391d001e1cb44c99649654365332657eb422d49305fc25500e144"
+  },
+  "17.18": {
+   "text": [
+    "He related to me from Malik, from Ayyub ibn Abi Tamima al-Sakhtiyani, that Umar ibn Abd al-Aziz “wrote about some property that one of the governors had seized unjustly, ordering that it be returned to its owners and that zakat be taken on it for the years that had gone by. Then he followed that with a letter saying that only a single zakat should be taken from it, for it had been property beyond reach.”"
+   ],
+   "notes": [
+    "“Property beyond reach” renders the term dimar, wealth whose owner has no hope of recovering it."
+   ],
+   "source_sha256": "8a721b63bb3bfc97c540cef736d5482be4ac25b464c257b27f4bd96a6e04c192"
+  },
+  "17.19": {
+   "text": [
+    "He related to me from Malik, from Yazid ibn Khusayfa, that he asked Sulayman ibn Yasar about “a man who has wealth and owes a debt equal to it: does he owe zakat?” He said: “No.” Malik said: “The practice about which there is no disagreement among us concerning a debt is that its owner does not pay zakat on it until he collects it. Even if it stays with the one who owes it for a number of years and then its owner collects it, only a single zakat is due from him. If he collects part of it, an amount on which zakat is not due, then if he has other wealth, besides what he collected, on which zakat is due, zakat is paid on it together with what he collected of that debt of his.” He said: “If he has no ready money other than what he recovered of his debt, and what he recovered of his debt is not an amount on which zakat is due, he owes no zakat on it. But let him keep count of what he recovered; then if he afterwards recovers an amount that, together with what he collected before, completes the amount for zakat, he owes zakat on it.” He said: “Whether he has used up what he recovered first or has not used it up, zakat is due from him on it together with what he has recovered of his debt. When what he has recovered reaches twenty dinars in coin or two hundred dirhams, he owes zakat on it. Then on whatever he recovers after that, little or much, he owes zakat in proportion.” Malik said: “The proof that a debt which is out of reach for years and is then recovered bears only a single zakat is that goods stay with a man for trade for years and then he sells them, and he owes only a single zakat on their price. That is because the owner of the debt or of the goods is not obliged to pay the zakat on that debt or those goods out of other wealth. The zakat on each thing is paid only out of that thing, and zakat is not paid out of one thing on behalf of another.” Malik said: “The practice among us concerning a man who owes a debt and has goods sufficient to settle the debt he owes, and who has ready money besides that of an amount on which zakat is due, is that he pays zakat on the ready money in his hand on which zakat is due. If he has no goods and cash beyond what settles his debt, he owes no zakat until he has ready money in excess of his debt of an amount on which zakat is due; then he must pay zakat on it.”"
+   ],
+   "notes": [
+    "“Ready money” renders nadd, wealth in hand in the form of coin."
+   ],
+   "source_sha256": "3deec8670f64e26efb183378ba89935f0a789eefc75b2ab24004b3dfb7ef3143"
+  },
+  "17.20": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Zurayq ibn Hayyan, and Zurayq was in charge of the toll station of Egypt in the time of al-Walid, Sulayman and Umar ibn Abd al-Aziz, and he mentioned that Umar ibn Abd al-Aziz wrote to him: “Look to those of the Muslims who pass by you, and take from what is apparent of their wealth, from the merchandise they trade in, one dinar out of every forty dinars. On what is less, take at that rate, down to twenty dinars. If it falls short of that by a third of a dinar, leave it and take nothing from it. As for those of the people under protection who pass by you, take from the merchandise they trade in one dinar out of every twenty dinars. On what is less, take at that rate, down to ten dinars. If it falls short of that by a third of a dinar, leave it and take nothing from it. And write for them, for what you take from them, a document valid until the same time the next year.” Malik said: “The practice among us concerning goods that are turned over in trade is that when a man has paid the zakat on his wealth and then buys goods with it, cloth or slaves or the like, and then sells them before a year has passed over it, he pays no zakat on that wealth until a year has passed over it from the day he paid zakat on it. And if he does not sell those goods for years, he owes no zakat on any of those goods, however long the time. When he sells them, only a single zakat is due on them.” Malik said: “The practice among us concerning a man who buys wheat or dates or something else with gold or silver for trade, then holds it until a year has passed over it and then sells it, is that he owes zakat on it at the time he sells it, if its price reaches the amount on which zakat is due. That is not like the crop a man reaps from his land, nor like the date harvest.” Malik said: “As for wealth that a man has and turns over in trade, none of which comes to its owner as ready money in an amount on which he would owe zakat, he sets himself a month of the year in which he values the goods for trade that he has and reckons up the cash or coin that he has. If all of it reaches the amount on which zakat is due, he pays zakat on it.” Malik said: “Those of the Muslims who trade and those who do not trade are alike. They owe only one zakat in each year, whether they traded with it or did not trade.”"
+   ],
+   "notes": [
+    "The name Zurayq can also be read Ruzayq; the unvowelled Arabic does not decide.",
+    "“The people under protection” renders ahl al-dhimma, non-Muslims living under Muslim rule."
+   ],
+   "source_sha256": "82faae73c96d9e553ae80966ef70126b903cc0c778bdd664585a230475ab1034"
+  },
+  "17.21": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Dinar, that he said: I heard Abdullah ibn Umar being asked what hoarded treasure is, and he said: “It is the wealth from which zakat is not paid.”"
+   ],
+   "notes": [
+    "“Hoarded treasure” renders kanz, the word used in the Quran for gold and silver that are hoarded."
+   ],
+   "source_sha256": "9ef11ae12b314e1a366754c2d5f52a45762b5baf7f1ba243c4d523e0a6e1eb90"
+  },
+  "17.22": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Dinar, from Abu Salih al-Samman, from Abu Hurayra, that he used to say: “Whoever has wealth on which he has not paid the zakat, it will be made to appear to him on the Day of Resurrection as a bald serpent with two black spots, which will pursue him until it has him in its power, saying: ‘I am your hoarded treasure.’”"
+   ],
+   "notes": [
+    "“Two black spots” renders zabibatan, usually explained as two dark marks above the serpent's eyes; others explain it as two flecks of foam at the corners of its mouth."
+   ],
+   "source_sha256": "30972e3a1844ef9b8c17fdf7e4c950f36c4226b0a017b0b1bd0128a5cd13e6ff"
+  },
+  "17.23": {
+   "text": [
+    "Yahya related to me, from Malik, that he read the document of Umar ibn al-Khattab about zakat. He said: I found in it: “In the name of Allah, the All-Merciful, the Most Merciful. The document of zakat.",
+    "On twenty-four camels and fewer, sheep are due: for every five, one sheep. On what is above that, up to thirty-five, a bint makhad; if there is no bint makhad, then a male ibn labun. On what is above that, up to forty-five, a bint labun. On what is above that, up to sixty, a hiqqa fit to be covered by the stallion. On what is above that, up to seventy-five, a jadha'a. On what is above that, up to ninety, two bint labuns. On what is above that, up to one hundred and twenty, two hiqqas fit to be covered by the stallion. On whatever camels exceed that, for every forty a bint labun, and for every fifty a hiqqa. On pasturing sheep and goats, when they reach forty, up to one hundred and twenty, one sheep. On what is above that, up to two hundred, two sheep. On what is above that, up to three hundred, three sheep. On whatever exceeds that, for every hundred one sheep. No he-goat is to be given in zakat, nor an aged animal, nor one with a defect, unless the collector wishes. What is separate is not to be brought together, and what is together is not to be separated, for fear of the zakat. Whatever belongs to two associates, they settle between themselves equally. And on silver, when it reaches five uqiyyas, a quarter of a tenth.”"
+   ],
+   "notes": [
+    "The camel terms are kept: a bint makhad is a she-camel in her second year, an ibn labun and a bint labun are a male and a female in the third year, a hiqqa is a she-camel in her fourth year, and a jadha'a is a she-camel in her fifth year.",
+    "The quotation opened in the first paragraph runs on to the end of the second."
+   ],
+   "source_sha256": "54647efc7fc2028ee4a021b657fe7030ae327bfac0368932787a68de8eb3cf19"
+  },
+  "17.24": {
+   "text": [
+    "Yahya related to me, from Malik, from Humayd ibn Qays al-Makki, from Tawus al-Yamani, that Mu'adh ibn Jabal al-Ansari “took a tabi' from thirty cows and a musinna from forty cows. He was brought what was less than that, and he refused to take anything from it and said: ‘I have heard nothing about it from the Messenger of Allah, may Allah bless him and grant him peace, until I meet him and ask him.’” Then the Messenger of Allah, may Allah bless him and grant him peace, died before Mu'adh ibn Jabal arrived. Yahya said: Malik said: “The best that I have heard about one who has sheep and goats with two separate shepherds, or with separate shepherds in various districts, is that all of that is added together against its owner and he pays his zakat from it. The like of that is a man who has gold or silver scattered in the hands of various people: he should add it together and pay out of it the zakat that has fallen due from him on it.” Yahya said: Malik said, about a man who has sheep and goats: “They are added together against him in the zakat, and if there is among them the amount on which zakat is due, zakat is paid on them.” He said: “They are all one kind of flock. And in the document of Umar ibn al-Khattab: ‘On pasturing sheep and goats, when they reach forty head, one head.’” Malik said: “If the sheep are more than the goats and their owner owes only one head, the collector takes that head which has fallen due from the owner of the property from the sheep; and if the goats are more than the sheep, it is taken from them. If the sheep and the goats are equal, he takes the head from whichever of the two he wishes.” Yahya said: Malik said: “Likewise Arabian camels and Bactrian camels are added together against their owner in the zakat.” He said: “They are all camels. If the Arabian camels are more than the Bactrian and their owner owes only one camel, let him take their zakat from the Arabian camels. If the Bactrian camels are more, let him take it from them. If they are equal, let him take it from whichever of the two he wishes.” Malik said: “Likewise cattle and buffaloes are added together in the zakat against their owner.” He said: “They are all cattle. If the cattle are more than the buffaloes and their owner owes only one cow, let him take the zakat of both from the cattle. If the buffaloes are more, let him take it from them. If they are equal, let him take it from whichever of the two he wishes. When zakat is due on that, zakat is paid on both kinds together.” Yahya said: Malik said: “Whoever acquires livestock, camels or cattle or sheep and goats, owes no zakat on them until a year has passed over them from the day he acquired them, unless he already had before them a nisab of livestock. The nisab is the amount on which zakat is due: either five camels, or thirty cows, or forty sheep or goats. So if a man has five camels, or thirty cows, or forty sheep or goats, and then acquires in addition to them camels or cattle or sheep and goats, by purchase or gift or inheritance, he pays zakat on them together with his livestock when he pays zakat on it, even if a year has not passed over what was acquired. And even if zakat had been paid on the livestock he acquired in addition to his own one day before he bought it, or one day before he inherited it, he pays zakat on it together with his livestock when he pays zakat on his livestock.” Yahya said: Malik said: “The like of that is silver on which a man pays zakat and then buys goods with it from another man, and zakat has fallen due from that one on those goods of his when he sells them. So the other man pays the zakat on it this day, and the other will have paid zakat on it on the morrow.” Malik said, about a man who had sheep and goats on which zakat was not due, and who bought in addition to them many sheep and goats, on fewer than which zakat is due, or inherited them: “No zakat is due from him on any of the sheep and goats until a year has passed over them from the day he acquired them by purchase or inheritance. That is because whatever livestock a man has on which zakat is not due, be it camels or cattle or sheep and goats, is not counted as a nisab of property until there is in each kind of them the amount on which zakat is due. That is the nisab together with which zakat is paid on whatever its owner acquires in addition to it, little or much, of livestock.” Malik said: “If a man had camels or cattle or sheep and goats, in each kind of which zakat was due, and then acquired in addition to them a camel or a cow or a sheep, he would pay zakat on it together with his livestock when he pays zakat on it.” Yahya said: Malik said: “This is what I like best of what I have heard about this.” Malik said, about the animal due that is owed by a man and is not found in his possession: “If it is a bint makhad and it is not found, a male ibn labun is taken in its place. If it is a bint labun or a hiqqa or a jadha'a and he does not have it, the owner of the camels must buy it for him so as to bring it to him. I do not like him to give him its value.” Malik said, about camels that draw water, cattle that work the water-wheel and plough cattle: “I hold that zakat is taken from all of that when zakat is due on it.”"
+   ],
+   "notes": [
+    "A tabi' is a calf in its second year and a musinna is a cow in its third year.",
+    "“Sheep and goats” renders the single word ghanam, which covers both; “head” renders shat, one animal of either kind.",
+    "The camel terms are kept: a bint makhad is a she-camel in her second year, an ibn labun and a bint labun are a male and a female in the third year, a hiqqa is a she-camel in her fourth year, and a jadha'a is a she-camel in her fifth year.",
+    "In the comparison with silver the Arabic says “the other” of both men and ends with “on the morrow”, where “the day before” would be expected; the passage is translated literally and its sense is uncertain."
+   ],
+   "source_sha256": "57338d839f7e02b27ba8762720cf16cd1bd20caf50aa63997f2d3210bfcd4189"
+  },
+  "17.25": {
+   "text": [
+    "Yahya said: Malik said, about two associates, when the shepherd is one, the stud male is one, the night pen is one and the bucket is one: “The two men are associates, even if each of them knows his own animals from those of his companion.” He said: “One who does not know his own animals from those of his companion is not an associate; he is only a partner.” Malik said: “Zakat is not due from two associates until each of them has the amount on which zakat is due. The explanation of that is that if one of the two associates has forty head of sheep or more and the other has fewer than forty head, the zakat falls on the one who has the forty head, and there is no zakat on the one who has fewer than that. If each of them has the amount on which zakat is due, the two are taken together in the zakat, and zakat is due from both of them together. If one of them has a thousand head, or fewer than that, of an amount on which zakat is due, and the other has forty head or more, they are two associates who settle the difference between themselves equally, according to the number of their animals: on the thousand its share, and on the forty its share.” Malik said: “Two associates in camels are in the position of two associates in sheep and goats. They are taken together in the zakat when each of them has the amount on which zakat is due. That is because the Messenger of Allah, may Allah bless him and grant him peace, said: ‘There is no zakat on",
+    "fewer than five camels,’ and Umar ibn al-Khattab said: ‘On pasturing sheep and goats, when they reach forty head, one head.’” Yahya said: Malik said: “This is what I like best of what I have heard about that.” Malik said: “Umar ibn al-Khattab said: ‘What is separate is not to be brought together, and what is together is not to be separated, for fear of the zakat.’ By that he means only the owners of livestock.” Malik said: “The explanation of his words ‘What is separate is not to be brought together’ is that there are three persons, each of whom has forty head of sheep, so that zakat has fallen due from each of them on his sheep; then when the collector draws near to them they bring them together, so that they owe only one head on them. They were forbidden to do that. The explanation of his words ‘and what is together is not to be separated’ is that two associates each have one hundred and one head of sheep, so that they owe three head on them; then when the collector draws near to them they separate their sheep, so that each of them owes only one head. That was forbidden. So it was said: ‘What is separate is not to be brought together, and what is together is not to be separated, for fear of the zakat.’” Malik said: “This is what I have heard about that.”"
+   ],
+   "notes": [
+    "The Arabic source breaks the paragraph in the middle of the Prophet's words, and the break is kept here.",
+    "“Associates” renders khalitan, two owners who run their animals as one flock or herd while each still owns his own animals."
+   ],
+   "source_sha256": "7c3de38c0bf8a398ba8520425026565f17899351c5846ab45a41a7b147854831"
+  },
+  "17.26": {
+   "text": [
+    "Yahya related to me, from Malik, from Thawr ibn Zayd al-Dili, from a son of Abdullah ibn Sufyan al-Thaqafi, from his grandfather Sufyan ibn Abdullah, that Umar ibn al-Khattab sent him out as a zakat collector, and he used to count the newborn lambs and kids against the people. They said: “Do you count the newborn against us and yet take none of them?” When he came to Umar ibn al-Khattab he mentioned that to him, and Umar said: “Yes, you count against them the newborn that the shepherd carries, and you do not take it. Nor do you take the akula, nor the rubba, nor the makhid, nor the stud ram of the flock. You take the jadha'a and the thaniyya. That is a fair mean between the young of the flock and the best of it.” Malik said: “The sakhla is the little one at the time it is born. The rubba is the one that has given birth and is rearing its young. The makhid is the pregnant one. The akula is the meat animal that is fattened to be eaten.” Malik said, about a man who has sheep and goats on which zakat is not due, and they give birth one day before the collector comes to them, so that with their births they reach the amount on which zakat is due. Malik said: “When the sheep and goats, with their offspring, reach the amount on which zakat is due, he owes zakat on them. That is because the offspring of the flock are part of it. That is different from what is acquired in addition to it by purchase or gift or inheritance. The like of that is goods whose price does not reach the amount on which zakat is due; then their owner sells them and with their profit they reach the amount on which zakat is due, so he pays zakat on the profit together with the capital. Had his profit been a separate gain or an inheritance, zakat would not be due on it until a year had passed over it from the day he acquired it or inherited it.” Malik said: “So the young of the flock are part of it, just as the profit of wealth is part of it. Yet that differs in another respect: when a man has gold or silver of an amount on which zakat is due and then acquires other wealth in addition to it, he leaves the wealth he has acquired and does not pay zakat on it together with his first wealth when he pays zakat on that, until a year has passed over what was acquired from the day he acquired it. But if a man had sheep and goats or cattle or camels, in each kind of which zakat was due, and then acquired in addition to them a camel or a cow or a sheep, he would pay zakat on it together with the kind to which what he acquired belongs, when he pays zakat on that kind, provided he has of that kind, the kind that he acquired, a nisab of livestock.” Malik said: “This is the best that I have heard about that.”"
+   ],
+   "notes": [
+    "The Arabic terms that Malik goes on to define are kept: sakhla (a newborn lamb or kid), akula, rubba and makhid.",
+    "The jadha'a and the thaniyya are a young sheep or goat of about one year and one in the following year of age.",
+    "The words “Malik said” stand twice in the Arabic before the answer about births; the first sentence is left incomplete as in the source.",
+    "The Arabic repeats the word for “kind” near the end, apparently by a copyist's doubling.",
+    "The nisab is the least amount on which zakat is due."
+   ],
+   "source_sha256": "d2929efac76b2b3357dfc337fecba41cbd2e0528a9ffee7a2514c7a946afd30f"
+  },
+  "17.27": {
+   "text": [
+    "Yahya said: Malik said: “The practice among us concerning a man from whom zakat falls due while his camels are a hundred, and the collector does not come to him until another zakat falls due from him, and then the collector comes to him when his camels have perished except five.” Malik said: “The collector takes from the five camels the two zakats that have fallen due from the owner of the property: two sheep, one sheep for each year. That is because the zakat falls due from the owner of the property only on the day zakat is assessed on his property. If his livestock has perished or has grown, the collector assesses the zakat only on what he finds on the day he assesses. If more than one zakat has accumulated against the owner of the property, he has to pay zakat only on what the collector finds in his possession. If his livestock perished, or several zakats fell due from him on it and nothing was taken from him until all his livestock had perished or had come down to an amount on which zakat is not due, then he owes no zakat and bears no liability for what has perished or for the years that have gone by.”"
+   ],
+   "notes": [],
+   "source_sha256": "1137abdf15cb1b09f8b41e364af63642a1e1d24e787d568d345e6d54999a4610"
+  },
+  "17.28": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Muhammad ibn Yahya ibn Habban, from al-Qasim ibn Muhammad, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she said: Some sheep from the zakat were driven past Umar ibn al-Khattab, and he saw among them a ewe full of milk, with a great udder. Umar said: “What is this ewe?” They said: “A ewe from the zakat.” Umar said: “Its owners did not give this one willingly. Do not put the people to trial. Do not take the choicest property of the Muslims. Keep away from the food.”",
+    "He related to me from Malik, from Yahya ibn Sa'id, from Muhammad ibn Yahya ibn Habban, that he said: Two men of Ashja' informed me that Muhammad ibn Maslama al-Ansari used to come to them as a zakat collector and would say to the owner of the property: “Bring out to me the zakat of your property.” And the man would lead to him no sheep that was sufficient for what was due from him but that he accepted it. Malik said: “The sunna among us, and what I found the people of knowledge in our city following, is that things are not made hard for the Muslims in their zakat, and that what they hand over of their property is accepted from them.”"
+   ],
+   "notes": [
+    "“Keep away from the food” is literal; it is understood to mean the animals that people depend on for their milk.",
+    "The name Habban can also be read Hibban; the unvowelled Arabic does not decide."
+   ],
+   "source_sha256": "d9e180d156dd61997c18d77aca233b73aa7a06de170a0c5a465b14b0e475f950"
+  },
+  "17.29": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Zakat is not lawful for a rich man, except for five: for one who goes out to fight in the way of Allah, or for one who works at collecting it, or for a debtor, or for a man who bought it with his own money, or for a man who has a poor neighbour, and alms were given to the poor man, and the poor man made a present to the rich man.” Malik said: “The practice among us concerning the division of the zakat is that it is done only according to the judgement of the one in authority. Whichever of the categories has the need and the numbers, that category is given preference, to the extent that the one in authority sees fit. It may be that this moves to another category after a year or two years or several years, so preference is given to the people of need and numbers, wherever that may be. This is what I found those of the people of knowledge whom I approve of following.” Malik said: “The one who works at collecting the zakat has no fixed portion, but only what the imam sees fit.”"
+   ],
+   "notes": [],
+   "source_sha256": "e6dff1d017ee60bea59b774dbc8b674d1bd5d0f947758b5a1e7593038d76d306"
+  },
+  "17.30": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Abu Bakr al-Siddiq said: “If they withheld from me even a hobbling cord, I would fight them for it.”"
+   ],
+   "notes": [
+    "“A hobbling cord” renders iqal, the cord used to tie a camel's leg; the word is also explained as the zakat of one year."
+   ],
+   "source_sha256": "0a0512ffaf171b5a8df7515b745476390ade6ec60c557814866be8c34836aac4"
+  },
+  "17.31": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, that he said: Umar ibn al-Khattab drank some milk and it pleased him. He asked the one who had given it to him to drink: “Where is this milk from?” He told him that he had come to a watering place, which he named, and there were some of the livestock of the zakat there, and they were watering them. “They milked some of their milk for me, and I put it in my waterskin, and this is it.” Then Umar ibn al-Khattab put his hand in his mouth and made himself vomit it up. Malik said: “The practice among us is that whoever withholds one of the obligations of Allah, the Mighty and Majestic, and the Muslims are not able to take it, it is their duty to fight him until they take it from him.”"
+   ],
+   "notes": [
+    "The words “in his mouth” are supplied; the Arabic says only that he put his hand in."
+   ],
+   "source_sha256": "cdba31f3c85b8ca39e654f20801a022cd366a2e8f81ff8beb1628c76f6975a72"
+  },
+  "17.32": {
+   "text": [
+    "He related to me from Malik that it had reached him that a governor of Umar ibn Abd al-Aziz wrote to him mentioning that a man had withheld the zakat on his property. Umar wrote to him: “Leave him, and do not take zakat from him along with the Muslims.” He said: That reached the man and it was hard on him, and after that he paid the zakat on his property. Umar's governor wrote to him mentioning that to him, “and Umar wrote to him to take it from him.”"
+   ],
+   "notes": [],
+   "source_sha256": "5186cf7c48f6f89723f43b5b641537bc509e0e2fa2c4e29b4a7af1c5d98afdfd"
+  },
+  "17.33": {
+   "text": [
+    "Yahya related to me, from Malik, from one whom he held trustworthy, from Sulayman ibn Yasar and from Busr ibn Sa'id, that the Messenger of Allah, may Allah bless him and grant him peace, said: “On what is watered by the sky and by springs, and on what grows without watering, the tenth is due. On what is watered by drawn water, half of the tenth.”"
+   ],
+   "notes": [
+    "“What grows without watering” renders ba'l, plants that drink from moisture in the ground through their roots."
+   ],
+   "source_sha256": "af2becdddbe4326d13831ac17328fc301cfe84de8c1765538c1542e96a96dc44"
+  },
+  "17.34": {
+   "text": [
+    "He related to me from Malik, from Ziyad ibn Sa'd, from Ibn Shihab, that he said: “In the zakat on date palms the ju'rur is not taken, nor the musran al-fara, nor the adhq ibn hubayq.” He said: “They are counted against the owner of the property, and are not taken from him in the zakat.” Malik said: “The like of that is sheep and goats: they are counted against their owner along with their newborn, and the newborn are not taken in the zakat. There may be in properties fruit from which the zakat is not taken, such as the burdi and the like. It is not taken from the poorest of it, just as it is not taken from the best of it.” He said: “The zakat is taken only from the middling part of the property.” Malik said: “The agreed practice among us is that no fruit is estimated except that of date palms and vines. That is estimated when its ripeness shows and its sale becomes lawful. That is because the fruit of date palms and vines is eaten as fresh dates and grapes, so it is estimated against its owners to make things easy for the people, and so that no one is put in difficulty over that. It is estimated against them, and then they are left alone with it to eat it as they wish; then they pay the zakat on it according to what was estimated against them.” Malik said: “As for what is not eaten fresh but is eaten only after it has been harvested, of all the grains, it is not estimated. What rests on their owners for them, once they have harvested them, threshed them and cleaned them, and they have become pure grain, is only a trust: they pay the zakat on them if that reaches the amount on which zakat is due. This is the practice about which there is no disagreement among us.” Malik said: “The agreed practice among us is that date palms are estimated against their owners while their fruit is at their tops, when it has ripened and its sale has become lawful, and the zakat on it is taken in dried dates at the time of cutting. If a blight strikes the fruit after it has been estimated against its owners and before it is cut, and the blight takes in all the fruit, they owe no zakat. If some of the fruit remains, amounting to five wasqs or more by the sa' of the Prophet, may Allah bless him and grant him peace, the zakat on it is taken from them, and they owe no zakat on what the blight struck. The same is done with vines also. If a man has scattered plots of property, or shares in scattered properties, and the property of each partner, or his plots, does not reach the amount on which zakat is due, but when some of that is added to the rest it reaches the amount on which zakat is due, he adds them together and pays the zakat on them.”"
+   ],
+   "notes": [
+    "The ju'rur, the musran al-fara (literally “rat's gut”) and the adhq ibn hubayq are poor kinds of dates; the burdi is one of the finest kinds. The vowelling of these names is conjectural.",
+    "The wasq and the sa' are measures of volume; a wasq is sixty sa's.",
+    "The last sentence, on scattered plots and shares, is translated literally; its wording about “each partner” is not clear."
+   ],
+   "source_sha256": "d03b24c4e1984ac6f8394b6eab287960d5a3496056d9db9de7e8eb715db5217f"
+  },
+  "17.35": {
+   "text": [
+    "Yahya related to me, from Malik, that he “asked Ibn Shihab about olives, and he said: ‘The tenth is due on them.’” Malik said: “The tenth is taken from olives only after they have been pressed and when the olives reach five wasqs. Where the olives do not reach five wasqs, there is no zakat on them. Olives are in the position of date palms: on those that are watered by the sky and by springs, or that grow without watering, the tenth is due, and on those that are watered by drawn water, half of the tenth. No olives are estimated on their trees. The sunna among us concerning the grains that people store and eat is that the tenth is taken from what the sky has watered of them, and what springs have watered, and what grows without watering, and half of the tenth from what is watered by drawn water, when that reaches five wasqs by the first sa', the sa' of the Prophet, may Allah bless him and grant him peace. On what exceeds five wasqs, zakat is due at the same rate.” Malik said: “The grains on which there is zakat are wheat, barley, sult, sorghum, millet, rice, lentils, peas, cowpeas, sesame and whatever is like that of the grains that become food. The zakat is taken from them after they have been harvested and have become grain.” He said: “The people are taken at their word in that, and what they hand over is accepted from them in that.” Malik was asked: “When is the tenth, or half of it, paid out on olives: before the expenses or after them?” He said: “No regard is paid to the expenses. Rather, their owners are asked about them, as the owners of food grain are asked about the food grain, and they are believed in what they say. Whoever gathers five wasqs or more of his olives, the tenth is taken from his oil after it has been pressed; and whoever does not gather five wasqs of his olives owes no zakat on his oil.” Malik said: “Whoever sells his crop when it has ripened and dried in its husks owes the zakat on it, and the one who bought it owes no zakat. The sale of a crop is not sound until it has dried in its husks and no longer needs water.” Malik said, about the words of Allah, the Exalted, ‘And give its due on the day of its harvest’ [al-An'am: 141]: “That is the zakat, and I have heard someone say that.” Malik said: “Whoever sells his garden itself, or his land, when there is in it a crop or fruit whose ripeness has not yet shown, the zakat on that falls on the buyer. If it has ripened and its sale has become lawful, the zakat on that falls on the seller, unless he stipulates it against the buyer.”"
+   ],
+   "notes": [
+    "Sult is a kind of barley without a husk.",
+    "“Peas”, “cowpeas” and “sesame” render julban, lubiya and juljulan; the identification of julban is not certain."
+   ],
+   "source_sha256": "59abd2bb1c3b7256dfce251b59733695777d4df6b89094b80f48a361c85b3e2a"
+  },
+  "17.36": {
+   "text": [
+    "Malik said: “When a man has what yields four wasqs of dates when cut, and what yields four wasqs of raisins when picked, and what yields four wasqs of wheat when reaped, and what yields four wasqs of pulses when reaped, the one is not added to the other against him, and he owes no zakat on any of that, until there is in a single kind, of dates, or of raisins, or of wheat, or of pulses, an amount of that single kind reaching five wasqs by the sa' of the Prophet, may Allah bless him and grant him peace, as the Messenger of Allah, may Allah bless him and grant him peace, said: ‘There is no zakat on less than five wasqs of dates.’ If there is in a single kind of those kinds what reaches five wasqs, then there is zakat on it. If it does not reach five wasqs, there is no zakat on it. The explanation of that is that a man cuts five wasqs of dates. Even if their names and colours differ, they are added to one another, and then the zakat is taken from that. If it does not reach that, there is no zakat on it. Likewise wheat, all of it, the dark and the white, and barley and sult: all of that is one kind. So when a man reaps five wasqs of all of that, the one is added",
+    "to the other against him, and zakat is due on it. If it does not reach that, there is no zakat on it. Likewise raisins, all of them, the black and the red: when a man picks five wasqs of them, zakat is due on them. If it does not reach that, there is no zakat on it. Likewise pulses are one kind, like wheat, dates and raisins, even if their names and colours differ. Pulses are chickpeas, lentils, cowpeas, vetch peas and everything that people firmly know to be pulses. So when a man reaps five wasqs of that by the first sa', the sa' of the Prophet, may Allah bless him and grant him peace, even if it is from all the sorts of pulses and not from one sort of pulses, it is added together, the one to the other, and he owes zakat on it.” Malik said: “Umar ibn al-Khattab distinguished between pulses and wheat in what he took from the Nabataeans. He held that pulses are all one kind, and he took the tenth from them, and he took half of the tenth from wheat and raisins.” Malik said: “If someone says: ‘How can pulses be added to one another for zakat so that their zakat is one, when a man may take two of them for one, hand to hand, while two of wheat are not taken for one, hand to hand?’, he is told: Gold and silver are added together for zakat, and yet for a dinar many times its number in silver coins may be taken, hand to hand.” Malik said, about palm trees that are between two men, who cut eight wasqs of dates from them: “They owe no zakat on them. If one of them has of them what yields five wasqs when cut, and the other has what yields four wasqs when cut, or less than that, in one piece of land, the zakat falls on the owner of the five wasqs, and the one who cut four wasqs or less owes no zakat. That is also how it is done with all partners, in every crop of any grain that is reaped, or palms that are cut, or vines that are picked: when each man of them cuts five wasqs of dates, or picks five wasqs of raisins, or reaps five wasqs of wheat, he owes zakat on it; and one whose share is less than five wasqs owes no zakat. Zakat is due only from one whose cutting, picking or reaping reaches five wasqs.” Malik said: “The sunna among us is that whatever has had its zakat paid, of all these kinds, wheat, dates, raisins and all grains, and is then kept by its owner for years after he has paid its zakat, and then he sells it, he owes no zakat on its price until a year has passed over its price from the day he sold it, provided that those kinds came to him originally as a gain or otherwise and were not for trade. That is in the same position as food, grains and goods that a man gains and then keeps for years, and then sells for gold or silver: he owes no zakat on their price until a year has passed over it from the day he sold them. But if those goods were originally for trade, their owner owes zakat on them when he sells them, if he has held them for a year from the day he paid zakat on the money with which he bought them.”"
+   ],
+   "notes": [
+    "A wasq is a measure of volume for dry goods, equal to sixty sa'; a sa' is four mudds.",
+    "Sult is a kind of barley without a husk.",
+    "“Pulses” renders the Arabic qutniyya.",
+    "The Arabic text is divided into two paragraphs in the middle of a sentence, and the translation follows that division.",
+    "“A gain” renders fa'ida, property acquired otherwise than as the yield of one's own capital, such as a gift or an inheritance."
+   ],
+   "source_sha256": "dffcf6af2c5f55c15e2cfedac053e29cdd747741f43ed77ccb99244fff024e27"
+  },
+  "17.c22.u1": {
+   "text": [
+    "Malik said: “The sunna about which there is no disagreement among us, and what I have heard from the people of knowledge, is that there is no zakat on any fruits at all: pomegranates, peaches, figs, and what resembles that and what does not resemble it, if it is a fruit.” He said: “Nor is there zakat on fodder plants or on any vegetables, nor is there zakat on their prices when they are sold, until a year has passed over their prices from the day of their sale and their owner has received their price and it is a minimum amount liable to zakat.”"
+   ],
+   "notes": [
+    "“A minimum amount liable to zakat” renders the Arabic nisab."
+   ],
+   "source_sha256": "5f954d39f7e90c136a1b6fcf159c90cb036f2a81e812a2f9db935d9cdc86eb83"
+  },
+  "17.37": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Dinar, from Sulayman ibn Yasar, from Irak ibn Malik, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “A Muslim owes no zakat on his slave or on his horse.”"
+   ],
+   "notes": [],
+   "source_sha256": "7b5233d79ac50e8b645e38bbe4f1da9a1bde46a2217d92950c7013fa93c342fd"
+  },
+  "17.38": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Sulayman ibn Yasar, that the people of Syria said to Abu Ubayda ibn al-Jarrah: “Take zakat from our horses and our slaves.” He refused. Then he wrote to Umar ibn al-Khattab, and Umar refused. Then they spoke to him again, and he wrote to Umar, and Umar wrote to him: “If they wish it, take it from them, and give it back to them, and provide for their slaves.” Malik said: The meaning of his words, may Allah have mercy on him, “and give it back to them” is: to their poor."
+   ],
+   "notes": [],
+   "source_sha256": "447a0de9b7213746ac1b8292d479434047bcc93c40b787749ace8a029b6e22c8"
+  },
+  "17.39": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abi Bakr ibn Amr ibn Hazm, that he said: A letter came from Umar ibn Abd al-Aziz to my father when he was at Mina, that he should not take zakat from honey or from horses."
+   ],
+   "notes": [],
+   "source_sha256": "df26f9685cc7990f282742af94ff0cc0ee4a12f20fee2884c4e14309652b6f9b"
+  },
+  "17.40": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Dinar, that he said: I asked Sa'id ibn al-Musayyab about zakat on work horses. He said: “Is there any zakat on horses?”"
+   ],
+   "notes": [
+    "“Work horses” renders baradhin, horses of non-Arab breed."
+   ],
+   "source_sha256": "a0caf44c3115a186b1b54b77aed928410be49bd091140b03baf7708d29f27081"
+  },
+  "17.41": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, that he said: It has reached me that the Messenger of Allah, may Allah bless him and grant him peace, took the jizya from the Magians of Bahrayn, and that Umar ibn al-Khattab took it from the Magians of Persia, and that Uthman ibn Affan took it from the Berbers."
+   ],
+   "notes": [
+    "The jizya is the tax taken from non-Muslims living under Muslim protection."
+   ],
+   "source_sha256": "02c9c7cccdb578e363e9cedfe36e3712c079c792e264a8dc8f21e8ec3028370b"
+  },
+  "17.42": {
+   "text": [
+    "He related to me from Malik, from Ja'far ibn Muhammad ibn Ali, from his father, that Umar ibn al-Khattab mentioned the Magians and said: “I do not know what to do about them.” Abd al-Rahman ibn Awf said: “I bear witness that I heard the Messenger of Allah, may Allah bless him and grant him peace, say: ‘Follow with them the way followed with the People of the Book.’”"
+   ],
+   "notes": [],
+   "source_sha256": "be93143bd5b5d1affa71b022ae2544050cd569b41f098c0f51cce19860cd0a01"
+  },
+  "17.43": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Aslam, the freedman of Umar ibn al-Khattab, that Umar ibn al-Khattab imposed the jizya on the people of gold at four dinars, and on the people of silver at forty dirhams, and together with that provisions for the Muslims and hospitality for three days."
+   ],
+   "notes": [
+    "“The people of gold” and “the people of silver” are those whose currency is gold and those whose currency is silver."
+   ],
+   "source_sha256": "5ed4467c748a20765afb1ee5bcd8a88c82ebf3b730c817d10afc62ba4c1f7d9d"
+  },
+  "17.44": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from his father, that he said to Umar ibn al-Khattab: “Among the riding animals there is a blind she-camel.” Umar said: “Hand it over to a household who will make use of it.” He said: I said: “When it is blind?” Umar said: “They will tie it in line with the camels.” He said: I said: “How will it eat from the ground?” He said: Umar said: “Is it from the livestock of the jizya or from the livestock of the zakat?” I said: “From the livestock of the jizya.” Umar said: “By Allah, you people wanted to eat it.” I said: “It bears the brand of the jizya.” So Umar gave the order and it was slaughtered. He had nine platters, and there was no fruit or delicacy but that he put some of it in those platters and sent them to the wives of the Prophet, may Allah bless him and grant him peace, and what he sent to his daughter Hafsa was among the last of that, so that if there was any shortfall, it was in Hafsa's portion. He said: He put some of the meat of that slaughtered camel in those platters and sent it to the wives of the Prophet, may Allah bless him and grant him peace, and he ordered what was left of the meat of that slaughtered camel to be prepared, and he invited the Emigrants and the Helpers to it. Malik said: “I do not think that livestock should be taken from the people who pay the jizya except as their jizya.”"
+   ],
+   "notes": [],
+   "source_sha256": "4c13dfa2f101d85738a589e27d6af039c6814aaedba07c31822dd73757eab343"
+  },
+  "17.45": {
+   "text": [
+    "He related to me from Malik that it had reached him that Umar ibn Abd al-Aziz wrote to his governors that they should lift the jizya from those of the people of the jizya who became Muslim, at the time they became Muslim. Malik said: “The sunna has been established that there is no jizya on the women of the People of the Book nor on their children, and that the jizya is taken only from men who have reached puberty. The people of the covenant of protection and the Magians owe no zakat on their palm trees, their vines, their crops or their livestock, because zakat was laid only on the Muslims, as a purification for them and to be given back to their poor, and the jizya was laid on the People of the Book as an abasement for them. So as long as they are in their land, on which they made peace, they owe nothing other than the jizya on any of their property, unless they trade in the lands of the Muslims and go back and forth in them, in which case the tenth is taken from them on the merchandise they turn over. That is because the jizya was laid on them, and they made peace on it, on the terms that they would be left settled in their lands and that their enemy would be fought on their behalf. So whoever of them leaves his land for another, trading there, owes the tenth. Whoever of them trades, from the people of Egypt to Syria, or from the people of Syria to Iraq, or from the people of Iraq to Medina or Yemen or similar lands, owes the tenth. There is no zakat on the People of the Book or the Magians on any of their property, their livestock, their fruits or their crops. The sunna has been established on that. They are left in their religion and remain as they were. If they go back and forth several times in one year in the lands of the Muslims, they owe the tenth every time they do so, because that is not part of what they made peace on, nor part of what was stipulated for them. This is what I found the people of knowledge in our city following.”"
+   ],
+   "notes": [
+    "“The people of the covenant of protection” renders ahl al-dhimma, non-Muslims living under Muslim protection."
+   ],
+   "source_sha256": "b9b43c95f61f7c03340cabf6a25889a86c31033dedd430d82dfefc6bc0a3a26c"
+  },
+  "17.46": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Salim ibn Abdullah, from his father, that Umar ibn al-Khattab used to take half of the tenth from the Nabataeans on wheat and oil, intending by that to increase what was carried to Medina, and he used to take the tenth on pulses."
+   ],
+   "notes": [],
+   "source_sha256": "4d8a66cd600c427ee2603612e2c18c60860143b74a43a31d351198b41e8f8d32"
+  },
+  "17.47": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from al-Sa'ib ibn Yazid, that he said: I was a youth working with Abdullah ibn Utba ibn Mas'ud in charge of the market of Medina in the time of Umar ibn al-Khattab, and we used to take the tenth from the Nabataeans."
+   ],
+   "notes": [],
+   "source_sha256": "bc2831db3dd9102dcd309d491cd0c6040d5b5e143d70f70b360eb166e2482e82"
+  },
+  "17.48": {
+   "text": [
+    "He related to me from Malik that he asked Ibn Shihab: “On what basis did Umar ibn al-Khattab take the tenth from the Nabataeans?” Ibn Shihab said: “That used to be taken from them in the time of ignorance, and Umar held them to it.”"
+   ],
+   "notes": [
+    "“The time of ignorance” renders al-jahiliyya, the time before Islam."
+   ],
+   "source_sha256": "d7e79bd79db0c32227957a657c989594ff3117a7e727e9afb38b757689e064da"
+  },
+  "17.49": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from his father, that he said: I heard Umar ibn al-Khattab say: “I gave a noble horse for someone to ride in the way of Allah, and the man who had it neglected it. I wanted to buy it from him, and I thought he would sell it cheaply. I asked the Messenger of Allah, may Allah bless him and grant him peace, about that, and he said: ‘Do not buy it, even if he gives it to you for a single dirham, for one who goes back on his alms is like a dog going back to its vomit.’”"
+   ],
+   "notes": [],
+   "source_sha256": "5c4e4b641f810073a1857e4a8c51f93b97619ffc7df152ee6fd9a92381de444e"
+  },
+  "17.50": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that Umar ibn al-Khattab gave a horse for someone to ride in the way of Allah, and then wanted to buy it. He asked the Messenger of Allah, may Allah bless him and grant him peace, about that, and he said: “Do not buy it, and do not go back on your alms.” Yahya said: Malik was asked about a man who gave something as alms and then found it being sold by someone other than the one to whom he had given it: may he buy it? He said: “Leaving it is preferable to me.”"
+   ],
+   "notes": [],
+   "source_sha256": "ee641cd39d893ca452ccbb5ae4c80bae4e0bbb5a3192dd96b1a5185072c4fa58"
+  },
+  "17.51": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, that Abdullah ibn Umar used to pay the zakat of the breaking of the fast for his slaves who were at Wadi al-Qura and at Khaybar. He related to me from Malik: “The best that I have heard about what a man is obliged to pay of the zakat of the breaking of the fast is that a man pays it for everyone whose maintenance he is responsible for and on whom he is bound to spend. A man pays for his mukatab, his mudabbar and all his slaves, those of them who are absent and those who are present, whoever of them is a Muslim, whether he is for trade or not for trade. For whoever of them is not a Muslim he owes no zakat.” Malik said about the runaway slave: “If his master knows where he is, or does not know but his absence is recent and he hopes that he is alive and will return, I think that he should pay the zakat for him. If he ran away long ago and he has despaired of him, I do not think that he should pay the zakat for him.” Malik said: “The zakat of the breaking of the fast is obligatory on the people of the desert just as it is obligatory on the people of the towns, because the Messenger of Allah, may Allah bless him and grant him peace, made the zakat of the breaking of the fast at the end of Ramadan obligatory on the people, on every free person or slave, male or female, among the Muslims.”"
+   ],
+   "notes": [
+    "A mukatab is a slave who has a contract to buy his freedom by instalments.",
+    "A mudabbar is a slave whose master has declared that he will be free on the master's death.",
+    "The words “at the end” are supplied; the Arabic says “the zakat of the breaking of the fast of Ramadan”."
+   ],
+   "source_sha256": "74df4a6c7482618bf06546a10a87213d7a739cc15ae6849818237312cb1f14eb"
+  },
+  "17.52": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, made the zakat of the breaking of the fast at the end of Ramadan obligatory on the people, a sa' of dates or a sa' of barley, on every free person or slave, male or female, among the Muslims."
+   ],
+   "notes": [
+    "The words “at the end” are supplied; the Arabic says “the zakat of the breaking of the fast of Ramadan”."
+   ],
+   "source_sha256": "4a263831b036fc92435d5a83cea458424594308e3cbd0ab3786a1cbfadc96a72"
+  },
+  "17.53": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from Iyad ibn Abdullah ibn Sa'd ibn Abi Sarh al-Amiri, that he heard Abu Sa'id al-Khudri say: “We used to pay the zakat of the breaking of the fast as a sa' of food, or a sa' of barley, or a sa' of dates, or a sa' of dried curd, or a sa' of raisins, and that was by the sa' of the Prophet, may Allah bless him and grant him peace.”"
+   ],
+   "notes": [
+    "“Food” renders the Arabic ta'am literally; in this context it is commonly understood as wheat."
+   ],
+   "source_sha256": "2408e3e8ccecdb5c29618a1da76ef6cf9914819ee0ab442fdf76e81b07cb05c7"
+  },
+  "17.54": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar used to pay nothing but dates as the zakat of the breaking of the fast, except one time, when he paid barley. Malik said: “All expiations, the zakat of the breaking of the fast and the zakat of the tenths are all by the smaller mudd, the mudd of the Prophet, may Allah bless him and grant him peace, except for zihar, for the expiation for it is by the mudd of Hisham, which is the larger mudd.”"
+   ],
+   "notes": [
+    "A mudd is a measure of volume, a quarter of a sa'.",
+    "Zihar is a husband's declaring his wife to be to him like his mother's back, which makes her forbidden to him until he makes an expiation."
+   ],
+   "source_sha256": "36e3629862fe4caf76c265eb204a335ba7809744a9b2e035d45483e389862b7d"
+  },
+  "17.55": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, that Abdullah ibn Umar used to send the zakat of the breaking of the fast to the one with whom it was collected two or three days before the breaking of the fast. He related to me from Malik that he saw that the people of knowledge liked to pay the zakat of the breaking of the fast when dawn had broken on the day of the breaking of the fast, before they went out to the place of prayer. Malik said: “There is latitude in that, if Allah wills: it may be paid before going out on the day of the breaking of the fast or after it.”"
+   ],
+   "notes": [],
+   "source_sha256": "e4051cfa0e68359de3528790881d35dbb62816f05f79a3e80c1dfd657212ba8e"
+  },
+  "17.56": {
+   "text": [
+    "Yahya related to me, from Malik: “A man owes no zakat for the slaves of his slaves, nor for his hired man, nor for his wife's slaves, except for one of them who serves him and whom he cannot do without, for whom it is obligatory on him. He owes no zakat for any of his slaves who is an unbeliever, as long as he has not become a Muslim, whether they are for trade or not for trade.”"
+   ],
+   "notes": [],
+   "source_sha256": "f50ff5e1070ceb257cfc17e4469ebe4fac084e2c05e4049efdf3e529ddc92b68"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

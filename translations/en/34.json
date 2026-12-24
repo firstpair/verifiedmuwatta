@@ -1,0 +1,50 @@
+{
+ "book": 34,
+ "language": "en",
+ "title": "The Book of Renting Land",
+ "chapters": {
+  "1": "What has come down about renting land"
+ },
+ "reports": {
+  "34.1": {
+   "text": [
+    "Yahya related to us, from Malik, from Rabi'a ibn Abi Abd al-Rahman, from Hanzala ibn Qays al-Zuraqi, from Rafi ibn Khadij, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the renting of fields. Hanzala said: I asked Rafi ibn Khadij about it for gold and silver, and he said: “As for gold and silver, there is no harm in it.”"
+   ],
+   "notes": [
+    "The words “about it” are supplied; the Arabic says only “I asked Rafi ibn Khadij for gold and silver.”"
+   ],
+   "source_sha256": "30eff1df4a98aa115ed8e4024b62c98f94d05c46b300a36e2cbad78052965a86"
+  },
+  "34.2": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, that he said: I asked Sa'id ibn al-Musayyab about renting land for gold and silver, and he said: “There is no harm in it.”"
+   ],
+   "notes": [],
+   "source_sha256": "4f7af2cbd0504d8a2d2ff64413e990cbb879448a395a34a99fc936d8b01c2071"
+  },
+  "34.3": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, that he asked Salim ibn Abdullah ibn Umar about the renting of fields, and he said: “There is no harm in it for gold and silver.” Ibn Shihab said: I said to him: “What do you think of the hadith that is mentioned from Rafi ibn Khadij?” He said: “Rafi has said too much. If I had a field, I would rent it out.”"
+   ],
+   "notes": [],
+   "source_sha256": "573f00d69b65321f1692de69187dd41dd6cb393a6754d1aa03e94691ba0f5db8"
+  },
+  "34.4": {
+   "text": [
+    "Malik related to me that it had reached him that Abd al-Rahman ibn Awf rented a piece of land, and it remained in his hands on rent until he died. His son said: “I thought it was simply ours, so long had it stayed in his hands, until he mentioned it to us at his death and ordered us to pay something he owed of its rent, gold or silver.”"
+   ],
+   "notes": [],
+   "source_sha256": "d3947ba9645b8d0b14e4761732118dc573a4020a9371b246410eb586e92ad2dc"
+  },
+  "34.5": {
+   "text": [
+    "Malik related to me, from Hisham ibn Urwa, from his father, that he used to rent out his land for gold and silver. Malik was asked about a man who rented out his field for a hundred sa' of dates, or of the wheat that comes out of it, or of something other than what comes out of it, and he disapproved of that."
+   ],
+   "notes": [
+    "A sa' is a measure of volume used for grain and dates."
+   ],
+   "source_sha256": "cfb247bbecb1667ac25eb4e337cbff3ce73cbacfd4e2d6ee100af5ea0985f950"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

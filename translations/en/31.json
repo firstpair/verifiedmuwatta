@@ -1,0 +1,935 @@
+{
+ "book": 31,
+ "language": "en",
+ "title": "The Book of Sales",
+ "chapters": {
+  "1": "What has come down about the urban sale",
+  "2": "What has come down about the property of a slave",
+  "3": "What has come down about the warranty",
+  "4": "Defects in slaves",
+  "5": "What is done about a slave girl when she is sold, and conditions about her",
+  "6": "The prohibition of a man having intercourse with a slave girl who has a husband",
+  "7": "What has come down about the fruit of property whose trees are sold",
+  "8": "The prohibition of selling fruit until its soundness appears",
+  "9": "What has come down about the sale of the ariyya",
+  "10": "Crop loss in the sale of fruit and crops",
+  "11": "What is permitted in excepting fruit",
+  "12": "What is disliked in the sale of dates",
+  "13": "What has come down about muzabana and muhaqala",
+  "14": "Miscellaneous matters on the sale of fruit",
+  "15": "The sale of fruits",
+  "16": "The sale of gold for silver, unminted and minted",
+  "17": "What has come down about money-changing",
+  "18": "Exchanging by weighing one against the other (muratala)",
+  "19": "The ina sale and what resembles it",
+  "20": "What is disapproved in selling food on deferred terms",
+  "21": "Paying in advance for food",
+  "22": "Selling food for food with no surplus between them",
+  "23": "The sale of food, gathered together",
+  "24": "Hoarding and holding back",
+  "25": "What is permitted in selling animals for one another and paying in advance for them",
+  "26": "What is not permitted in the sale of animals",
+  "27": "Selling animals for meat",
+  "28": "Selling meat for meat",
+  "29": "What has come down about the price of a dog",
+  "30": "Lending, and selling goods for one another",
+  "31": "Paying in advance for goods",
+  "32": "Selling copper, iron and the like of what is weighed",
+  "33": "The prohibition of two sales in one sale",
+  "34": "The sale of uncertainty",
+  "35": "Mulamasa and munabadha",
+  "36": "Sale at a stated profit (murabaha)",
+  "37": "Sale by the list of contents",
+  "38": "Sale with the option",
+  "39": "What has come down about usury in debt",
+  "40": "Debt and the transfer of debt in general",
+  "41": "What has come down about taking a partner, transfer at cost and rescission",
+  "42": "What has come down about the bankruptcy of the debtor",
+  "43": "What is permitted in loans",
+  "44": "What is not permitted in loans",
+  "45": "What is forbidden in bargaining and in making sales",
+  "46": "Sales in general"
+ },
+ "reports": {
+  "31.1": {
+   "text": [
+    "Yahya related to me, from Malik, from one whom he considered trustworthy, from Amr ibn Shu'ayb, from his father, from his grandfather, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the urban sale. Malik said: “That, as we see it, and Allah knows best, is that a man buys a slave or a slave girl, or hires a mount, and then says to the one from whom he bought or hired: ‘I give you a dinar, or a dirham, or more than that or less, on condition that if I take the goods or ride what I hired from you, then what I gave you is part of the price of the goods or of the hire of the mount; and if I give up buying the goods or hiring the mount, then what I gave you is yours, gone for nothing.’” Malik said: “The practice among us is that there is no harm in buying an eloquent merchant slave for several slaves from among the Abyssinians, or from some other race, who are not like him in eloquence, nor in trade, sharpness and knowledge. There is no harm in this, that you buy from him one slave for two slaves, or for several slaves, at a known term, when they differ and the difference is clear. But if some of them resemble the others so that they are close to one another, he should not take from him two for one at a term, even if their races differ.” Malik said: “There is no harm in selling what you have bought of that before you take delivery of it, when you receive its price in cash, to someone other than the owner from whom you bought it.” Malik said: “It is not right for a foetus in its mother's womb to be excepted when she is sold, because that is uncertainty: it is not known whether it is male or female, handsome or ugly, defective or complete, alive or dead, and that lowers her price.” Malik said, about a man who buys a slave or a slave girl for a hundred dinars at a term, and then the seller regrets it and asks the buyer to cancel the sale for him in return for ten dinars which he pays him in cash or at a term, and he wipes out the hundred dinars that are owed to him. Malik said: “There is no harm in that. But if the buyer regrets it and asks the seller to cancel the sale of the slave girl or the slave for him, and gives him ten dinars in addition, in cash or at a term later than the term at which he bought the slave or the slave girl, that is not right. That is disliked only because it is as if the seller sold him a hundred dinars owed to him at a year, before they fell due, for a slave girl and ten dinars in cash or at a term later than the year, so that the sale of gold for gold at a term has entered into it.” Malik said, about a man who sells a slave girl to a man for a hundred dinars at a term, and then buys her for more than the price for which he sold her, at a term later than the term at which he sold her: “That is not valid. The explanation of what is disliked in that is that a man sells a slave girl at a term and then buys her at a term later than it: he sells her for thirty dinars at a month, and then buys her for sixty dinars at a year or at half a year. So it comes to this, that his very goods have returned to him, and his partner has given him thirty dinars at a month for sixty dinars at a year or at half a year. This is not right.”"
+   ],
+   "notes": [
+    "Urban is a deposit paid in advance which the seller keeps if the buyer withdraws; Malik explains it in the report.",
+    "A dinar is a gold coin and a dirham a silver coin.",
+    "The words “gone for nothing” render two Arabic words, literally “void, without anything”.",
+    "The first sentence of the two last opinions describes the case, and the ruling follows; the Arabic file puts the description itself in quotation marks."
+   ],
+   "source_sha256": "f3e06743dda0adff91248809770218cdbe18ad9c9431a7f74331f37c0236cc51"
+  },
+  "31.2": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that Umar ibn al-Khattab said: “Whoever sells a slave who has property, his property belongs to the seller, unless the buyer stipulates it.” Malik said: “The agreed practice among us is that if the buyer stipulates the property of the slave, it is his, whether it is cash or a debt or goods, known or not known, and even if the slave has more property than what he was bought for, whether his price was cash or a debt or goods. That is because the master owes no zakat on the property of a slave; and if the slave has a slave girl, intercourse with her is lawful for him by his ownership of her; and if the slave is freed or becomes a mukatab, his property follows him; and if he becomes bankrupt, the creditors take his property and his master is not pursued for any of his debt.”"
+   ],
+   "notes": [
+    "A mukatab is a slave who has a written contract to buy his freedom by instalments."
+   ],
+   "source_sha256": "308664d728d4e540125f92985e6a5893018e8be0fa856b3071ac6908caabfa58"
+  },
+  "31.3": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Abi Bakr ibn Muhammad ibn Amr ibn Hazm, that Aban ibn Uthman and Hisham ibn Isma'il used to mention in their sermons the warranty on slaves during the three days from when the slave or slave girl is bought, and the warranty of the year. Malik said: “Whatever befalls the slave or the slave girl during the three days, from when they are bought until the three days are over, is the seller's loss. The warranty of the year is against madness, leprosy and white leprosy. When the year has passed, the seller is free of the whole warranty.” Malik said: “Whoever sells a slave or a slave girl, whether he is one of the heirs of an estate or someone else, with a disclaimer of liability, is free of every defect and bears no warranty, unless he knew of a defect and concealed it. If he knew of a defect and concealed it, the disclaimer does not help him and that sale is revoked. With us there is no warranty except on slaves.”"
+   ],
+   "notes": [
+    "“Warranty” renders the Arabic uhda, the period during which the seller remains liable for what happens to a slave he has sold.",
+    "“White leprosy” renders the Arabic baras, a whitening disease of the skin.",
+    "“Heirs of an estate” is literally “the people of the inheritance”."
+   ],
+   "source_sha256": "cda8ea69a4c2a5dc6fb82c62297750443aa49ef6333215dd16f87b13dd9790cd"
+  },
+  "31.4": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Salim ibn Abdullah, that Abdullah ibn Umar sold a slave of his for eight hundred dirhams, and sold him with a disclaimer of liability. The one who bought him said to Abdullah ibn Umar: “The slave has an ailment which you did not name to me.” They took their dispute to Uthman ibn Affan. The man said: “He sold me a slave who had an ailment which he did not name.” Abdullah said: “I sold him with a disclaimer.” Uthman ibn Affan ruled that Abdullah ibn Umar should swear to him that he had sold him the slave with no ailment in him that he knew of. Abdullah refused to swear and took the slave back. The slave recovered his health with him, and Abdullah sold him after that for one thousand five hundred dirhams. Malik said: “The agreed practice among us is that whenever anyone buys a slave girl and she becomes pregnant, or a slave and he frees him, and in every case in which something irreversible has occurred so that the thing cannot be returned, and clear proof is then established that there was a defect in it when it was with the one who sold it, or that is known by an admission from the seller or from someone else, the slave or the slave girl is valued with the defect that was in him on the day he bought him, and there is returned from the price the difference between his value sound and his value with that defect.” Malik said: “The agreed practice among us about a man who buys a slave and then comes upon a defect in him for which he may return him, when another defect has arisen in him while with the buyer, is that if the defect that has arisen in him is a ruinous one, such as the loss of a limb or of an eye or ruinous defects of that kind, the one who bought the slave has the better of two choices. If he would like to have taken off the price of the slave an amount in proportion to the defect that was in the slave on the day he bought him, it is taken off for him. And if he would like to pay for the defect that befell the slave while with him and then return the slave, he may do that. If the slave dies while with the one who bought him, the slave is valued with the defect that was in him on the day he bought him, and it is seen what his price is. If the value of the slave on the day he bought him without a defect was a hundred dinars, and his value on the day he bought him with the defect was eighty dinars, the difference between the two values is taken off for the buyer. The value is only that of the day on which the slave was bought.” Malik said: “The agreed practice among us is that when someone returns a slave girl because of a defect which he found in her, having had intercourse with her, then if she was a virgin he owes what has been lost from her price, and if she was not a virgin he owes nothing for his intercourse with her, because he was liable for her.” Malik said: “The agreed practice among us about one who sells a slave or a slave girl or an animal with a disclaimer of liability, whether he is one of the heirs of an estate or someone else, is that he is free of every defect in what he sold, unless he knew of a defect in it and concealed it. If he knew of a defect and concealed it, his disclaimer does not help him, and what he sold is returned to him.” Malik said, about a slave girl who is sold for two slave girls, and then a defect is found in one of the two slave girls for which she may be returned. He said: “The slave girl who was the price of the two slave girls is valued, and it is seen what her price is. Then the two slave girls are valued without the defect that was found in one of them; they are valued sound and whole. Then the price of the slave girl who was sold for the two slave girls is divided between them in proportion to their prices, so that her share of it falls to each one of them: to the higher one according to her higher worth, and to the other according to hers. Then the one with the defect is considered, and a return is made in proportion to what fell to her of that share, whether it is much or little. The value of the two slave girls is only that which they had for him on the day he took possession of them.” Malik said, about a man who buys a slave and hires him out for a large hire or a small return, and then finds a defect in him for which he may be returned: “He returns him because of that defect, and his hire and his return are his. This is the practice that the community has followed in our city. That is because if a man bought a slave, and the slave built him a house whose building was worth many times the price of the slave, and he then found a defect in him for which he may be returned, he would return him, and no hire would be reckoned against him for the slave for what he did for him. In the same way his hire is his when he hires him out to someone else, because he is liable for him. This is the practice among us.” Malik said: “The practice among us about one who buys slaves in a single deal and then finds among those slaves a stolen slave, or finds a defect in one slave among them, is that what was found to be stolen or to have a defect is considered. If it is the pick of those slaves, or the highest of them in price, or it was for his sake that he bought, and he is the one in whom the advantage lies as people see it, that sale is revoked altogether. If what was found to be stolen or to have the defect is a small part of those slaves, and is not the pick of those slaves, nor was it for his sake that they were bought, nor does the advantage lie in him as people see it, that one in whom the defect was found, or who was found to be stolen, is returned by himself, at the amount of his value out of the price for which those slaves were bought.”"
+   ],
+   "notes": [
+    "“Something irreversible” renders the Arabic fawt, a change after which the thing sold can no longer be handed back.",
+    "“He was liable for her” means that the loss would have been his had she perished while with him."
+   ],
+   "source_sha256": "0be68f2d0a2db05ddc59128111e4534f231861142189b971ce7c9263499f06aa"
+  },
+  "31.5": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, that Ubaydullah ibn Abdullah ibn Utba ibn Mas'ud told him that Abdullah ibn Mas'ud bought a slave girl from his wife Zaynab al-Thaqafiyya, and she made it a condition on him: “If you sell her, she is mine for the price at which you sell her.” Abdullah ibn Mas'ud asked Umar ibn al-Khattab about that, and Umar ibn al-Khattab said: “Do not go near her while anyone has a condition on her.”"
+   ],
+   "notes": [],
+   "source_sha256": "c345824f9065ff9744c3bf26562792c09bd3b6861aeb641a23d459012d2ef27c"
+  },
+  "31.6": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that he used to say: “A man is not to have intercourse with a slave girl unless she is a slave girl whom he may sell if he wishes, give away if he wishes, keep if he wishes, and do with as he wishes.” Malik said, about one who buys a slave girl on condition that he will not sell her or give her away, or conditions of that kind: It is not right for the buyer to have intercourse with her. That is because he is not permitted to sell her or to give her away, and since he does not have that power over her, he does not own her with complete ownership, because something has been excepted against him in her whose ownership is in another's hand. When this condition enters, it is not valid, and it is a disliked sale."
+   ],
+   "notes": [],
+   "source_sha256": "9ada4726a6de862e7086e27c019bb44813f603c97c44afcf9e09ed6543e15d30"
+  },
+  "31.7": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, that Abdullah ibn Amir gave Uthman ibn Affan a slave girl who had a husband; he had bought her in Basra. Uthman said: “I will not go near her until her husband separates from her.” So Ibn Amir satisfied her husband, and he separated from her."
+   ],
+   "notes": [
+    "“Satisfied her husband” means that he gave him something to content him."
+   ],
+   "source_sha256": "743f3d98769188d611750eac5cfcf77fa72a89e90395c71bafa1d7a3ab3dee2f"
+  },
+  "31.8": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Abu Salama ibn Abd al-Rahman ibn Awf, that Abd al-Rahman ibn Awf bought a slave girl, found that she had a husband, and returned her."
+   ],
+   "notes": [],
+   "source_sha256": "74825c8aecd5823b7c73482386863a32201936f4dae31b2306091fee06f105b7"
+  },
+  "31.9": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever sells palm trees that have been pollinated, their fruit belongs to the seller, unless the buyer stipulates it.”"
+   ],
+   "notes": [],
+   "source_sha256": "66334b40e4d1d88eba92c2b6900ee7ab2166a4f7dd06c5934d8a8b19ea0ec344"
+  },
+  "31.10": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the sale of fruit until its soundness appears. He forbade the seller and the buyer."
+   ],
+   "notes": [],
+   "source_sha256": "59f8f594e2426887181fb99c1f20f01ceae2cc93ef0bb39d97a1cac2f96b1243"
+  },
+  "31.11": {
+   "text": [
+    "He related to me from Malik, from Humayd al-Tawil, from Anas ibn Malik, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the sale of fruit until it takes colour. He was asked: “Messenger of Allah, what is taking colour?” He said: “When it reddens.” And the Messenger of Allah, may Allah bless him and grant him peace, said: “Tell me, if Allah withholds the fruit, in return for what would one of you take his brother's property?”"
+   ],
+   "notes": [],
+   "source_sha256": "5ce4c35c62f9efdf1dfb426dc3c0ec2797ceb05b137e15c6d60007fc6528c444"
+  },
+  "31.12": {
+   "text": [
+    "He related to me from Malik, from Abu al-Rijal Muhammad ibn Abd al-Rahman ibn Haritha, from his mother Amra bint Abd al-Rahman, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the sale of fruit until it is safe from blight. Malik said: “Selling fruit before its soundness appears is a sale of uncertainty.”"
+   ],
+   "notes": [],
+   "source_sha256": "a5d47efcbec04740cbf54d19a261e90d4bf5db7e014bf411633913764f3dcbfb"
+  },
+  "31.13": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from Kharija ibn Zayd ibn Thabit, from Zayd ibn Thabit, that he would not sell his fruit until the Pleiades rose. Malik said: The practice among us about the sale of watermelons, cucumbers, melons and carrots is that selling them once their soundness has appeared is lawful and permitted. Then the buyer has whatever grows until its fruit comes to an end and it perishes. No time is fixed for that, because its time is well known among people. Blight may come upon it and cut off its fruit before that time comes. If blight comes upon it with a loss amounting to a third or more, that is taken off for the one who bought it."
+   ],
+   "notes": [
+    "“Melons” renders the Arabic khirbiz, a kind of melon; the exact kinds meant by the first and third words are not certain."
+   ],
+   "source_sha256": "96799eef2e661d15ed7a93a3a3ec8885ddc112666a73e5c901860109436cc7ce"
+  },
+  "31.14a": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, from Zayd ibn Thabit, that the Messenger of Allah, may Allah bless him and grant him peace, allowed the owner of an ariyya to sell it for its estimated amount."
+   ],
+   "notes": [
+    "An ariyya (plural araya) is a palm tree whose fruit of the year has been given to someone as a gift."
+   ],
+   "source_sha256": "4e1ac83d155dbfb6095e2adf855614bc3c3e80c681bb2ec7de54a749d703860b"
+  },
+  "31.14b": {
+   "text": [
+    "He related to me from Malik, from Dawud ibn al-Husayn, from Abu Sufyan, the freedman of Ibn Abi Ahmad, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, allowed the sale of araya for their estimated amount, in what is less than five wasqs or in five wasqs. Dawud was in doubt whether he said five wasqs or less than five wasqs. Malik said: “Araya are sold only for their estimated amount in dried dates; that is carefully assessed and estimated on the heads of the palms. It was allowed only because it was put in the position of transfer at cost, cancellation of a sale and partnership. Had it been in the position of other sales, no one would have made anyone a partner in his food before taking delivery of it, nor cancelled the sale of it for him, nor transferred it to anyone at cost before the buyer had taken possession of it.”"
+   ],
+   "notes": [
+    "Araya is the plural of ariyya, a palm tree whose fruit of the year has been given to someone as a gift.",
+    "A wasq is a measure of volume for dates and grain, equal to sixty sa'."
+   ],
+   "source_sha256": "3b8471b0af928a14d698c6b08d5b9cfbbd0d59fc6e8cacde8ab68a18ac9daf1c"
+  },
+  "31.15": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Rijal Muhammad ibn Abd al-Rahman, from his mother Amra bint Abd al-Rahman, that he heard her say: A man bought the fruit of an orchard in the time of the Messenger of Allah, may Allah bless him and grant him peace. He tended it and worked on it until the loss became clear to him. He asked the owner of the orchard to reduce the price for him or to cancel the sale for him, and he swore that he would not do so. The mother of the buyer went to the Messenger of Allah, may Allah bless him and grant him peace, and mentioned that to him. The Messenger of Allah, may Allah bless him and grant him peace, said: “He has sworn not to do good.” The owner of the orchard heard of that, and he came to the Messenger of Allah, may Allah bless him and grant him peace, and said: “Messenger of Allah, it is his.”"
+   ],
+   "notes": [
+    "“It is his” does not say which of the two things asked for the owner granted."
+   ],
+   "source_sha256": "f1d008e2d3171a5c49f8f0e599066d0d522b1a7073c8da6ac68f13211d0f2096"
+  },
+  "31.16": {
+   "text": [
+    "He related to me from Malik, that it had reached him that Umar ibn Abd al-Aziz ruled that crop loss is to be deducted. Malik said: “The practice among us is according to that.” Malik said: “The crop loss that is deducted for the buyer is a third or more. What is less than that is not a crop loss.”"
+   ],
+   "notes": [
+    "“Crop loss” renders the Arabic ja'iha, a calamity that destroys fruit after it has been sold on the tree."
+   ],
+   "source_sha256": "6a3cc407dc7fb134d91628cb15320d40db2291b2a6617a3a0b99195ac9806f1b"
+  },
+  "31.17": {
+   "text": [
+    "Yahya related to me, from Malik, from Rabi'a ibn Abd al-Rahman, that al-Qasim ibn Muhammad used to sell the fruit of his orchard and except some of it."
+   ],
+   "notes": [],
+   "source_sha256": "d4cbadbda522661a8b0576d3b7ccb9a86adb75e3f31e4700c4864a58cbd3f4ca"
+  },
+  "31.18": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abi Bakr, that his grandfather Muhammad ibn Amr ibn Hazm sold the fruit of an orchard of his, called al-Afraq, for four thousand dirhams, and excepted from it eight hundred dirhams' worth of dates."
+   ],
+   "notes": [],
+   "source_sha256": "0b8097bb4dd0520f81375fffbef9f6b9fc26578e96e388136ceb82beb94aeb53"
+  },
+  "31.19": {
+   "text": [
+    "He related to me from Malik, from Abu al-Rijal Muhammad ibn Abd al-Rahman ibn Haritha, that his mother Amra bint Abd al-Rahman used to sell her fruit and except some of it. Malik said: “The agreed practice among us is that when a man sells the fruit of his orchard, he may except from the fruit of his orchard up to a third of the fruit, not going beyond that. There is no harm in what is less than a third.” Malik said: “As for a man who sells the fruit of his orchard and excepts from the fruit of his orchard the fruit of a palm tree or of some palm trees which he chooses and whose number he names, I see no harm in that, because the owner of the orchard has only excepted something of the fruit of his own orchard. That is only something which he has held back from his orchard and kept and not sold, and he has sold from his orchard what is other than that.”"
+   ],
+   "notes": [],
+   "source_sha256": "7bbc3110c9da4b4ed9bd790a94cd04900695c1e1829f537e3657fe6a124a50c1"
+  },
+  "31.20": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that he said: The Messenger of Allah, may Allah bless him and grant him peace, said: “Dates for dates, like for like.” He was told: “Your agent in Khaybar takes one sa' for two sa'.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Call him to me.” He was called to him, and the Messenger of Allah, may Allah bless him and grant him peace, said to him: “Do you take one sa' for two sa'?” He said: “Messenger of Allah, they will not sell me janib for jam', sa' for sa'.” The Messenger of Allah, may Allah bless him and grant him peace, said to him: “Sell the jam' for dirhams, then buy janib with the dirhams.”"
+   ],
+   "notes": [
+    "A sa' is a measure of volume of four mudd.",
+    "Janib is a fine kind of dates and jam' is a mixture of inferior dates.",
+    "The agent's answer ends with a question mark in the Arabic file; the translation takes it as a statement."
+   ],
+   "source_sha256": "3474842ad8d0f34507f335727b820c9602d5527cc8f3c3b1f422307ff04aa220"
+  },
+  "31.21": {
+   "text": [
+    "He related to me from Malik, from Abd al-Majid ibn Suhayl ibn Abd al-Rahman ibn Awf, from Sa'id ibn al-Musayyab, from Abu Sa'id al-Khudri and from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, appointed a man over Khaybar, and he brought him janib dates. The Messenger of Allah, may Allah bless him and grant him peace, said to him: “Are all the dates of Khaybar like this?” He said: “No, by Allah, Messenger of Allah. We take one sa' of this for two sa', and two sa' for three.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Do not do that. Sell the jam' for dirhams, then buy janib with the dirhams.”"
+   ],
+   "notes": [],
+   "source_sha256": "f0f1fe1014b20db366e88407ee2d46feac4c60c23faadec6625e2a3c6b009942"
+  },
+  "31.22": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Yazid, that Zayd Abu Ayyash told him that he asked Sa'd ibn Abi Waqqas about white grain for sult. Sa'd said to him: “Which of the two is better?” He said: “The white grain.” So he forbade him that. And Sa'd said: I heard the Messenger of Allah, may Allah bless him and grant him peace, being asked about buying dried dates for fresh dates. The Messenger of Allah, may Allah bless him and grant him peace, said: “Do fresh dates diminish when they dry?” They said: “Yes.” So he forbade that."
+   ],
+   "notes": [
+    "“White grain” renders the Arabic al-bayda, literally “the white”, a kind of wheat or barley; sult is a kind of barley without a husk."
+   ],
+   "source_sha256": "ec611b039348d7899e394e17ebf94d04780eb49c72d05865ff445cef4def604f"
+  },
+  "31.23": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, forbade muzabana. Muzabana is selling fruit for dried dates by measure, and selling grapes for raisins by measure."
+   ],
+   "notes": [
+    "Muzabana is kept in Arabic because the report itself defines it.",
+    "“Grapes” is literally “the vine”."
+   ],
+   "source_sha256": "428d66a8c29044c3edc26d6eb7447f3e9f05c2f2c200f54d96c96063da0b230f"
+  },
+  "31.24": {
+   "text": [
+    "He related to me from Malik, from Dawud ibn al-Husayn, from Abu Sufyan, the freedman of Ibn Abi Ahmad, from Abu Sa'id al-Khudri, that the Messenger of Allah, may Allah bless him and grant him peace, forbade muzabana and muhaqala. Muzabana is buying fruit on the heads of the palms for dried dates, and muhaqala is renting land for wheat."
+   ],
+   "notes": [
+    "Muzabana and muhaqala are kept in Arabic because the report itself defines them."
+   ],
+   "source_sha256": "ed2c3260dff9b7caccc26907073f42480f9c3b465f2f83d4f2698cc035238f27"
+  },
+  "31.25": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Sa'id ibn al-Musayyab, that the Messenger of Allah, may Allah bless him and grant him peace, forbade muzabana and muhaqala. Muzabana is buying fruit for dried dates, and muhaqala is buying standing crops for wheat, and renting land for wheat.",
+    "Ibn Shihab said: I asked Sa'id ibn al-Musayyab about renting land for gold and silver, and he said: “There is no harm in that.”",
+    "Malik said: The Messenger of Allah, may Allah bless him and grant him peace, forbade muzabana. The explanation of muzabana is that it is anything sold in bulk, whose measure, weight and number are not known, which is bought for a named amount by measure or weight or number. That is when a man speaks to a man who has heaped-up food whose measure is not known, of",
+    "wheat or dates or foods of that kind, or the man has goods of wheat or date stones or green fodder or safflower or cotton or flax or raw silk or goods of that kind, of which neither the measure nor the weight nor the number is known, and the man says to the owner of those goods: “Measure these goods of yours, or order someone to measure them, or weigh what of them is weighed, or count what of them is counted. Whatever falls short of a measure of so many sa'” – an amount which he names – “or of a weight of so many ratls, or of such and such a number, whatever falls short of that, I owe you the loss until I make that named amount up to you; and whatever exceeds that named amount is mine. I guarantee what falls short of that, on condition that what exceeds it is mine.” That is not a sale. It is risk-taking, uncertainty and gambling. This comes into it because he has not bought something from him for something which he has paid out, but has guaranteed him what was named of that measure or weight or number, on condition that what exceeds it is his. If those goods fall short of that named amount, the owner takes from his partner's property what fell short, without a price and without a gift given willingly. This resembles gambling, and that comes into whatever things are like this. Malik said: Another instance of that is when a man says to a man who has a cloth: “I guarantee you from this cloth of yours so many cap coverings, the size of each covering being such and such” – something which he names – “and whatever falls short of that, I owe the loss until I make it up to you, and whatever exceeds it is mine.” Or when a man says to a man: “I guarantee you from these cloths of yours so many shirts, the length of each shirt being such and such; whatever falls short of that, I owe the loss, and whatever exceeds that is mine.” Or when a man says to a man who has hides, of cattle or of camels: “I will cut these hides of yours into sandals on a pattern” which he shows him; “whatever falls short of a hundred pairs, I owe the loss, and whatever exceeds it is mine for what I have guaranteed you.” And something that resembles that is when a man says to a man who has ben seeds: “Press these seeds of yours. Whatever falls short of so many ratls, I must give it to you, and whatever exceeds it is mine.” All this, and whatever things resemble it or are akin to it, belongs to the muzabana which is not valid and not permitted. It is the same also when a man says to a man who has beaten-down leaves or date stones or cotton or flax or green fodder or safflower: “I buy these leaves from you for so many sa' of leaves beaten down like them, or these date stones for so many sa' of date stones like them”, and the like of that for safflower, cotton, flax and green fodder. All this goes back to the muzabana which we have described."
+   ],
+   "notes": [
+    "Muzabana and muhaqala are kept in Arabic because the report itself defines them.",
+    "The Arabic file breaks the third paragraph in the middle of a sentence, and the translation breaks at the same place.",
+    "A sa' is a measure of volume of four mudd, and a ratl is a measure of weight, about a pound.",
+    "“Green fodder” renders the Arabic qadb, fodder cut green, such as lucerne.",
+    "“Cap coverings” renders two Arabic words for the outer cloth of a cap.",
+    "“Ben seeds” are the seeds of the ben tree, from which an oil is pressed.",
+    "“Beaten-down leaves” renders the Arabic khabat, leaves knocked from trees for fodder.",
+    "The words “the owner” in “the owner takes from his partner's property” are supplied; the Arabic has only “he”."
+   ],
+   "source_sha256": "08711cb2ce5845dc4ef4ed81fcaf1262b3c27e139ca574038cbbe7aaf5fd81b0"
+  },
+  "31.26": {
+   "text": [
+    "Malik said: Whoever buys fruit from named palm trees or a named orchard, or milk from named sheep, there is no harm in that when it is taken at once, the buyer beginning to take it when he hands over the price. The like of that is as a skin of oil from which a man buys for a dinar or two dinars, and he gives him his gold and stipulates that he measure it out for him from it. There is no harm in this. If the skin splits and its oil is lost, the buyer has nothing",
+    "but his gold, and there is no sale between them. As for everything that is present and is bought as it is, such as milk when it is milked and fresh dates as they are picked, the buyer taking it day by day, there is no harm in it. If it runs out before the buyer has received in full what he bought, the seller returns to him from his gold in proportion to what is still owed to him, or the buyer takes from him, for what is still owed to him, goods on which they both agree, and he does not part from him until he has taken them. If he parts from him, that is disliked, because debt for debt comes into it, and the deferred for the deferred has been forbidden. If a term occurs in their sale, it is disliked, and no delay or deferment is lawful in it. It is valid only with a known description at a named term, so that the seller guarantees that to the buyer, and it is not named as coming from one particular orchard or from particular sheep. Malik was asked about a man who buys from a man an orchard in which there are several kinds of palm trees, ajwa, kabis, adhq and other kinds of dates, and he excepts from them the fruit of a palm tree or of some palm trees which he chooses from his palms. Malik said: That is not valid, because when he does that he leaves the fruit of an ajwa palm, the measure of whose fruit is fifteen sa', and takes in its place the fruit of a kabis palm, the measure of whose fruit is ten sa'. And if he takes the ajwa which has fifteen sa' and leaves the one which has ten sa' of kabis, it is as if he had bought the ajwa for the kabis with one exceeding the other. That is like a man speaking to a man who has heaps of dates in front of him: he has heaped up the ajwa and made it fifteen sa', and made the heap of kabis ten sa', and made the heap of adhq twelve sa', and he gives the owner of the dates a dinar",
+    "on condition that he chooses and takes whichever of those heaps he wishes. Malik said: This is not valid. Malik was asked about a man who buys fresh dates from the owner of an orchard and pays him a dinar in advance: what is he entitled to when the fresh dates of that orchard are gone? Malik said: “He settles the account with the owner of the orchard and then takes what is left to him of his dinar. If he has taken fresh dates for two thirds of a dinar, he takes the third of the dinar that is left to him, and if he has taken three quarters of his dinar in fresh dates, he takes the quarter that is left to him. Or the two of them agree between themselves, and for what is left to him of his dinar with the owner of the orchard he takes whatever he thinks fit: if he would like to take dried dates or goods other than dates, he takes them for what is left over to him. If he takes dried dates or other goods, he is not to part from him until he has received that from him in full.” Malik said: “This is only in the position of a man hiring out to a man one particular riding camel, or hiring out his slave who is a tailor or a carpenter or a workman at some other kind of work, or letting his dwelling, and taking in advance the hire of that slave or the rent of that dwelling or of that riding camel; then something happens to it, by death or otherwise, and the owner of the riding camel or the slave or the dwelling returns to the one who paid him in advance what is left of the hire of the riding camel or the hire of the slave or the rent of the dwelling. He settles the account with his partner for what he has had of that in full: if he has had half of his due, he returns to him the remaining half which he holds for him, and if it is less than that or more, he returns to him what is left to him in proportion to that.” Malik said: Paying in advance is not valid in any of this, when one pays in advance for a particular thing, unless the one who pays in advance takes possession of what he has paid for when he hands the gold to his partner; he takes possession of the slave or the riding camel or the dwelling, or he begins",
+    "on the fresh dates that he has bought and takes some of them when he hands the gold to his partner. It is not valid for there to be any delay or term in any of that. Malik said: The explanation of what is disliked in that is that a man says to a man: “I pay you in advance for your riding camel so-and-so, to ride her on the hajj”, when there is a span of time between him and the hajj, or he says the like of that about the slave or the dwelling. When he does that, he is only lending him gold on the understanding that if he finds that riding camel sound at the term which he named to him, she is his for that hire, and if something happens to her, death or anything else, he returns his gold to him, and it will have been with him by way of a loan. Malik said: “What makes the difference between the two is taking possession. Whoever takes possession of what he has hired or rented has come out of the uncertainty and the loan that is disliked, and has taken a known thing. The like of that is that a man buys a slave or a slave girl, takes possession of them and pays their prices in cash; then if something happens to them that falls under the warranty of the year, he takes his gold back from his partner from whom he bought. There is no harm in this, and this is how the sunna has gone in the sale of slaves.” Malik said: “Whoever hires one particular slave or rents one particular riding camel at a term, taking possession of the slave or the riding camel at that term, has done what is not valid. He has neither taken possession of what he rented or hired, nor has he paid in advance for a debt that is guaranteed by his partner until he receives it in full.”"
+   ],
+   "notes": [
+    "The Arabic file breaks the paragraphs of this report in the middle of sentences, and the translation breaks at the same places.",
+    "A dinar is a gold coin; a sa' is a measure of volume of four mudd.",
+    "Ajwa, kabis and adhq are names of kinds of dates.",
+    "“The deferred for the deferred” means selling one debt for another debt.",
+    "“The warranty of the year” is the year during which the seller of a slave remains liable for certain diseases."
+   ],
+   "source_sha256": "d06cb40a40e9b43385d200bebfb687a6614535d45f843b7ac36e6c2e2b46e610"
+  },
+  "31.27": {
+   "text": [
+    "Malik said: The agreed practice among us is that whoever buys any fruits, fresh or dry, is not to sell them until he has received them in full, and none of them is sold, some for some, except hand to hand. Whatever of them is such as dries and becomes dry fruit that is stored and eaten is not sold, some for some, except hand to hand and like for like when it is of one kind. If it is of two different kinds, there is no harm in selling two of it for one, hand to hand, and it is not valid at a term. As for whatever of them does not dry and is not stored but is only eaten fresh, like watermelons, cucumbers, melons, carrots, citrons, bananas, pomegranates and the like, which if it dries is no longer a fruit after that, and is not something that is stored and remains a fruit, he said: I think it right that two for one of a single kind may be taken of it, hand to hand. When no term at all enters into it, there is no harm in it."
+   ],
+   "notes": [],
+   "source_sha256": "ea9b37f17c34ff26a16099fdd1bfa78dd283deda96307ca0c1f1fad7eefdf421"
+  },
+  "31.28": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, that he said: The Messenger of Allah, may Allah bless him and grant him peace, ordered the two Sa'ds to sell vessels of gold or silver from the spoils. They sold every three for four in coin, or every four for three in coin. The Messenger of Allah, may Allah bless him and grant him peace, said to them: “You have taken usury, so give it back.”"
+   ],
+   "notes": [
+    "“The two Sa'ds” are two men named Sa'd; the Arabic does not say which."
+   ],
+   "source_sha256": "ef8e6f6989ca4ea0860784f3486f76b1098ede8ae6a287ce324a229359e12e44"
+  },
+  "31.29": {
+   "text": [
+    "He related to me from Malik, from Musa ibn Abi Tamim, from Abu al-Hubab Sa'id ibn Yasar, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “A dinar for a dinar and a dirham for a dirham, with no excess between them.”"
+   ],
+   "notes": [],
+   "source_sha256": "d3c32b39a28a83effa9d3e799e2fd81beb6420056d8fc26aaf85efe82c3a2569"
+  },
+  "31.30": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abu Sa'id al-Khudri, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Do not sell gold for gold except like for like, and do not make one exceed the other. And do not sell silver for silver except like for like, and do not make one exceed the other. And do not sell any of it that is absent for what is at hand.”"
+   ],
+   "notes": [],
+   "source_sha256": "df413996087e67cfd7ba1b8b09feb39376e5f242a8c404dcf3b5ee8d45cb5f71"
+  },
+  "31.31": {
+   "text": [
+    "He related to me from Malik, from Humayd ibn Qays al-Makki, from Mujahid, that he said: I was with Abdullah ibn Umar when a goldsmith came to him and said to him: “Abu Abd al-Rahman, I work gold and then sell a piece of it for more than its weight, so that I take as excess the amount of the work of my hands.” Abdullah forbade him that. The goldsmith kept putting the question to him again, and Abdullah kept forbidding him, until he came to the door of the mosque, or to a mount which he meant to ride. Then Abdullah ibn Umar said: “A dinar for a dinar and a dirham for a dirham, with no excess between them. This is what our Prophet charged us with, and what we charge you with.”"
+   ],
+   "notes": [],
+   "source_sha256": "bc238b91d5ac5a0806d7dbc1fda4aed3d962c46b6850c27b15a781eaa369246a"
+  },
+  "31.32": {
+   "text": [
+    "He related to me from Malik, that it had reached him from his grandfather Malik ibn Abi Amir that Uthman ibn Affan said: The Messenger of Allah, may Allah bless him and grant him peace, said to me: “Do not sell a dinar for two dinars, nor a dirham for two dirhams.”"
+   ],
+   "notes": [],
+   "source_sha256": "a15725a6b872d6fbe597e96866f967feab438dae086ed330d3939400bcad4523"
+  },
+  "31.33": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that Mu'awiya ibn Abi Sufyan sold a drinking vessel of gold or silver for more than its weight. Abu al-Darda said: “I heard the Messenger of Allah, may Allah bless him and grant him peace, forbid the like of this, except like for like.” Mu'awiya said to him: “I see no harm in the like of this.” Abu al-Darda said: “Who will excuse me against Mu'awiya? I tell him about the Messenger of Allah, may Allah bless him and grant him peace, and he tells me about his own opinion. I will not live with you in a land where you are.” Then Abu al-Darda came to Umar ibn al-Khattab and mentioned that to him, and Umar ibn al-Khattab wrote to Mu'awiya: “Do not sell that except like for like, weight for weight.”"
+   ],
+   "notes": [],
+   "source_sha256": "768d681c72ae90862de744b0036043eb7d6d2dcc0d915b0c23e159682aaf1d87"
+  },
+  "31.34": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that Umar ibn al-Khattab said: “Do not sell gold for gold except like for like, and do not make one exceed the other. And do not sell silver for silver except like for like, and do not make one exceed the other. And do not sell silver for gold when one of them is absent and the other is at hand. If he asks you to wait until he goes into his house, do not wait for him. I fear rama' for you.” Rama' is usury."
+   ],
+   "notes": [],
+   "source_sha256": "15388c6a9d242c13b18f0cab377f4085daca0fee7894811fd3762f2478921e0d"
+  },
+  "31.35": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Dinar, from Abdullah ibn Umar, that Umar ibn al-Khattab said: “Do not sell gold for gold except like for like, and do not make one exceed the other. And do not sell silver for silver except like for like, and do not make one exceed the other. And do not sell any of it that is absent for what is at hand. If he asks you to wait until he goes into his house, do not wait for him. I fear rama' for you.” Rama' is usury."
+   ],
+   "notes": [],
+   "source_sha256": "63575cb4869a263fe724fe72b9f09e6bfe51fc9ccf32cc048ae3679660ff8b9b"
+  },
+  "31.36": {
+   "text": [
+    "He related to me from Malik, that it had reached him from al-Qasim ibn Muhammad that he said: Umar ibn al-Khattab said: “A dinar for a dinar, a dirham for a dirham and a sa' for a sa'. And what is deferred is not sold for what is at hand.”"
+   ],
+   "notes": [],
+   "source_sha256": "9ad6b58cbabf715de045abbb36e94877d25bb87165923d178532b558536db280"
+  },
+  "31.37a": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, that he heard Sa'id ibn al-Musayyab say: “There is no usury except in gold or in silver, or in what is measured or weighed of what is eaten or drunk.”"
+   ],
+   "notes": [],
+   "source_sha256": "d294c410ef7958ad06b16fc33deaf4aa45092bce7160e2a3691c835729a8abe9"
+  },
+  "31.37b": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he heard Sa'id ibn al-Musayyab say: “Cutting up gold and silver is part of spreading corruption in the land.” Malik said: There is no harm in a man buying gold for silver, and silver for gold, in bulk, when it is unminted metal or jewellery that has been worked. As for counted dirhams and counted dinars, no one should buy any of that in bulk until it is known and counted. If that is bought in bulk, only uncertainty is intended by it, when the counting of it is left out and it is bought in bulk, and this is not one of the sales of the Muslims. As for what is weighed, of unminted metal and jewellery, there is no harm in its being sold in bulk. Buying that in bulk is just like wheat and dates and similar foods which are sold in bulk although the like of them is measured, so there is no harm in buying that in bulk. Malik said: When someone buys a copy of the Quran or a sword or a ring, with gold or silver in any of them, for dinars or dirhams, then for whatever of that has gold in it and is bought for dinars, its value is considered. If the value of the thing is two thirds and the value of the gold in it is one third, that is permitted and there is no harm in it, when it is hand to hand and there is no delay in it. And for whatever of that has silver in it and is bought for silver, its value is considered. If the value of the thing is two thirds and the value of the silver in it is one third, that is permitted and there is no harm in it, when it is hand to hand. That has always been the way of the people among us."
+   ],
+   "notes": [
+    "“Cutting up gold and silver” means cutting or clipping gold and silver coins."
+   ],
+   "source_sha256": "9c88ba4a67132cd5574a8f6a7659895befcac04aea99006d30cf080a13e49d85"
+  },
+  "31.38": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Malik ibn Aws ibn al-Hadathan al-Nasri, that he was looking for change for a hundred dinars. He said: Talha ibn Ubaydullah called me and we bargained until he made the exchange with me. He took the gold and turned it over in his hand, and then said: “Wait until my treasurer comes to me from al-Ghaba.” Umar ibn al-Khattab was listening, and Umar said: “By Allah, do not part from him until you have taken it from him.” Then he said: The Messenger of Allah, may Allah bless him and grant him peace, said: “Gold for silver is usury, except ‘Here, take’ and ‘Here, take’. Wheat for wheat is usury, except ‘Here, take’ and ‘Here, take’. Dates for dates are usury, except ‘Here, take’ and ‘Here, take’. Barley for barley is usury, except ‘Here, take’ and ‘Here, take’.” Malik said: When a man changes dirhams for dinars and then finds a false dirham among them and wants to return it, the exchange of the dinar is undone, and he returns his silver to him and takes his dinar back. The explanation of what is disliked in that is that the Messenger of Allah, may Allah bless him and grant him peace, said: “Gold for silver is usury, except ‘Here, take’ and ‘Here, take’”, and Umar ibn al-Khattab said: “If he asks you to wait until he goes into his house, do not wait for him.” When he returns to him a dirham from an exchange after he has parted from him, it is in the position of a debt or of something deferred, and for that reason it is disliked and the exchange is undone. Umar ibn al-Khattab only meant that gold, silver and all food should not be sold with one thing immediate and the other deferred, for there should be no delay or deferment in any of that, whether it is of one kind or its kinds differ."
+   ],
+   "notes": [
+    "The word “Wait” before “until my treasurer comes” is supplied.",
+    "“Here, take” and “Here, take” is an expression for an exchange from hand to hand on the spot.",
+    "In the Arabic file the quotation mark that opens Umar's words closes only at the end of the report; the translation closes his words after the first sentence."
+   ],
+   "source_sha256": "7f035e24c278f4411547231b77b06eac5d4f4af92999333b20a258c2b86f619b"
+  },
+  "31.39": {
+   "text": [
+    "Yahya related to me, from Malik, from Yazid ibn Abdullah ibn Qusayt, that he saw Sa'id ibn al-Musayyab exchanging gold for gold by weight: he would pour his gold into one pan of the balance, and his partner with whom he was exchanging would pour his gold into the other pan of the balance, and when the tongue of the balance stood level he took and gave. Malik said: “The practice among us concerning the sale of gold for gold and silver for silver by weighing one against the other is that there is no harm in it, that one take eleven dinars for ten dinars, hand to hand, when the weight of the two amounts of gold is equal, coin for coin, even if the number differs. Dirhams too are in this like dinars.” Malik said: “Whoever exchanges gold for gold or silver for silver by weight, and there is between the two amounts of gold a surplus of a mithqal, and he gives his partner its value in silver or in something else: let him not take it, for that is ugly and a means to usury. For if it were permissible for him to take the mithqal for its value, as though he had bought it separately, it would be permissible for him to take the mithqal for its value many times over, in order to make that sale permissible between him and his partner.” Malik said: “Had he sold him that mithqal on its own, with nothing else along with it, he would not have taken it for a tenth of the price for which he took it in order that the sale be permissible for him. That is the means to making lawful what is forbidden, and it is the matter that is prohibited.” Malik said: “About a man who exchanges by weight with a man and gives him fine old gold coins, and puts with them unminted gold that is not good, and takes from his partner Kufan gold in cut pieces, that Kufan gold being disliked among people, and they trade that like for like: that is not right.” Malik said: “The explanation of what is disapproved in that is that the owner of the fine gold took the surplus value of his gold coins in the unminted gold that he threw in with his gold. Were it not for the superiority of his gold over his partner's gold, his partner would not have exchanged with him by weight for that unminted gold of his against his own Kufan gold, and he would have refused. That is just like a man who wanted to buy three sa' of ajwa dates for two sa' and a mudd of kabis dates, and it was said to him: ‘This is not right,’ so he made it two sa' of kabis and a sa' of hashaf, wanting thereby to make his sale permissible. That is not right, because the owner of the ajwa would not have given him a sa' of ajwa for a sa' of hashaf; he only gave him that because of the superiority of the kabis. Or it is as when a man says to a man: ‘Sell me three sa' of white wheat for two and a half sa' of Syrian wheat,’ and he says: ‘This is not right except like for like,’ so he makes it two sa' of Syrian wheat and a sa' of barley, wanting thereby to make the sale permissible between them. This is not right, because he would not have given him a sa' of white wheat for a sa' of barley, had that sa' been on its own; he only gave it to him because of the superiority of the Syrian over the white. So this is not right, and it is like what we have described of the unminted gold.” Malik said: “So everything of gold and silver, and all food, that ought not to be sold except like for like: one ought not to put with the good and desired kind something bad and disliked, so that the sale may be allowed and so that there may thereby be made lawful what has been prohibited, of the matter that is not right when that is put with the desired kind. The one who does that only wants to obtain by it the surplus of the quality of what he sells, so he gives the thing which, had he given it alone, his partner would not have accepted and would not have cared for; he only accepts it on account of what he takes along with it, because of the superiority of his partner's goods over his own goods. So nothing of gold, silver or food ought to be entered by anything of this description. If the owner of the bad food wants to sell it for something else, let him sell it on its own and not put anything with it; there is no harm in it when it is so.”"
+   ],
+   "notes": [
+    "A mithqal is a unit of weight for gold. Sa' and mudd are measures of volume.",
+    "Ajwa and kabis are kinds of dates; hashaf is poor, dry dates.",
+    "The clause about the partner not exchanging “for that unminted gold of his against his own Kufan gold, and he would have refused” is translated literally; its syntax in the Arabic is loose."
+   ],
+   "source_sha256": "fb9101e106cf9fdaebffe409b8782cb008d01f1d4d101665c5df96c00d4fa7fb"
+  },
+  "31.40": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever buys food, let him not sell it until he has received it in full.”"
+   ],
+   "notes": [],
+   "source_sha256": "c679281e03fcb2c7b2aa597f2c383b4747190bc5d99ae9c6654c08102346d19f"
+  },
+  "31.41": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Dinar, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever buys food, let him not sell it until he has taken possession of it.”"
+   ],
+   "notes": [],
+   "source_sha256": "4f92d194d8cd4bb014dce3f6500249bbba71359d607177f90c214db71f1a3559"
+  },
+  "31.42": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that he said: “In the time of the Messenger of Allah, may Allah bless him and grant him peace, we used to buy food, and he would send to us someone who ordered us to move it from the place where we had bought it to another place before we sold it.”"
+   ],
+   "notes": [
+    "The unvowelled verb can also be read in the passive: “someone would be sent to us.”"
+   ],
+   "source_sha256": "d8f074e4c163b0e8c133c7163a5d11664776b8f53645ce50f26c2f484780b7c9"
+  },
+  "31.43": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Hakim ibn Hizam bought food which Umar ibn al-Khattab had ordered for the people, and Hakim sold the food before he had received it in full. That reached Umar ibn al-Khattab, and he reversed it for him and said: “Do not sell food that you have bought until you have received it in full.”"
+   ],
+   "notes": [],
+   "source_sha256": "8d940e2a1af8a92270fe5a08044b28205b1ea58cf727938aab859222bce70644"
+  },
+  "31.44": {
+   "text": [
+    "He related to me from Malik, that it had reached him that vouchers were issued to the people in the time of Marwan ibn al-Hakam for the food of al-Jar, and the people traded those vouchers among themselves before they had received them in full. Zayd ibn Thabit and a man from among the Companions of the Messenger of Allah, may Allah bless him and grant him peace, went in to Marwan ibn al-Hakam, and he said: “Do you make the sale of usury lawful, Marwan?” He said: “I seek refuge in Allah! What is that?” He said: “These vouchers that the people traded and then sold before they had received them in full.” So Marwan sent the guards to track them down, taking them out of people's hands and returning them to their owners."
+   ],
+   "notes": [
+    "“Vouchers” renders sukuk, written orders entitling the holder to an amount of food.",
+    "Al-Jar is a place name."
+   ],
+   "source_sha256": "6d19b0148989f5af6ba403969162d4db784f810dec2cdb0de928058f50b671ce"
+  },
+  "31.45": {
+   "text": [
+    "He related to me from Malik, that it had reached him that a man wanted to buy food from a man on deferred terms, so the man who wanted to sell him the food took him to the market and began showing him the heaps and saying to him: “From which of them would you like me to buy for you?” The buyer said: “Are you selling me what you do not have?” So they came to Abdullah ibn Umar and mentioned that to him, and Abdullah ibn Umar said to the buyer: “Do not buy from him what he does not have,” and he said to the seller: “Do not sell what you do not have.”"
+   ],
+   "notes": [],
+   "source_sha256": "16a13093074d7c18ced4c49a506e7db3279b7f5abf2fc109b8276d6b9204fdce"
+  },
+  "31.46": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he heard Jamil ibn Abd al-Rahman the muezzin say to Sa'id ibn al-Musayyab: “I am a man who buys, of the provisions that are given to the people at al-Jar, whatever Allah wills; then I want to sell food guaranteed by me for a fixed term.” Sa'id said to him: “Do you want to pay them in full out of those provisions that you have bought?” He said: “Yes.” So he forbade him that. Malik said: “The agreed practice among us, about which there is no disagreement, is that whoever buys food, wheat or barley, or sult or sorghum, or millet or any of the pulses, or anything that resembles the pulses, of that on which zakat is due, or any of the condiments, all of them: oil, clarified butter, honey, vinegar, cheese, sesame oil, milk and whatever condiments resemble that, the buyer does not sell any of that until he has taken possession of it and received it in full.”"
+   ],
+   "notes": [
+    "Sult is a kind of huskless barley.",
+    "“Sesame oil” renders the rare word shiraq, understood as a form of shiraj."
+   ],
+   "source_sha256": "dcb10ef53ad8d33afb02f3fffbe5a63c60219dc138d44b14170473260ec54274"
+  },
+  "31.47": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Zinad, that he heard Sa'id ibn al-Musayyab and Sulayman ibn Yasar forbid that a man sell wheat for gold on deferred terms and then buy dates with the gold before he has taken possession of the gold."
+   ],
+   "notes": [],
+   "source_sha256": "2b2624d5c76edd96a55ef983d207a4ba3b4c7c3f0947850f454fca5f141367ec"
+  },
+  "31.48": {
+   "text": [
+    "He related to me from Malik, from Kathir ibn Farqad, that he asked Abu Bakr ibn Muhammad ibn Amr ibn Hazm about a man who sells food to a man for gold on deferred terms and then buys dates with the gold before he has taken possession of the gold. He disapproved of that and forbade it.",
+    "He related to me from Malik, from Ibn Shihab, the like of that. Malik said: “Sa'id ibn al-Musayyab, Sulayman ibn Yasar, Abu Bakr ibn Muhammad ibn Amr ibn Hazm and Ibn Shihab only forbade that a man sell wheat for gold and then the man buy dates with the gold, before he has taken possession of the gold, from his counterpart who bought the wheat from him. As for his buying dates, with the gold for which he sold the wheat on deferred terms, from someone other than his counterpart to whom he sold the wheat, before he has taken possession of the gold, and his referring the one from whom he bought the dates to his debtor to whom he sold the wheat, for the gold that he is owed by him, in payment of the price of the dates: there is no harm in that.” Malik said: “I have asked more than one of the people of knowledge about that, and they saw no harm in it.”"
+   ],
+   "notes": [
+    "The Arabic has a redundant negative, literally “forbade that a man not sell”; it is translated according to the evident sense.",
+    "The Arabic has “the fruit of the dates”; it is read as “the price of the dates”, which differs by one letter."
+   ],
+   "source_sha256": "03fde87bfe39625fa81e5fc679f57c668dc25ce932d9a1481649b1438433c871"
+  },
+  "31.49": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that he said: “There is no harm in a man paying a man in advance for described food at a known price for a named term, as long as it is not in a crop whose soundness has not yet appeared or dates whose soundness has not yet appeared.” Malik said: “The practice among us concerning one who paid in advance for food at a known price for a named term, and the term fell due and the buyer did not find with the seller full delivery of what he had bought from him, and so he released him from the sale: he ought not to take from him anything but his silver or his gold or the very price that he paid him, and he does not buy anything from him with that price until he has taken possession of it from him. That is because if he takes something other than the price that he paid him, or turns it into goods other than the food that he bought from him, it is selling food before it is received in full.” Malik said: “And the Messenger of Allah, may Allah bless him and grant him peace, forbade selling food before it is received in full.” Malik said: “If the buyer regrets and says to the seller: ‘Release me, and I will give you time for the price that I paid you,’ that is not right, and the people of knowledge forbid it. That is because when the food fell due to the buyer from the seller, he deferred his claim against him on condition that he release him, and so that was selling food on deferred terms before it is received in full.” Malik said: “The explanation of that is that the buyer, when the term fell due and he disliked the food, took for it a dinar on deferred terms, and that is not a release. A release is only that in which neither the seller nor the buyer gains anything more. When an increase enters it through deferment to a term, or through something that one of them gains over the other, or through something by which one of them benefits, that is not a release; the release, when they do that, becomes a sale. A concession was made for release, partnership and transfer at cost only as long as no increase, decrease or delay enters any of that. If increase, decrease or delay enters it, it becomes a sale, made lawful by what makes a sale lawful and made unlawful by what makes a sale unlawful.” Malik said: “Whoever paid in advance for Syrian wheat, there is no harm in his taking mahmula wheat after the term has fallen due.” Malik said: “Likewise whoever paid in advance for one of the kinds, there is no harm in his taking better than what he paid in advance for, or inferior, after the term has fallen due. The explanation of that is that a man pays in advance for mahmula wheat: there is no harm in his taking barley or Syrian wheat. If he paid in advance for ajwa dates, there is no harm in his taking sayhani or jam'. If he paid in advance for red raisins, there is no harm in his taking black, when all of that is after the term has fallen due and when the measure of it is equal, the same as the measure of what he paid in advance for.”"
+   ],
+   "notes": [
+    "“Release” renders iqala, the cancelling of a sale by mutual consent with the price returned.",
+    "“Partnership” renders shirk, letting another share in a purchase at its cost; “transfer at cost” renders tawliya, handing a purchase over to another for the price paid.",
+    "Mahmula is a kind of wheat. Ajwa, sayhani and jam' are kinds of dates."
+   ],
+   "source_sha256": "afa1387727d08ca46e777fafcb9525392590998ad3dd70f25719162674f1581c"
+  },
+  "31.50": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Sulayman ibn Yasar said: The fodder of the donkey of Sa'd ibn Abi Waqqas ran out, and he said to his servant: “Take some of your household's wheat and buy barley with it, and take only the like of it.”"
+   ],
+   "notes": [],
+   "source_sha256": "811923a5ced535e94eeaa4df99252226e8499eaac859100725b2f1ae3292ad10"
+  },
+  "31.51": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Sulayman ibn Yasar, that he informed him that the fodder of the mount of Abd al-Rahman ibn al-Aswad ibn Abd Yaghuth ran out, and he said to his servant: “Take some food from your household's wheat and buy barley with it, and take only the like of it.”"
+   ],
+   "notes": [],
+   "source_sha256": "ee22d577205ba62f139d36f9a16b66c8f4a602fa020148d1d917dbcc6b0ceae1"
+  },
+  "31.52": {
+   "text": [
+    "He related to me from Malik, that it had reached him from al-Qasim ibn Muhammad, from Ibn Mu'ayqib al-Dawsi, the like of that. Malik said: “That is the practice among us.” Malik said: “The agreed practice among us is that wheat is not sold for wheat, nor dates for dates, nor wheat for dates, nor dates for raisins, nor wheat for raisins, nor any food at all, except hand to hand. If a term enters any of that, it is not right, and it is forbidden. Nor any of the condiments, all of them, except hand to hand.” Malik said: “Nothing of food and condiments is sold, when it is of one kind, two for one. So a mudd of wheat is not sold for two mudds of wheat, nor a mudd of dates for two mudds of dates, nor a mudd of raisins for two mudds of raisins, nor anything like that of grains and condiments, all of them, when it is of one kind, even if it is hand to hand. That is in the position of silver for silver and gold for gold: a surplus is not lawful in any of that, and it is not lawful except like for like, hand to hand.” Malik said: “When what is measured or weighed, of what is eaten or drunk, differs and its difference is clear, there is no harm in two of it being taken for one, hand to hand. There is no harm in a sa' of dates being taken for two sa' of wheat, and a sa' of dates for two sa' of raisins, and a sa' of wheat for two sa' of clarified butter. So when the two kinds of this are different, there is no harm in two of it for one, or more than that, hand to hand. If a term enters into that, it is not lawful.” Malik said: “A heap of wheat for a heap of wheat is not lawful, and there is no harm in a heap of wheat for a heap of dates, hand to hand. That is because there is no harm in wheat being bought for dates in bulk.” Malik said: “All food and condiments that differ and whose difference is clear, there is no harm in some of it being bought for other in bulk, hand to hand. If a term enters it, there is no good in it. Buying that in bulk is just like buying some of that for gold and silver in bulk.” Malik said: “That is because you buy wheat for silver in bulk and dates for gold in bulk, and this is lawful, there is no harm in it.” Malik said: “Whoever heaps up a heap of food, having learnt its measure, and then sells it in bulk and conceals its measure from the buyer, that is not right. If the buyer wishes to return that food to the seller, he returns it, because he concealed its measure from him and deceived him. Likewise everything whose measure and number the seller knows, of food and other things, and which he then sells in bulk while the buyer does not know that: if the buyer wishes to return that to the seller, he returns it. The people of knowledge have never ceased to forbid that.” Malik said: “There is no good in bread, one loaf for two loaves, nor a large one for a small one, when some of that is bigger than other. But when care is taken that it be like for like, there is no harm in it, even if it is not weighed.” Malik said: “A mudd of butter and a mudd of milk for two mudds of butter is not right. It is like what we described of dates that are sold as two sa' of kabis and a sa' of hashaf for three sa' of ajwa, when he said to his partner: ‘Two sa' of kabis for three sa' of ajwa is not right,’ and so he did that to make his sale permissible. The owner of the milk only put the milk with his butter in order to take the surplus of his butter over his partner's butter when he put the milk in with it.” Malik said: “Flour for wheat, like for like, there is no harm in it. That is because he kept the flour unmixed and sold it for wheat like for like. Had he made half the mudd of flour and half of it of wheat and sold that for a mudd of wheat, that would be like what we described: it is not right, because he only wanted to take the surplus of his good wheat, so that he put the flour with it. So this is not right.”"
+   ],
+   "notes": [
+    "“In bulk” renders jizaf, sale of a quantity by sight without measuring, weighing or counting.",
+    "Kabis and ajwa are kinds of dates; hashaf is poor, dry dates."
+   ],
+   "source_sha256": "bc894eda93a4599ccddf47b8b3b677c39c8ca719d11bbfeee890d3d3a9510ae5"
+  },
+  "31.53": {
+   "text": [
+    "Yahya related to me, from Malik, from Muhammad ibn Abdullah ibn Abi Maryam, that he asked Sa'id ibn al-Musayyab and said: “I am a man who buys food that comes from the vouchers at al-Jar, and sometimes I buy some of it for a dinar and half a dirham, and I give food for the half.” Sa'id said: “No. Rather, you give a dirham and take the rest of it in food.”"
+   ],
+   "notes": [
+    "The unvowelled verb can also be read “and I am given food for the half.”",
+    "Al-Jar is a place name."
+   ],
+   "source_sha256": "5826ef47cd82c0236ce836ba77246114481683ac8ed9529ef38743a89f99d1fb"
+  },
+  "31.54": {
+   "text": [
+    "He related to me from Malik, that it had reached him that Muhammad ibn Sirin used to say: “Do not sell grain in its ears until it whitens.” Malik said: “Whoever buys food at a known price for a named term, and when the term falls due the one who owes the food says to his creditor: ‘I have no food, so sell me the food that I owe you for a term,’ and the owner of the food says: ‘This is not right, because the Messenger of Allah, may Allah bless him and grant him peace, forbade selling food until it is received in full,’ and the one who owes the food says to his creditor: ‘Then sell me food for a term so that I may pay it to you’: this is not right, because he only gives him food and then he returns it to him, so that the gold that he gave him becomes the price of the food that he was owed by him, and the food that he gave him becomes a device for making things lawful between them, and that, when they do it, is selling food before it is received in full.” Malik said: “About a man who is owed food by a man, food that he bought from him, and his debtor is owed by another man food like that food, and the one who owes the food says to his creditor: ‘I refer you to a debtor of mine who owes the like of the food that I owe you, for your food that I owe you.’” Malik said: “If the one who owes the food, it being only food that he bought, wants to refer his creditor for food that he bought, that is not right, and that is selling food before it is received in full. If the food is a loan that is due, there is no harm in his referring his creditor for it, because that is not a sale. Selling food before it is received in full is not lawful, because the Messenger of Allah, may Allah bless him and grant him peace, forbade that; except that the people of knowledge have agreed that there is no harm in partnership, transfer at cost and release in food and other things.” Malik said: “That is because the people of knowledge have treated it as an act of kindness and have not treated it as a sale. That is like a man who lends underweight dirhams and is repaid full-weight dirhams in which there is a surplus: that is lawful for him and permitted. Had he bought from him underweight dirhams for full-weight ones, that would not be lawful. And had he stipulated full-weight ones from him when he lent to him, while he gave him only underweight ones, that would not be lawful for him.”"
+   ],
+   "notes": [
+    "“Partnership”, “transfer at cost” and “release” render shirk, tawliya and iqala: letting another share in a purchase at cost, handing a purchase over for the price paid, and cancelling a sale by mutual consent."
+   ],
+   "source_sha256": "0cfbbaba5ca30c07a56b757f207e0bc8a6b240c008fe27bc455f8126ed172d4c"
+  },
+  "31.55": {
+   "text": [
+    "Malik said: “Among what resembles that is that the Messenger of Allah, may Allah bless him and grant him peace, forbade the muzabana sale and gave a concession for the sale of araya for their estimated amount in dried dates. The difference between them is only that the muzabana sale is a sale by way of bargaining and trade, and the sale of araya is by way of kindness, with no bargaining in it.” Malik said: “A man ought not to buy food for a quarter or a third or a fraction of a dirham on condition that he give food for that at a term. There is no harm in a man buying food for a fraction of a dirham on deferred terms and then giving a dirham and taking for what remains to him of his dirham some article of goods; for he gave the fraction that he owed in silver and took goods for the rest of his dirham. There is no harm in this.” Malik said: “There is no harm in a man placing a dirham with a man and then taking from him, for a quarter or a third or a known fraction, known goods. But when there is no known price in that, and the man says: ‘I will take from you at each day's price,’ this is not lawful, because it is uncertainty, less one time and more another, and they did not part upon a known sale.” Malik said: “Whoever sells food in bulk and does not except anything from it, and then it occurs to him to buy some of it, it is not right for him to buy anything of it except what it would have been permissible for him to except from it, and that is a third or less. If it exceeds a third, that turns into muzabana and into what is disapproved. So he ought not to buy anything of it except what it would have been permissible for him to except from it, and it is not permissible for him to except from it anything but a third or less. This is the practice about which there is no disagreement among us.”"
+   ],
+   "notes": [
+    "Muzabana is the sale of fruit still on the tree for an estimated amount of the same fruit dried, or more generally of something of unknown amount for a known amount of its own kind.",
+    "Araya are palm trees whose fruit has been granted to someone; their fresh fruit may be bought back for an estimated amount of dried dates.",
+    "The unvowelled verbs for giving here can also be read in the passive, “that he be given food” and “then is given a dirham”."
+   ],
+   "source_sha256": "8df11b95dc27d6383d667e067723c8f5ab24f34460d309170e098b7b5a549758"
+  },
+  "31.56": {
+   "text": [
+    "He related to me from Malik, that it had reached him that Umar ibn al-Khattab said: “There is no hoarding in our market. Men who have in their hands surpluses of gold are not to go for a provision from the provision of Allah that has come down in our courtyard and hoard it against us. But any importer who brings goods in upon the pillar of his liver in winter and summer, that one is the guest of Umar: let him sell as Allah wills and let him hold back as Allah wills.”"
+   ],
+   "notes": [
+    "“Upon the pillar of his liver” is a literal rendering of an idiom for bearing hardship and toil oneself."
+   ],
+   "source_sha256": "3a50ecc5a1cd90189b893d90c0b209832834237b24d9c779cf31e007bfe12480"
+  },
+  "31.57": {
+   "text": [
+    "He related to me from Malik, from Yunus ibn Yusuf, from Sa'id ibn al-Musayyab, that Umar ibn al-Khattab passed by Hatib ibn Abi Balta'a while he was selling raisins of his in the market, and Umar ibn al-Khattab said to him: “Either you raise the price, or you take yourself out of our market.”"
+   ],
+   "notes": [
+    "The last verb can also be read in the passive: “or you are removed from our market.”"
+   ],
+   "source_sha256": "ba6575c9b2a609007d2e175bc3af2efe75b553dde989671027af84b4ce74a468"
+  },
+  "31.58": {
+   "text": [
+    "He related to me from Malik, that it had reached him that Uthman ibn Affan used to forbid hoarding."
+   ],
+   "notes": [],
+   "source_sha256": "359426a8b0e76f634b4240b323802f0d8372becb6283d4910fedae226fe4b5f2"
+  },
+  "31.59": {
+   "text": [
+    "Yahya related to me, from Malik, from Salih ibn Kaysan, from Hasan ibn Muhammad ibn Ali ibn Abi Talib, that Ali ibn Abi Talib sold a camel of his called Usayfir for twenty camels on deferred terms."
+   ],
+   "notes": [],
+   "source_sha256": "c911a1026bc82e7d4875c92c6b8bc7c289dcbec06fac2e0c0a66222e6ea9b8da"
+  },
+  "31.60": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar bought a riding camel for four camels guaranteed by him, which he was to deliver in full to its owner at al-Rabadha."
+   ],
+   "notes": [
+    "Al-Rabadha is a place name."
+   ],
+   "source_sha256": "1f4d53ccf17084eaca8b433ff701bbee0148b5213dcc19b7a3078261dd79341e"
+  },
+  "31.61": {
+   "text": [
+    "He related to me from Malik, that he asked Ibn Shihab about selling animals two for one on deferred terms, and he said: “There is no harm in that.” Malik said: “The agreed practice among us is that there is no harm in a camel for a camel like it and an addition of dirhams, hand to hand; and there is no harm in a camel for a camel like it and an addition of dirhams, the camel for the camel hand to hand and the dirhams on deferred terms.” He said: “And there is no good in a camel for a camel like it and an addition of dirhams, the dirhams in cash and the camel on deferred terms. And if you defer the camel and the dirhams, there is no good in that either.” Malik said: “There is no harm in a thoroughbred camel being bought for two camels, or for several camels, of the pack animals among the camel herds. Even if they are of one stock, there is no harm in two of them being bought for one on deferred terms, when they differ and their difference is clear. But if they resemble one another, whether their breeds differ or do not differ, two of them are not taken for one on deferred terms.” Malik said: “The explanation of what is disapproved in that is that a camel is taken for two camels with no superiority between them in breeding or in fitness for riding. When this is as I have described to you, two of it are not bought for one on deferred terms. And there is no harm in your selling what you have bought of them, before you have received it in full, to someone other than the one you bought it from, when you receive its price in cash.” Malik said: “Whoever pays in advance for any animal for a named term, and describes it and specifies its features and pays its price in cash, that is permitted, and it is binding on the seller and the buyer according to what they described and specified. That has never ceased to be the permitted practice of people among themselves, and what the people of knowledge in our land have always followed.”"
+   ],
+   "notes": [],
+   "source_sha256": "e3c2fe967247482f9c75579a102691c86cd415dad915cdd94c7da34028685e2c"
+  },
+  "31.62": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the sale of habal al-habala. It was a sale that the people of the Time of Ignorance used to transact: a man would buy a slaughter camel, to be paid for when the she-camel gave birth and then the one that was in her womb gave birth."
+   ],
+   "notes": [
+    "Habal al-habala is literally “the pregnancy of the pregnant one”.",
+    "The words “to be paid for” are supplied; the Arabic has only “until the she-camel gives birth”."
+   ],
+   "source_sha256": "4c7960accf6529918d43dbe6e9b3599e2f7dabc10a38bd447f9893c2aadf0ad4"
+  },
+  "31.63": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Sa'id ibn al-Musayyab, that he said: “There is no usury in animals. Only three things have been prohibited in animals: madamin, malaqih and habal al-habala. Madamin is the sale of what is in the wombs of female camels, and malaqih is the sale of what is in the backs of male camels.” Malik said: “No one ought to buy any specific animal when it is absent from him, even if he has seen it and been satisfied with it, on condition that he pay its price in cash, whether it is near or far.” Malik said: “That is disapproved only because the seller has the use of the price while it is not known whether those goods will be found as the buyer saw them or not. For that reason it is disapproved. There is no harm in it when it is guaranteed and described.”"
+   ],
+   "notes": [
+    "Madamin and malaqih are kept as in the Arabic; the report itself explains them. Habal al-habala is literally “the pregnancy of the pregnant one”."
+   ],
+   "source_sha256": "eeaaf183e178707d08df1a0e1ce2cccf087e35ed507c1a01c03668fa33f2cbd3"
+  },
+  "31.64": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Sa'id ibn al-Musayyab, that the Messenger of Allah, may Allah bless him and grant him peace, forbade selling animals for meat."
+   ],
+   "notes": [],
+   "source_sha256": "d1c9f15099e08266eab904508f929cb175e7b655acc213e5770fbc5441544ba5"
+  },
+  "31.65": {
+   "text": [
+    "He related to me from Malik, from Dawud ibn al-Husayn, that he heard Sa'id ibn al-Musayyab say: “Part of the gambling of the people of the Time of Ignorance was selling animals for meat, for a sheep and two sheep.”"
+   ],
+   "notes": [],
+   "source_sha256": "70704dca08616f7cbd8e3bb144eddae24135f1f7eaa612d0ec9c44297c65bf77"
+  },
+  "31.66": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from Sa'id ibn al-Musayyab, that he used to say: “Selling animals for meat has been forbidden.”",
+    "Abu al-Zinad said: I said to Sa'id ibn al-Musayyab: “What do you think of a man who bought an old she-camel for ten sheep?” Sa'id said: “If he bought it to slaughter it, there is no good in that.”",
+    "Abu al-Zinad said: All the people I met used to forbid selling animals for meat. Abu al-Zinad said: That used to be written in the letters of appointment of the governors in the time of Aban ibn Uthman and Hisham ibn Isma'il, forbidding that."
+   ],
+   "notes": [],
+   "source_sha256": "e54aedccbfd8e3bc262e22152d3cf3610c5fad35bca492a944bc069c229ba839"
+  },
+  "31.67": {
+   "text": [
+    "Malik said: “The agreed practice among us concerning the meat of camels, cattle, and sheep and goats, and the like of that among wild animals, is that some of it is not bought for other except like for like, weight for weight, hand to hand. There is no harm in it even if it is not weighed, when care is taken that it be like for like, hand to hand.” Malik said: “There is no harm in the meat of fish for the meat of camels, cattle, and sheep and goats, and the like of that among all wild animals, two for one and more than that, hand to hand. If a term enters that, there is no good in it.” Malik said: “I consider the meat of all birds to be different from the meat of livestock and of fish, so I see no harm in some of that being bought for other with a surplus, hand to hand. Nothing of that is sold on deferred terms.”"
+   ],
+   "notes": [],
+   "source_sha256": "f910765536a016750ee3c02cce5ad911afb5c95c9dfd5714e63c2af976213c89"
+  },
+  "31.68": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Abu Bakr ibn Abd al-Rahman ibn al-Harith ibn Hisham, from Abu Mas'ud al-Ansari, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the price of a dog, the fee of a prostitute and the sweetener of a soothsayer. By the fee of a prostitute he means what a woman is given for fornication; and the sweetener of a soothsayer is his bribe and what he is given for soothsaying. Malik said: “I disapprove of the price of a dog, whether trained for hunting or not, because the Messenger of Allah, may Allah bless him and grant him peace, forbade the price of a dog.”"
+   ],
+   "notes": [],
+   "source_sha256": "3f452546829b1169f26d2f50709824915c3e902d7ccfbf01d3e6702a504ad1bd"
+  },
+  "31.69": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, forbade a sale together with a loan. Malik said: “The explanation of that is that a man says to a man: ‘I will take your goods for such-and-such on condition that you lend me such-and-such.’ If they conclude their sale in this way, it is not permitted. If the one who stipulated the loan gives up what he stipulated of it, that sale is permitted.” Malik said: “There is no harm in a garment of linen, or a Shatawi or a Qasabi, being bought for several garments of Itribi or Qassi or Ziqa cloth, or a Harawi or Marwi garment for Yemeni wraps and shaqa'iq and the like, one for two or three, hand to hand or on deferred terms. But if it is of one kind and deferment enters that, there is no good in it.” Malik said: “It is not right until they differ and their difference is clear. When some of that resembles other, even if its names differ, he does not take two of it for one on deferred terms. That is as when he takes two garments of Harawi for one garment of Marwi or Quhi on deferred terms, or takes two garments of Furqubi for one garment of Shatawi. When these kinds are of this description, two of them are not bought for one on deferred terms.” Malik said: “There is no harm in your selling what you have bought of them, before you have received it in full, to someone other than its owner from whom you bought it, when you receive its price in cash.”"
+   ],
+   "notes": [
+    "Shatawi, Qasabi, Itribi, Qassi, Ziqa, Harawi, Marwi, Quhi and Furqubi are kinds of cloth, mostly named after places of manufacture; the vowelling of some of these names is uncertain.",
+    "Shaqa'iq is kept as in the Arabic; it is a kind of garment or length of cloth."
+   ],
+   "source_sha256": "952a801a3dba59cbcd47e02ce5f389f3b5f4633d56fcc1d8383c505fa2a2be12"
+  },
+  "31.70": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from al-Qasim ibn Muhammad, that he said: I heard Abdullah ibn Abbas, when a man was asking him about a man who had paid in advance for lengths of cloth and wanted to sell them before he had taken possession of them. Ibn Abbas said: “That is silver for silver,” and he disapproved of that. Malik said: “That, in our view, and Allah knows best, is because he wanted to sell them to their owner from whom he had bought them for more than the price at which he had bought them. Had he sold them to someone other than the one he bought them from, there would be no harm in that.” Malik said: “The agreed practice among us concerning one who pays in advance for slaves, or livestock, or goods: when each thing of that is described and he pays in advance for it for a term, and the term falls due, the buyer does not sell any of that to the one he bought it from for more than the price that he advanced for it, before he has taken possession of what he paid in advance for. That is because if he does so, it is usury: the buyer comes to have given the one who sold to him dinars or dirhams, and he had the use of them; then when the goods fell due from him and the buyer had not taken possession of them, he sold them to their owner for more than he had advanced for them, so it comes to this, that he returned to him what he had advanced and gave him more from his own.” Malik said: “Whoever advances gold or silver for animals or goods, when that is described, for a named term, and then the term falls due: there is no harm in the buyer selling those goods to the seller, before the term falls due or after it falls due, for some article of goods that he hands over at once and does not defer, however much that article amounts to; except food, for it is not lawful for him to sell it until he has taken possession of it. And the buyer may sell those goods to someone other than his counterpart from whom he bought them, for gold or silver or some article of goods, taking possession of that and not deferring it; because if he defers that, it is ugly, and there enters it what is disapproved of debt for debt. Debt for debt is that a man sells a debt that he is owed by a man for a debt owed by another man.” Malik said: “Whoever pays in advance for goods for a term, and those goods are of what is not eaten or drunk, the buyer may sell them to whomever he wishes, for cash or for goods, before he has received them in full, to someone other than their owner from whom he bought them. He ought not to sell them to the one he bought them from except for goods of which he takes possession and which he does not defer.” Malik said: “If the goods have not fallen due, there is no harm in his selling them to their owner for goods different from them, clearly different, of which he takes possession and which he does not defer.” Malik said: “About one who advanced dinars or dirhams for four described garments for a term, and when the term fell due he demanded them from their owner and did not find them with him, and found with him garments inferior to them of their kind, and the one who owed the garments said to him: ‘I will give you for them eight garments of these garments of mine’: there is no harm in that, when he takes those garments that he gives him before they part. If a term enters that, it is not right. And if that is before the term falls due, it is also not right, unless he sells him garments that are not of the kind of the garments that he paid in advance for.”"
+   ],
+   "notes": [
+    "“Lengths of cloth” renders saba'ib, thin strips or pieces of linen cloth.",
+    "“Debt for debt” renders al-kali' bi-l-kali', which the text itself explains."
+   ],
+   "source_sha256": "d6c408861173b401240c8fe48639c09a6f8efeeeb87c0181695c58047f82bd41"
+  },
+  "31.71": {
+   "text": [
+    "Malik said: “The practice among us concerning what is weighed, other than gold and silver, such as copper, shabah, lead, anuk, iron, cut fodder, figs, cotton and the like of what is weighed, is that there is no harm in two being taken for one of a single kind, hand to hand. There is no harm in a ratl of iron being taken for two ratls of iron, and a ratl of sufr for two ratls of sufr.” Malik said: “There is no good in it, two for one of a single kind, on deferred terms. When the two kinds of that differ and their difference is clear, there is no harm in two of it being taken for one on deferred terms. But if one kind of it resembles the other kind, even if they differ in name, such as lead and anuk, and shabah and sufr, I disapprove of two of it being taken for one on deferred terms.” Malik said: “Whatever you buy of all these kinds, there is no harm in your selling it before you have taken possession of it, to someone other than its owner from whom you bought it, when you have received its price, if you bought it by measure or by weight. If you bought it in bulk, then sell it to someone other than the one you bought it from, for cash or on deferred terms. That is because liability for it is yours when you buy it in bulk, and liability for it is not yours when you buy it by weight until you weigh it and receive it in full. This is the dearest to me of what I have heard concerning all these things, and it is what the practice of people among us has always followed.” Malik said: “The practice among us concerning what is measured or weighed, of what is not eaten or drunk, such as safflower, date stones, beaten leaves, katam and the like of that, is that there is no harm in two being taken for one of every kind of it, hand to hand, and two are not taken for one of a single kind of it on deferred terms. If the two kinds differ and their difference is clear, there is no harm in two of them being taken for one on deferred terms. Whatever is bought of all these kinds, there is no harm in its being sold before it is received in full, when its price has been received, to someone other than its owner from whom it was bought.” Malik said: “Everything that people make use of, of all kinds, even if it be pebbles and gypsum: one of either for two of its like on deferred terms is usury, and one of either for its like and an addition of anything at all on deferred terms is usury.”"
+   ],
+   "notes": [
+    "Shabah and sufr are yellow alloys of copper, kinds of brass; anuk is a kind of lead or tin. A ratl is a unit of weight.",
+    "The word translated “figs” differs by one dot from the word for “straw”, which would suit the list better; the text may be corrupt here.",
+    "“Beaten leaves” renders khabat, leaves beaten down from trees for fodder; katam is a plant used as a dye.",
+    "“In bulk” renders jizaf, sale by sight without measuring, weighing or counting."
+   ],
+   "source_sha256": "fa2d291411372ba474f7f38d5bc22dae8851b4c37827e2c304920c8aef88b0c3"
+  },
+  "31.72": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, forbade two sales in one sale."
+   ],
+   "notes": [],
+   "source_sha256": "d9283236926bc723d0ee26575de206623d1fe35880a24ad5770100cc3826ab5d"
+  },
+  "31.73": {
+   "text": [
+    "He related to me from Malik, that it had reached him that a man said to a man: “Buy this camel for me for cash, so that I may buy it from you on deferred terms.” Abdullah ibn Umar was asked about that, and he disapproved of it and forbade it."
+   ],
+   "notes": [],
+   "source_sha256": "4c0b49baead6d0cb40879a316fb3ab394f4d4c37e989537afda74fa57db012e4"
+  },
+  "31.74": {
+   "text": [
+    "He related to me from Malik, that it had reached him that al-Qasim ibn Muhammad was asked about a man who bought goods for ten dinars in cash or for fifteen dinars on deferred terms, and he disapproved of that and forbade it. Malik said: “About a man who bought goods from a man for ten dinars in cash or for fifteen dinars on deferred terms, the sale having become binding for the buyer at one of the two prices: that ought not to be, because if he defers the ten, it becomes fifteen on deferred terms, and if he pays the ten in cash, he has in effect bought with it the fifteen that are on deferred terms.” Malik said: “About a man who bought goods from a man for a dinar in cash or for a described sheep on deferred terms, it having become binding on him at one of the two prices: that is disapproved and ought not to be, because the Messenger of Allah, may Allah bless him and grant him peace, forbade two sales in one sale, and this is a case of two sales in one sale.” Malik said: “About a man who said to a man: ‘I buy from you these ajwa dates, fifteen sa', or the sayhani, ten sa', or the mahmula wheat, fifteen sa', or the Syrian, ten sa', for a dinar, one of the two having become binding for me’: that is disapproved and not lawful. That is because he has made ten sa' of sayhani binding for him, and then he leaves them and takes fifteen sa' of ajwa; or fifteen sa' of mahmula wheat become binding on him, and he leaves them and takes ten sa' of Syrian. So this too is disapproved and not lawful, and it also resembles what has been forbidden of two sales in one sale, and it is also among what has been forbidden, that two for one be sold of a single kind of food.”"
+   ],
+   "notes": [
+    "Ajwa and sayhani are kinds of dates; mahmula is a kind of wheat. A sa' is a measure of volume."
+   ],
+   "source_sha256": "65f23154c14e7956ea14c9e984b207b1ee412992ee99645f167c8f535beb18f9"
+  },
+  "31.75": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu Hazim ibn Dinar, from Sa'id ibn al-Musayyab, that the Messenger of Allah, may Allah bless him and grant him peace, forbade the sale of uncertainty. Malik said: “Among uncertainty and risk is the case of a man whose animal has strayed or whose slave has run away, the price of the thing being fifty dinars, and a man says: ‘I will take it from you for twenty dinars.’ If the buyer finds it, thirty dinars are gone from the seller, and if he does not find it, the seller has gone off with twenty dinars from the buyer.” Malik said: “And there is another defect in that: that stray, if it is found, it is not known whether it has increased or decreased, or what defects have come upon it. So this is the greatest of risk.” Malik said: “The practice among us is that among risk and uncertainty is buying what is in the wombs of females, of women and animals, because it is not known whether it will come out or not come out; and if it comes out, it is not known whether it will be fine or ugly, or complete or deficient, or male or female. All of that differs in value: if it is thus, its value is such, and if it is thus, its value is such.” Malik said: “One ought not to sell females and except what is in their wombs. That is when a man says to a man: ‘The price of my sheep that is rich in milk is three dinars; it is yours for two dinars, and what is in her womb is mine.’ This is disapproved, because it is uncertainty and risk.” Malik said: “It is not lawful to sell olives for olive oil, nor sesame for sesame oil, nor butter for clarified butter, because muzabana enters it, and because the one who buys the grain and the like for a named amount of what comes out of it does not know whether less than that or more will come out of it. So this is uncertainty and risk.” Malik said: “Of that too is buying ben seeds for salikha; that is uncertainty, because what comes out of ben seeds is salikha. There is no harm in ben seeds for perfumed ben oil, because perfumed ben oil has been perfumed and blended and has changed from the state of salikha.” Malik said: “About a man who sold goods to a man on condition that there be no loss for the buyer: that is a sale that is not permitted, and it is a kind of risk. The explanation of that is that it is as though he hired him for a profit, if there is one in those goods; and if he sells at cost or at a loss, he gets nothing and his toil goes for nothing. So this is not right. The buyer in this has a wage in proportion to the work he did on that, and whatever loss or profit there was in those goods belongs to the seller and falls on him. That is only when the goods are gone and have been sold; if they are not gone, the sale between them is annulled.” Malik said: “As for a man selling goods to a man, making the sale final, and then the buyer regretting it and saying to the seller: ‘Reduce it for me,’ and the seller refusing and saying: ‘Sell, and there will be no loss for you’: there is no harm in this, because it is not risk. It is only something that he remitted for him, and they did not conclude their sale on that. That is what the practice among us follows.”"
+   ],
+   "notes": [
+    "The first case begins in the Arabic with a verb meaning “sets about” whose connection to the rest is loose; the sentence is translated according to its evident sense.",
+    "Muzabana is the sale of something of unknown amount for a known amount of its own kind.",
+    "Salikha is the plain oil pressed from ben seeds before it is perfumed.",
+    "“Blended” renders a rare verb, nushsha, whose exact sense here is uncertain."
+   ],
+   "source_sha256": "9b0e96f8058fb5f26bbf0db2c5639813c90f204a31d173fb6b1af0f0320c5b9c"
+  },
+  "31.76": {
+   "text": [
+    "Yahya related to us, from Malik, from Muhammad ibn Yahya ibn Habban and from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, forbade mulamasa and munabadha. Malik said: “Mulamasa is that a man touches the garment and does not unfold it or make out what is in it, or buys it at night without knowing what is in it. Munabadha is that a man throws his garment to a man, and the other throws his garment to him, without either of them examining, and each one of them says: ‘This for this.’ This is what has been forbidden of mulamasa and munabadha.” Malik said: “About the saj folded up in its bag, or the Coptic garment folded up in its folds: it is not permitted to sell them until they are unfolded and what is inside them is looked at. That is because selling them is a sale of uncertainty, and it is a kind of mulamasa.” Malik said: “Selling bales according to the list of contents is different from selling the saj in its bag and the garment in its folds and the like of that. What distinguishes them is the practice acted upon, and the knowledge of that in people's breasts, and what has come down of the practice of those who went before concerning it, and that it has never ceased to be among the permitted sales of people and the trade among them in which they see no harm; because selling bales according to the list of contents without unfolding is not meant as uncertainty and does not resemble mulamasa.”"
+   ],
+   "notes": [
+    "Mulamasa is literally “touching” and munabadha “throwing”; the report itself explains them.",
+    "A saj is a kind of cloak or shawl.",
+    "“List of contents” renders barnamaj, the written description of what a bale contains."
+   ],
+   "source_sha256": "2a204993139fede25e98f8cc24d07c0fce93f9aa5fc151ae3bfedf0881f8a844"
+  },
+  "31.77": {
+   "text": [
+    "Yahya related to me: Malik said: The agreed practice among us concerning cloth which a man buys in one town, then brings to another town and sells at a stated profit, is that he does not reckon into it the brokers' fee, nor the fee for folding, nor for baling, nor the expenses, nor the rent of a house. As for the hire for the carriage of the cloth, it is reckoned into the original price, but no profit is reckoned on it, unless the seller informs the one who bargains with him of all that. If they give him profit on all of that after knowing of it, there is no harm in it. Malik said: As for bleaching, tailoring, dyeing and the like, they are in the position of the cloth: profit is reckoned on them as it is reckoned on the cloth. If he sells the cloth and has not made clear any of what I have named, no profit is reckoned for him on it. If the cloth is gone, the hire is reckoned and no profit is reckoned on it. If the cloth is not gone, the sale between them is annulled, unless they agree together on something that is permissible between them. Malik said, concerning a man who buys goods for gold or for silver, the rate of exchange on the day he bought them being ten dirhams to the dinar, and then brings them to a town and sells them at a stated profit, or sells them where he bought them at a stated profit, at the rate of exchange of the day on which he sold them: if he bought them for dirhams and sold them for dinars, or bought them for dinars and sold them for dirhams, and the goods are not gone, the buyer has the option: if he wishes he takes them, and if he wishes he leaves them. If the goods are gone,",
+    "[p. 669]",
+    "they belong to the buyer for the price at which the seller bought them, and the profit is reckoned for the seller on what he bought them for, at the rate of profit the buyer gave him. Malik said: If a man sells goods that stood him at one hundred dinars, at eleven for every ten, and then it comes to him afterwards that they stood him at ninety dinars, and the goods are gone, the seller is given the choice. If he likes, he has the value of his goods on the day they were taken from him, unless the value is more than the price for which the sale was due to him on the first day, for he shall not have more than that, and that is one hundred and ten dinars. And if he likes, the profit is struck for him on the ninety, unless what his goods reached in price is less than the value, in which case he is given the choice between what his goods reached and his capital with his profit, and that is ninety-nine dinars. Malik said: If a man sells goods at a stated profit and says: “They stood me at one hundred dinars,” and then it comes to him afterwards that they stood at one hundred and twenty dinars, the buyer is given the choice. If he wishes, he gives the seller the value of the goods on the day he took them; and if he wishes, he gives the price at which he bought, by the reckoning of the profit he gave him, whatever it amounts to, unless that is less than the price for which he bought the goods, for he may not give the owner of the goods less than the price for which he bought them, because he had consented to that. The owner of the goods has only come seeking the excess, so the buyer has no argument against the seller in this for reducing the price at which he bought by the list."
+   ],
+   "notes": [
+    "Murabaha is a sale in which the seller states what the goods cost him and adds an agreed profit.",
+    "“Gone” renders an Arabic word meaning that the goods can no longer be returned as they were, because they have been sold on, used up or altered.",
+    "The page marker of the printed edition falls in the middle of a sentence and is kept where the Arabic has it.",
+    "In the first case the wording about whose choice it is and what “what his goods reached” means is difficult; the translation is literal."
+   ],
+   "source_sha256": "5a9fa1f1be83477cbce783f0637e20c4a806404de76969a09af964d09c26d046"
+  },
+  "31.78": {
+   "text": [
+    "Malik said: The practice among us concerning a group of people who buy goods, cloth or slaves, and a man hears of it and says to one of them: “The cloth you bought from so-and-so, its description and its condition have reached me; would you like me to give you such-and-such a profit on your share?” and he says: “Yes,” and he gives him the profit and becomes a partner of the group in his place, and then when he looks at it he finds it ugly and thinks it too dear: Malik said: That is binding on him and he has no option in it, if he bought it by a list and a known description. Malik said, concerning a man to whom kinds of cloth arrive, and the bargainers come to him, and he reads his list to them and says: “In every bale there are so many Basran wraps and so many Saburi sheets, their measure in cubits being such-and-such,” and he names to them kinds of cloth by their sorts and says: “Buy from me on this description,” and they buy the bales according to what he described to them, and then open them and think them too dear and regret it: Malik said: That is binding on them if it agrees with the list by which he sold to them. Malik said: This is the practice which people among us have not ceased to follow, allowing it among themselves, if the goods agree with the list and do not differ from it."
+   ],
+   "notes": [
+    "The list (Arabic barnamaj) is the written statement of what the bales contain, from which the goods are sold unopened."
+   ],
+   "source_sha256": "192754bb3bb5727cc071be460546eb70b08842e771f83c3538c1be0d41a79e90"
+  },
+  "31.79": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The two parties to a sale each have the option against the other as long as they have not separated, except in the sale with the option.” Malik said: There is no known limit for this among us, nor any practice acted upon in it."
+   ],
+   "notes": [],
+   "source_sha256": "30629421640a5ed870cb7723e18b5e7ad95381c8a6b966f96d74c01be6cd1d39"
+  },
+  "31.80": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abdullah ibn Mas'ud used to relate that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whenever two parties make a sale with each other, the word is what the seller says, or they return it to each other.” Malik said, concerning one who sells goods to a man, and the seller says at the concluding of the sale: “I sell to you on condition that I consult so-and-so; if he is satisfied, the sale is valid, and if he dislikes it, there is no sale between us,” and they make the sale on that, and then the buyer regrets it before the seller has consulted so-and-so: that sale is binding on both of them according to what they described, and the buyer has no option; it is binding on him if the one whom the seller stipulated wishes to allow it. Malik said: The practice among us concerning a man who buys goods from a man and they differ about the price, the seller saying: “I sold them to you for ten dinars,” and the buyer saying: “I bought them from you for five dinars,” is that it is said to the seller: “If you wish, give them to the buyer for what he said; and if you wish, swear by Allah that you sold your goods only for what you said.” If he swears, it is said to the buyer: “Either you take the goods for what the seller said, or you swear by Allah that you bought them only for what you said.” If he swears, he is free of them. That is because each of the two is a claimant against the other."
+   ],
+   "notes": [],
+   "source_sha256": "7e87f668809c8af7d69b89dfa3fdf1f53411538f055f8f6c0d75001ee57ad385"
+  },
+  "31.81": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Zinad, from Busr ibn Sa'id, from Ubayd Abu Salih, the freedman of al-Saffah, that he said: I sold some cloth of mine to the people of Dar Nakhla on deferred terms. Then I wanted to leave for Kufa, and they proposed to me that I reduce part of the price for them and they would pay me in cash. I asked Zayd ibn Thabit about that, and he said: “I do not order you to eat this nor to give it to another to eat.”"
+   ],
+   "notes": [],
+   "source_sha256": "8398bba9bc1846b46afac604367b2700ea71de31c3b91be35be41b5184b60d7a"
+  },
+  "31.82": {
+   "text": [
+    "He related to me from Malik, from Uthman ibn Hafs ibn Khalda, from Ibn Shihab, from Salim ibn Abdullah, from Abdullah ibn Umar, that he was asked about a man who is owed a debt by another man for a term, and the one who has the claim reduces it for him and the other pays him early. Abdullah ibn Umar disliked that and forbade it."
+   ],
+   "notes": [],
+   "source_sha256": "0004b31c285187e5db2d142a4553b4f254a2a51e5fbcc1afa7c61bd62a909e7e"
+  },
+  "31.83": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, that he said: Usury in the Time of Ignorance was that a man would have a claim on another man for a term, and when the term fell due he would say: “Will you pay, or will you increase?” If he paid, he took it; otherwise he increased his claim for him and put back the term for him. Malik said: The disapproved thing about which there is no disagreement among us is that a man is owed a debt by another man for a term, and the one who claims it reduces it for him and the one from whom it is claimed pays it early. That, among us, is in the position of one who defers his debt for his debtor after it has fallen due, and the debtor increases his claim for him. He said: This is usury itself, there is no doubt about it. Malik said, concerning a man who is owed one hundred dinars by another man for a term, and when it falls due the one who owes the debt says to him: “Sell me goods whose price is one hundred dinars in cash for one hundred and fifty on deferred terms”: this is a sale that is not right, and the people of knowledge have not ceased to forbid it. Malik said: That is disapproved only because he gives him the very price of what he sold him, and defers the first hundred for him to the term he mentioned to him the last time, and gains fifty dinars over him for deferring it for him. This is disapproved and is not right. It also resembles the report of Zayd ibn Aslam about the dealing of the people of the Time of Ignorance: when their debts fell due, they would say to the one who owed the debt: “Either you pay or you increase.” If he paid, they took it; otherwise they increased their claims on them and extended the term for them."
+   ],
+   "notes": [],
+   "source_sha256": "a5d629b062c869f72d999fc162b6b2560370f4965628f7eccbb2ff40e7fd0670"
+  },
+  "31.84": {
+   "text": [
+    "Yahya related to us, from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Delay in payment by a rich man is injustice, and when one of you is referred for his debt to a solvent man, let him accept the referral.”"
+   ],
+   "notes": [],
+   "source_sha256": "89d88555a3e2b0cda51b8e970e276e451fc0571e2deb046f6b05c17c8295fb7f"
+  },
+  "31.85": {
+   "text": [
+    "Malik related to me, from Musa ibn Maysara, that he heard a man asking Sa'id ibn al-Musayyab. He said: “I am a man who sells on credit.” Sa'id said: “Sell only what you have brought into your own dwelling.” Malik said, concerning one who buys goods from a man on condition that he deliver those goods to him at a named term, either for a market in which he hopes they will sell well or for a need at that time which he stipulated to him, and then the seller fails him at that term, and the buyer wants to return those goods to the seller: that is not for the buyer, and the sale is binding on him. And if the seller brought those goods before the term fell due, the buyer would not be compelled to take them. Malik said, concerning one who buys food and measures it out, and then someone comes to him to buy it from him, and he tells the one who comes to him that he has measured it out for himself and received it in full, and the buyer wishes to believe him and take it by his measure: what is sold in this manner for cash, there is no harm in it; and what is sold in this manner on deferred terms is disapproved until the second buyer measures it out for himself. What is on deferred terms is disapproved only because it is a means to usury, and it is feared that this would be passed around in this way without measure or weight. So if it is on deferred terms it is disapproved, and there is no disagreement about it among us. Malik said: A debt owed by a man who is absent ought not to be bought, nor one owed by a man who is present except with an acknowledgement from the one who owes the debt, nor one owed by a dead man, even if what the dead man left is known. That is because buying that is uncertainty: it is not known whether it will be completed or not. He said: The explanation of what is disapproved in that is that when he buys a debt owed by an absent man or a dead man, it is not known what debt may attach to the dead man that was not known of; and if a debt attaches to the dead man, the price which the buyer gave is gone for nothing. Malik said: There is also another defect in that: he has bought something that is not guaranteed to him, and if it is not completed his price is gone for nothing. This is uncertainty that is not right. Malik said: The distinction between a man selling only what he has and a man paying in advance for something whose source the other does not have is only this: the man of ina carries his gold with which he wants to buy and says: “These are ten dinars; what do you want me to buy for you with them?” It is as though he sells ten dinars in cash for fifteen dinars on deferred terms. For this reason this is disapproved. It is nothing but a hidden design and a deception."
+   ],
+   "notes": [
+    "Ina is a dealing in which a sale is used as a cover for lending money at an increase.",
+    "The words “the other” in “whose source the other does not have” are supplied; the Arabic says only “whose source is not with him.”"
+   ],
+   "source_sha256": "563ba5492313d2b8a23312f8e9ded4f7e26bb671ebce48e79fe10a5fa6e3878c"
+  },
+  "31.86": {
+   "text": [
+    "Malik said, concerning a man who sells assorted cloth and excepts some garments by their marks: if he stipulated that he would choose from that mark, there is no harm in it; and if he did not stipulate, when he made the exception, that he would choose from it, I consider him a partner in the number of the cloth that was bought from him. That is because two garments may have the same mark while there is a difference between them in price. Malik said: The practice among us is that there is no harm in taking a partner, transfer at cost and rescission, in food and in other things, whether it has been taken into possession or not, if that is for cash and there is no profit in it, nor loss, nor deferment of the price. If profit or loss or deferment from either of the two enters into it, it becomes a sale: what makes a sale lawful makes it lawful, and what makes a sale unlawful makes it unlawful, and it is not taking a partner, nor transfer at cost, nor rescission. Malik said: One who buys goods, cloth or slaves, and concludes the purchase outright, and then a man asks him to take him as a partner and he does so, and the two of them pay the price to the owner of the goods together, and then something overtakes the goods that takes them out of their hands: the one who was taken as partner takes the price from the one who took him as partner, and the one who took him as partner claims the whole price from his seller who sold him the goods, unless the one who took the partner stipulated to the one taken as partner, in the presence of the sale and at the time of dealing with the first seller, and before that had lapsed: “Your recourse is against the one from whom I bought.” If that has lapsed and the first seller is gone, the condition of the other is void and the liability is on him. Malik said, concerning a man who says to a man: “Buy these goods between me and you, and pay the cash on my behalf, and I will sell them for you”: that is not right, when he has said: “Pay the cash on my behalf and I will sell them for you.” That is only a loan which he lends him on condition that he sell them for him. If those goods perished or were lost, the man who paid the price would take from his partner what he paid on his behalf. So this is one of the loans that bring a benefit. Malik said: If a man bought goods and they became his, and then a man said to him: “Make me a partner in half of these goods, and I will sell them all for you,” that would be lawful, there is no harm in it. The explanation of that is that this is a new sale: he sold him half of the goods on condition that he sell the other half for him."
+   ],
+   "notes": [
+    "The marks are the signs written on garments, usually showing their price or grade.",
+    "Transfer at cost (tawliya) is handing a purchase over to another for exactly what one paid; rescission (iqala) is cancelling a sale by returning goods and price.",
+    "“Something overtakes the goods that takes them out of their hands” means that a third party proves a better right to them."
+   ],
+   "source_sha256": "27440027d3c17c3beca8f2d403ab4bfddd17e0cc08aa74892faed0a8d51ed8f6"
+  },
+  "31.87": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Abu Bakr ibn Abd al-Rahman ibn al-Harith ibn Hisham, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Any man who sells goods, and the one who bought them from him becomes bankrupt, and the one who sold them has not received anything of their price, and he finds the very goods, he has the best right to them. If the one who bought them dies, the owner of the goods is on an equal footing with the creditors in them.”"
+   ],
+   "notes": [],
+   "source_sha256": "957dddc806309969aa97ffbbb251b3a77395f7a425c5beede18a22331aa9dd86"
+  },
+  "31.88": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Abu Bakr ibn Muhammad ibn Amr ibn Hazm, from Umar ibn Abd al-Aziz, from Abu Bakr ibn Abd al-Rahman ibn al-Harith ibn Hisham, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Any man who becomes bankrupt, and a man finds his very property, he has more right to it than anyone else.” Malik said, concerning a man who sold goods to a man and the buyer became bankrupt: the seller, if he finds any of his very goods, takes it. If the buyer has sold part of them and dispersed it, the owner of the goods has more right to them than the creditors; what the buyer has dispersed of them does not prevent him from taking what he finds itself. If he has received something of the price of what was bought and wishes to return it and take what he has found of his goods, and to be on an equal footing with the creditors in what he has not found, that is his right. Malik said: One who buys some commodity, yarn or goods or a plot of land, and then does some work on what was bought, building a house on the plot or weaving the yarn into a garment, and then the one who bought that becomes bankrupt, and the owner of the plot says: “I will take the plot and the building that is on it”: that is not for him. Rather the plot and what is on it of what the buyer improved are valued, then it is seen how much of that value is the price of the plot and how much is the price of the building, and then the two are partners in that: the owner of the plot has according to his share, and the creditors have according to the share of the building. Malik said: The explanation of that is that the value of all that is one thousand five hundred dirhams, the value of the plot being five hundred dirhams and the value of the building one thousand dirhams; so the owner of the plot has a third and the creditors have two thirds. Malik said: Likewise yarn and other things like it, when this enters into it and a debt attaches to the buyer which he has not the means to pay; this is how it is dealt with. Malik said: As for goods sold in which the buyer has not done anything new, except that those goods have come into demand and their price has risen, so that their owner desires them and the creditors want to keep them: the creditors are given the choice between giving the owner of the goods the price for which he sold them, without diminishing it for him at all, and handing his goods over to him. If the price of the goods has fallen, the one who sold them has the option: if he wishes to take his goods, with no further claim on anything of his debtor's property, that is his right; and if he wishes to be one of the creditors, sharing with them in proportion to his claim, and not to take his goods, that is his right. Malik said, concerning one who buys a slave girl or a riding animal and she gives birth while with him, and then the buyer becomes bankrupt: the slave girl or the animal and her offspring belong to the seller, unless the creditors desire that, and so give him his due in full and keep it."
+   ],
+   "notes": [],
+   "source_sha256": "e005aa62617a27312b4e539b7a2a91405cbfef12d7f42a363d9e1326a9659964"
+  },
+  "31.89": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, from Abu Rafi, the freedman of the Messenger of Allah, may Allah bless him and grant him peace, that he said: The Messenger of Allah, may Allah bless him and grant him peace, borrowed a young camel, and then camels of the zakat came to him. Abu Rafi said: The Messenger of Allah, may Allah bless him and grant him peace, ordered me to repay the man his young camel. I said: “I have found among the camels only a choice camel in its seventh year.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Give it to him, for the best of people are those who are best in repaying.”"
+   ],
+   "notes": [
+    "“In its seventh year” renders the Arabic raba'i, a camel that has shed the teeth next to its front teeth."
+   ],
+   "source_sha256": "41fb47ed1a33302ba1a4a9abdc9736831b10227f6dbf98ad1a4e7b7b36f8de6b"
+  },
+  "31.90": {
+   "text": [
+    "Malik related to me, from Humayd ibn Qays al-Makki, from Mujahid, that he said: Abdullah ibn Umar borrowed dirhams from a man and then repaid him with dirhams better than them. The man said: “Abu Abd al-Rahman, these are better than my dirhams which I lent you.” Abdullah ibn Umar said: “I know, but my soul is content with that.” Malik said: There is no harm in one who has lent something of gold or silver or food or animals receiving from the one to whom he lent it something better than what he lent him, if that is not by a condition between them or a custom. If that is by a condition or a promise or a custom, it is disapproved and there is no good in it. He said: That is because the Messenger of Allah, may Allah bless him and grant him peace, repaid a choice camel in its seventh year in place of a young camel he had borrowed, and because Abdullah ibn Umar borrowed dirhams and repaid better than them. If that comes from the borrower's own contentment, and was not by a condition nor a promise nor a custom, it is lawful and there is no harm in it."
+   ],
+   "notes": [],
+   "source_sha256": "2b778439abf324885363c8fc8af2a7aa64c1888acaea58781807739d67f44606"
+  },
+  "31.91": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Umar ibn al-Khattab spoke concerning a man who lent a man food on condition that he give it to him in another town. Umar ibn al-Khattab disliked that and said: “Then where is the carriage?” meaning its transport."
+   ],
+   "notes": [],
+   "source_sha256": "8105526fb38d7fecfe44abe7e513fd2c8c0a51291afad83e75b19266624e5e8f"
+  },
+  "31.92": {
+   "text": [
+    "He related to me from Malik that it had reached him that a man came to Abdullah ibn Umar and said: “Abu Abd al-Rahman, I lent a man a loan and stipulated to him something better than what I lent him.” Abdullah ibn Umar said: “That is usury.” He said: “Then what do you order me to do, Abu Abd al-Rahman?” Abdullah said: “Loans are of three kinds: a loan which you lend seeking by it the face of Allah, and you have the face of Allah; a loan which you lend seeking by it the face of your companion, and you have the face of your companion; and a loan which you lend in order to take what is foul by means of what is good, and that is usury.” He said: “Then what do you order me to do, Abu Abd al-Rahman?” He said: “I think you should tear up the document. If he gives you the like of what you lent him, you accept it. If he gives you less than what you lent him and you take it, you are rewarded. And if he gives you better than what you lent him, his soul being content with it, that is thanks which he renders you, and you have the reward for the time you allowed him.”"
+   ],
+   "notes": [],
+   "source_sha256": "924d09a2447b6a1a341b87a409e109a345da2ab4b682bcbf55fb21f56dc758cb"
+  },
+  "31.93": {
+   "text": [
+    "Malik related to me, from Nafi, that he heard Abdullah ibn Umar say: “Whoever lends a loan, let him stipulate nothing but its repayment.”"
+   ],
+   "notes": [],
+   "source_sha256": "ad30989d882cee4d92f7b985d280756ddc2dd9eb59a51cd348fb709773ec944d"
+  },
+  "31.94": {
+   "text": [
+    "Malik related to me that it had reached him that Abdullah ibn Mas'ud used to say: “Whoever lends a loan, let him not stipulate anything better than it; even if it is a handful of fodder, it is usury.” Malik said: The agreed practice among us is that whoever borrows any animal of a known description and known features, there is no harm in that, and he must return its like, except for slave girls, for in that there is fear of a means to making lawful what is not lawful, so it is not right. The explanation of what is disapproved in that is that a man borrows a slave girl and has intercourse with her as long as he sees fit, and then returns her herself to her owner. That is not right and is not lawful, and the people of knowledge have not ceased to forbid it, and they do not grant licence in it to anyone."
+   ],
+   "notes": [],
+   "source_sha256": "6d1a947c029067b36a80ef3234a7defd229aeca9942819d78f33e781fc49e087"
+  },
+  "31.95": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Let none of you sell over the sale of another.”"
+   ],
+   "notes": [],
+   "source_sha256": "002e4aa0d9ebcc2324f7462958e37cd605570c3d6fff559f53280c641171758a"
+  },
+  "31.96": {
+   "text": [
+    "Malik related to me, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Do not go out to meet the riders in order to trade, and let none of you sell over the sale of another, and do not practise najsh against one another, and let no townsman sell for a man of the desert, and do not leave camels and sheep unmilked so that their udders fill. Whoever buys them after that has the better of two choices after he has milked them: if he is pleased with them he keeps them, and if he is displeased with them he returns them together with a sa' of dates.” Malik said: The explanation of the saying of the Messenger of Allah, may Allah bless him and grant him peace, as we see it, and Allah knows best, “Let none of you sell over the sale of another,” is that he only forbade a man to bargain over the bargaining of his brother when the seller has inclined to the one bargaining and has begun to stipulate the weight of the gold and to declare himself free of defects, and things like this by which it is known that the seller has wanted to make the sale with the one bargaining. This is what he forbade, and Allah knows best. Malik said: There is no harm in bargaining for goods that are put up for sale, with more than one person bargaining for them. He said: If people left off bargaining at the first one to bargain for them, the goods would be taken for something like a worthless price, and what is disliked would come upon the sellers in their goods. The practice among us has not ceased to be this."
+   ],
+   "notes": [
+    "Najsh is explained by Malik in the next report.",
+    "A sa' is a measure of volume for grain and dates.",
+    "“Leave unmilked so that their udders fill” renders a single Arabic verb for keeping milk back in an animal's udder before sale so that it seems a better milker."
+   ],
+   "source_sha256": "3ded78cdc679aca1a0f1adf51e042a7137df426a963b58ced4a7e6aa520c163c"
+  },
+  "31.97": {
+   "text": [
+    "Malik said, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, forbade najsh. Malik said: Najsh is that you offer a man more for his goods than their price, when you have no mind to buy them, so that another follows your lead."
+   ],
+   "notes": [],
+   "source_sha256": "221b95b957f3e7734b3dd95f33d40cca26d9286a644196c1ec4b250c7091de8d"
+  },
+  "31.98": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Dinar, from Abdullah ibn Umar, that a man mentioned to the Messenger of Allah, may Allah bless him and grant him peace, that he was deceived in sales. The Messenger of Allah, may Allah bless him and grant him peace, said: “When you make a sale, say: ‘No deception.’” He said: So the man, when he made a sale, used to say: “No deception.”"
+   ],
+   "notes": [],
+   "source_sha256": "41392ed24f48a06da13f1d36ad7af3b42942f7a7bf7fefcb9890c1f73a7e9ed9"
+  },
+  "31.99": {
+   "text": [
+    "Malik related to me, from Yahya ibn Sa'id, that he heard Sa'id ibn al-Musayyab say: “When you come to a land where they give full measure and full weight, make your stay there long; and when you come to a land where they give short measure and short weight, make your stay there brief.”"
+   ],
+   "notes": [],
+   "source_sha256": "8ca050918d5291bd47d6b7e6a0ac36e1185fdf55bf65d821c3667ab5d058ddd6"
+  },
+  "31.100": {
+   "text": [
+    "Malik related to me, from Yahya ibn Sa'id, that he heard Muhammad ibn al-Munkadir say: “Allah loves a servant who is easy when he sells, easy when he buys, easy when he repays, easy when he asks for repayment.” Malik said, concerning a man who buys camels or sheep, or cloth or slaves or any kind of goods, in bulk without counting: buying in bulk does not apply to anything that is counted by number. Malik said, concerning a man who gives a man goods to sell for him, their owner having set a value on them, and says: “If you sell them for this price which I have ordered you, you have a dinar,” or something which he names to him and on which the two agree, “and if you do not sell them, you have nothing”: there is no harm in that, if he names a price for which he is to sell them and names a known fee, which he takes if he sells, and if he does not sell he has nothing. Malik said: The like of that is when a man says to a man: “If you get hold of my runaway slave, or bring my stray camel, you have such-and-such.” This belongs to the category of the reward for a task and not to the category of hire; if it were of the category of hire, it would not be right. Malik said: As for a man who is given goods and is told: “Sell them, and you have such-and-such for every dinar,” for something he names, that is not right, because whenever a dinar falls from the price of the goods, there falls something from his due which was named for him. This is uncertainty: he does not know how much has been assigned to him."
+   ],
+   "notes": [
+    "The saying of Muhammad ibn al-Munkadir can also be read as a prayer: “May Allah love a servant who is easy…”"
+   ],
+   "source_sha256": "d18db2a84c89ba41c984b50fc32ff9f6bb57848de96e566b08b606c317a00291"
+  },
+  "31.101": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, that he asked him about a man who hires a riding animal and then hires it out for more than he hired it for. He said: “There is no harm in that.”"
+   ],
+   "notes": [],
+   "source_sha256": "eea77646c390fb37d5c1e61348f907ef4f983ab4f4ebe4b5c5201d35774ec40b"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

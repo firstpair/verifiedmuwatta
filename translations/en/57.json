@@ -1,0 +1,27 @@
+{
+ "book": 57,
+ "language": "en",
+ "title": "The Book of Hell",
+ "chapters": {
+  "1": "What has come down about the description of Hell"
+ },
+ "reports": {
+  "57.1": {
+   "text": [
+    "Malik related to me, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The fire of the children of Adam, which they kindle, is one part of seventy parts of the fire of Hell.” They said: “Messenger of Allah, it would indeed have been enough.” He said: “That fire has been made greater than it by sixty-nine parts.”"
+   ],
+   "notes": [],
+   "source_sha256": "aa204ec54c26554a96b11ee2f718eb6d8f097cb420a4e334f6aceef1ae7aa30e"
+  },
+  "57.2": {
+   "text": [
+    "Malik related to me, from his paternal uncle Abu Suhayl ibn Malik, from his father, from Abu Hurayra, that he said: “Do you think it is red like this fire of yours? It is blacker than tar.” And tar is pitch."
+   ],
+   "notes": [
+    "The closing words explain one Arabic word for tar by another, more common one."
+   ],
+   "source_sha256": "347dbb67711b455b16c38d7b44f5f5c00c0eac6d69fc33e6784a21208c434dbe"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

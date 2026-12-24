@@ -1,0 +1,32 @@
+{
+ "book": 55,
+ "language": "en",
+ "title": "The Book of the Pledge of Allegiance",
+ "chapters": {
+  "1": "What has come down about the pledge of allegiance"
+ },
+ "reports": {
+  "55.1": {
+   "text": [
+    "Malik related to me, from Abdullah ibn Dinar, that Abdullah ibn Umar said: When we pledged allegiance to the Messenger of Allah, may Allah bless him and grant him peace, to hear and obey, the Messenger of Allah, may Allah bless him and grant him peace, would say to us: “In what you are able.”"
+   ],
+   "notes": [],
+   "source_sha256": "1562fd56792d07103581266cdc06ce1782af277da512c5c3572ec737b04290c4"
+  },
+  "55.2": {
+   "text": [
+    "Malik related to me, from Muhammad ibn al-Munkadir, from Umayma bint Ruqayqa, that she said: I came to the Messenger of Allah, may Allah bless him and grant him peace, among some women who pledged allegiance to him on Islam. They said: “Messenger of Allah, we pledge allegiance to you that we will not associate anything with Allah, nor steal, nor commit fornication, nor kill our children, nor bring a slander that we invent between our hands and our feet, nor disobey you in what is right.” The Messenger of Allah, may Allah bless him and grant him peace, said: “In what you are able and can bear.” She said: They said: “Allah and His Messenger are more merciful to us than we are to ourselves. Come, let us pledge allegiance to you, Messenger of Allah.” The Messenger of Allah, may Allah bless him and grant him peace, said: “I do not shake hands with women. My word to a hundred women is as my word to one woman,” or “like my word to one woman.”"
+   ],
+   "notes": [],
+   "source_sha256": "904059e32807729d44128e4bf189114f6be07b6d39fcd4882efc8fe8c4c45c06"
+  },
+  "55.3": {
+   "text": [
+    "Malik related to me, from Abdullah ibn Dinar, that Abdullah ibn Umar wrote to Abd al-Malik ibn Marwan pledging allegiance to him. He wrote to him: “In the name of Allah, the Most Merciful, the Compassionate. To proceed: To the servant of Allah, Abd al-Malik, the Commander of the Believers. Peace be upon you. I praise to you Allah, other than whom there is no god, and I affirm to you hearing and obedience, according to the sunna of Allah and the sunna of His Messenger, in what I am able.”"
+   ],
+   "notes": [],
+   "source_sha256": "36ba58c2b1332ffc6338178f747f035e734c91e6d47d266dd42ee596d543709c"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

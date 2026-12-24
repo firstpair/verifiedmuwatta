@@ -1,0 +1,43 @@
+{
+ "book": 11,
+ "language": "en",
+ "title": "The Book of the Fear Prayer",
+ "chapters": {
+  "1": "The fear prayer"
+ },
+ "reports": {
+  "11.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Yazid ibn Ruman, from Salih ibn Khawwat, from one who prayed the fear prayer with the Messenger of Allah, may Allah bless him and grant him peace, on the day of Dhat al-Riqa, that one group formed a row with him and another group formed a row facing the enemy. He prayed one rak'a with those who were with him. Then he remained standing, and they completed the prayer by themselves. Then they left and formed a row facing the enemy, and the other group came, and he prayed with them the rak'a that remained of his prayer. Then he remained sitting, and they completed the prayer by themselves. Then he gave the closing greeting with them."
+   ],
+   "notes": [
+    "Dhat al-Riqa is the name of one of the military expeditions."
+   ],
+   "source_sha256": "769ab5c1f31868ed88e1b61d76bd1703d6367f872a7af769120e210058916693"
+  },
+  "11.2": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from al-Qasim ibn Muhammad, from Salih ibn Khawwat, that Sahl ibn Abi Hathma related to him that the fear prayer is that the imam stands, with a group of his companions with him and a group facing the enemy. The imam bows for one rak'a and prostrates with those who are with him, then stands. When he is standing upright he remains so, and they complete the remaining rak'a by themselves. Then they give the closing greeting and leave, while the imam is standing, and they take up position facing the enemy. Then the others, who have not prayed, come forward and say “Allah is greatest” behind the imam, and he bows the rak'a with them and prostrates. Then he gives the closing greeting, and they stand and bow the remaining rak'a by themselves. Then they give the closing greeting."
+   ],
+   "notes": [],
+   "source_sha256": "5647e1be5ba652b597bbb53a843346250e663fba35a454c2dd1a93e243e1dc1a"
+  },
+  "11.3": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar, when he was asked about the fear prayer, would say: “The imam goes forward with a group of the people, and the imam prays one rak'a with them, while a group of them, who have not prayed, are between him and the enemy. When those who are with him have prayed one rak'a, they draw back to the place of those who have not prayed, and they do not give the closing greeting. Those who have not prayed come forward and pray one rak'a with him. Then the imam leaves, having prayed two rak'as, and each of the two groups stands and they pray one rak'a each by themselves, after the imam has left. So each of the two groups will have prayed two rak'as. If the fear is more severe than that, they pray on foot, standing on their feet, or riding, facing the qibla or not facing it.” Malik said: Nafi said: “I do not think that Abdullah ibn Umar related it except from the Messenger of Allah, may Allah bless him and grant him peace.”"
+   ],
+   "notes": [
+    "The qibla is the direction of prayer, towards the Ka'ba."
+   ],
+   "source_sha256": "3c98805d210cbd4a6cc13f7890565efdb8303565018d998b1caf43b709c91852"
+  },
+  "11.4": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Sa'id ibn al-Musayyab, that he said: “The Messenger of Allah, may Allah bless him and grant him peace, did not pray the noon and afternoon prayers on the day of the Trench until the sun had set.” Malik said: “The report of al-Qasim ibn Muhammad from Salih ibn Khawwat is the one I like best of what I have heard about the fear prayer.”"
+   ],
+   "notes": [],
+   "source_sha256": "873d5425df89886164fb0e88e439aa61381b5b5aab237588ecc6b8b01224b247"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

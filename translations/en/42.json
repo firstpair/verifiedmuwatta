@@ -1,0 +1,134 @@
+{
+ "book": 42,
+ "language": "en",
+ "title": "The Book of Drinks",
+ "chapters": {
+  "1": "The hadd penalty for wine",
+  "2": "The vessels in which it is forbidden to steep a drink",
+  "3": "What it is disliked to steep together",
+  "4": "The prohibition of wine",
+  "5": "Gathered reports on the prohibition of wine"
+ },
+ "reports": {
+  "42.1": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from al-Sa'ib ibn Yazid, that he told him that Umar ibn al-Khattab came out to them and said: “I found the smell of drink on so-and-so, and he claimed that it was the drink called tila. I am going to ask about what he drank, and if it intoxicates, I will flog him.” Then Umar flogged him the hadd penalty in full."
+   ],
+   "notes": [
+    "A hadd penalty is a fixed penalty laid down for a specific offence.",
+    "Tila is kept from the Arabic: grape juice boiled down until it thickens."
+   ],
+   "source_sha256": "9535576e6993765fe5af654a8559757145449b86c0146e5dfcf20df5a1e25531"
+  },
+  "42.2": {
+   "text": [
+    "He related to me from Malik, from Thawr ibn Zayd al-Dili, that Umar ibn al-Khattab asked for advice about wine that a man drinks, and Ali ibn Abi Talib said to him: “We think you should flog him eighty lashes. For when he drinks he becomes drunk, and when he becomes drunk he raves, and when he raves he slanders”, or words to that effect. So Umar flogged eighty lashes for wine."
+   ],
+   "notes": [],
+   "source_sha256": "6edd57e9ade61a86f76d761e992d60798388cb5104c0fa34d116f346bba6cec8"
+  },
+  "42.3": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, that he was asked about the hadd penalty of a slave for wine. He said: “It has reached me that half the hadd penalty of a free man for wine is due on him, and that Umar ibn al-Khattab, Uthman ibn Affan and Abdullah ibn Umar flogged their slaves half the hadd penalty of a free man for wine.”"
+   ],
+   "notes": [],
+   "source_sha256": "1e14227f2bd011ae1d10c9ed38502f22e6a20bf27f6e4361cd3afabeb2508554"
+  },
+  "42.4": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he heard Sa'id ibn al-Musayyab say: “There is nothing but that Allah loves for it to be pardoned, so long as it is not a hadd penalty.” Yahya said: Malik said: “The sunna among us is that everyone who drinks an intoxicating drink, whether he becomes drunk or does not become drunk, the hadd penalty has become due on him.”"
+   ],
+   "notes": [],
+   "source_sha256": "c7014e1e9a0cabf0bfc7a1c8fe400ffc27f6545ef456316668f83a364b706022"
+  },
+  "42.5": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, addressed the people on one of his expeditions. Abdullah ibn Umar said: I went towards him, but he finished before I reached him. So I asked: “What did he say?” I was told: “He forbade steeping a drink in the gourd and in the vessel coated with pitch.”"
+   ],
+   "notes": [
+    "“Steeping a drink” renders the Arabic verb for making nabidh, a drink of dates, raisins or the like left to soak in water."
+   ],
+   "source_sha256": "e00a75fcc7765d9e05369eea15f42dfdf12fc15c2c8d454c681dd41e37069166"
+  },
+  "42.6": {
+   "text": [
+    "He related to me from Malik, from al-Ala ibn Abd al-Rahman ibn Ya'qub, from his father, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, forbade steeping a drink in the gourd and in the vessel coated with pitch."
+   ],
+   "notes": [],
+   "source_sha256": "523d842f14251ac8becb3a09a4fe9278cdfecdf5518583ace106070303acb6c1"
+  },
+  "42.7": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that the Messenger of Allah, may Allah bless him and grant him peace, forbade steeping unripe dates and fresh ripe dates together, and dried dates and raisins together."
+   ],
+   "notes": [],
+   "source_sha256": "b106e6c40004fab9a1a1307196b59fb4363729988a1600f9b88a6283f7e1b033"
+  },
+  "42.8": {
+   "text": [
+    "He related to me from Malik, from one whom he held trustworthy, from Bukayr ibn Abdullah ibn al-Ashajj, from Abd al-Rahman ibn al-Hubab al-Ansari, from Abu Qatada al-Ansari, that the Messenger of Allah, may Allah bless him and grant him peace, forbade drinking dried dates and raisins together, and dates that are turning colour and fresh ripe dates together. Malik said: “That is the practice which the people of knowledge in our land have not ceased to follow: that this is disliked, because the Messenger of Allah, may Allah bless him and grant him peace, forbade it.”"
+   ],
+   "notes": [],
+   "source_sha256": "86bdb1d1844a9ffafd03b89947b7417ac93d7e2434f4f465ac6378a5f9f02268"
+  },
+  "42.9": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Abu Salama ibn Abd al-Rahman, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she said: The Messenger, may Allah bless him and grant him peace, was asked about bit. He said: “Every drink that intoxicates is forbidden.”"
+   ],
+   "notes": [
+    "Bit is kept from the Arabic: a drink made from honey.",
+    "The Arabic here has “the Messenger” without the word “Allah”, apparently a slip in the text."
+   ],
+   "source_sha256": "fad22fe70fa8e9ca024cb0d93f0a9140d0d65528edba30cef31881e4fab812da"
+  },
+  "42.10": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that the Messenger of Allah, may Allah bless him and grant him peace, was asked about ghubayra. He said: “There is no good in it”, and he forbade it. Malik said: I asked Zayd ibn Aslam: “What is ghubayra?” He said: “It is uskurka.”"
+   ],
+   "notes": [
+    "Ghubayra and uskurka are kept from the Arabic; they are names of an intoxicating drink, said to be made from grain."
+   ],
+   "source_sha256": "406f6165de80281c78d1e4717eca9c6406adb033d9ae41c0391b9bfaad6c212a"
+  },
+  "42.11": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever drinks wine in this world and then does not repent of it will be denied it in the hereafter.”"
+   ],
+   "notes": [],
+   "source_sha256": "994881a9589ef4dc482b3f02419c631b4e9348446f09e9123a17da109b1b54a9"
+  },
+  "42.12": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ibn Wa'la al-Misri, that he asked Abdullah ibn Abbas about what is pressed from grapes. Ibn Abbas said: A man gave the Messenger of Allah, may Allah bless him and grant him peace, a large skin of wine as a gift. The Messenger of Allah, may Allah bless him and grant him peace, said to him: “Do you not know that Allah has forbidden it?” He said: “No.” Then a man at his side spoke to him in secret, and he, may Allah bless him and grant him peace, said to him: “What did you say to him in secret?” He said: “I told him to sell it.” The Messenger of Allah, may Allah bless him and grant him peace, said to him: “The One who forbade drinking it has forbidden selling it.” So the man opened the two skins until what was in them was gone."
+   ],
+   "notes": [
+    "The Arabic first speaks of one large skin and then of “the two skins”; both are translated as they stand."
+   ],
+   "source_sha256": "15fc7c29fe780abde6f0681cd6b9859fdeb39de2ab9a73b396a9358dc6e44b19"
+  },
+  "42.13": {
+   "text": [
+    "He related to me from Malik, from Ishaq ibn Abdullah ibn Abi Talha, from Anas ibn Malik, that he said: I was pouring for Abu Ubayda ibn al-Jarrah, Abu Talha al-Ansari and Ubayy ibn Ka'b a drink made of crushed unripe dates and dried dates. He said: Then someone came to them and said: “Wine has been forbidden.” Abu Talha said: “Anas, get up and go to these jars and break them.” He said: So I got up and went to a stone mortar of ours and struck them with the bottom of it until they broke."
+   ],
+   "notes": [],
+   "source_sha256": "0372dd6d585756203562e7b11e05484778fbca05437b53de37fdc931cb9bba85"
+  },
+  "42.14": {
+   "text": [
+    "He related to me from Malik, from Dawud ibn al-Husayn, from Waqid ibn Amr ibn Sa'd ibn Mu'adh, that he told him, from Mahmud ibn Labid al-Ansari, that when Umar ibn al-Khattab came to Syria, the people of Syria complained to him of the pestilence of the land and its heaviness, and they said: “Nothing sets us right except this drink.” Umar said: “Drink this honey.” They said: “Honey does not set us right.” Then a man of the people of the land said: “Would you have us make for you, out of this drink, something that does not intoxicate?” He said: “Yes.” So they cooked it until two thirds of it had gone and one third remained, and they brought it to Umar. Umar put his finger into it, then raised his hand, and it followed it, stretching out. He said: “This is tila. This is like the tila of camels.” And Umar ordered them to drink it. Ubada ibn al-Samit said to him: “You have made it lawful, by Allah.” Umar said: “No, by Allah. O Allah, I do not make lawful for them anything that You have forbidden them, and I do not forbid them anything that You have made lawful for them.”"
+   ],
+   "notes": [
+    "Tila is kept from the Arabic: here the thick boiled-down juice; “the tila of camels” is the tar smeared on camels, which has the same name."
+   ],
+   "source_sha256": "95a4ec8046e383357014a20b2be7664c34d5b9c75a56de9400f5f427e3f8c10d"
+  },
+  "42.15": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that some men of the people of Iraq said to him: “Abu Abd al-Rahman, we buy the fruit of the palm and the grape, and we press it into wine and sell it.” Abdullah ibn Umar said: “I call Allah to witness against you, and His angels, and whoever hears among the jinn and mankind, that I do not tell you to sell it, nor to buy it, nor to press it, nor to drink it, nor to give it to drink, for it is filth, of the work of Satan.”"
+   ],
+   "notes": [],
+   "source_sha256": "9e4b81d2504329a92642587ce36586dde8bd4644ebe308113ec17feebdd357ec"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

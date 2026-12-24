@@ -1,0 +1,627 @@
+{
+ "book": 36,
+ "language": "en",
+ "title": "The Book of Judgments",
+ "chapters": {
+  "1": "Encouragement to judge by the truth",
+  "2": "What has come down about testimonies",
+  "3": "Judgment on the testimony of one who has undergone a hadd penalty",
+  "4": "Judgment by an oath together with a witness",
+  "5": "Judgment on one who dies and is owed a debt, and owes a debt, having one witness for it",
+  "6": "Judgment on claims",
+  "7": "Judgment on the testimony of children",
+  "8": "What has come down about swearing falsely on the pulpit of the Prophet, may Allah bless him and grant him peace",
+  "9": "Miscellaneous reports about the oath on the pulpit",
+  "10": "What is not permitted of the forfeiture of a pledge",
+  "11": "Judgment on the pledging of fruit and animals",
+  "12": "Judgment on pledges of animals",
+  "13": "Judgment on a pledge that is between two men",
+  "14": "Judgment on pledges in general",
+  "15": "Judgment on hiring a riding animal and going beyond the terms with it",
+  "16": "Judgment on a woman taken by force",
+  "17": "Judgment on destroying animals, food and other things",
+  "18": "Judgment on one who turns back from Islam",
+  "19": "Judgment on one who finds a man with his wife",
+  "20": "Judgment on the foundling",
+  "21": "Judgment on attaching the child to his father",
+  "22": "Judgment on the inheritance of a child claimed as kin",
+  "23": "Judgment on slave women who have borne their masters' children",
+  "24": "Judgment on bringing dead land to life",
+  "25": "Judgment on waters",
+  "26": "Judgment on things of common benefit between neighbours",
+  "27": "Judgment on the division of properties",
+  "28": "Judgment on animals that habitually stray into crops and on the animal taken from pasture",
+  "29": "Judgment on one who injures an animal",
+  "30": "Judgment on what is handed over to craftsmen",
+  "31": "Judgment on suretyship and the transfer of a debt",
+  "32": "Judgment on one who buys a garment that has a defect",
+  "33": "Gifts to children that are not allowed",
+  "34": "Grants that are not allowed",
+  "35": "Judgment on the gift",
+  "36": "A father's taking back of alms",
+  "37": "Judgment on the life-grant",
+  "38": "Judgment on found property",
+  "39": "Judgment on a slave's using up found property",
+  "40": "Judgment on stray animals",
+  "41": "Alms given by the living on behalf of the dead"
+ },
+ "reports": {
+  "36.1": {
+   "text": [
+    "Yahya related to us, from Malik, from Hisham ibn Urwa, from his father, from Zaynab bint Abi Salama, from Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, said: “I am only a human being, and you bring your disputes to me. Perhaps one of you is more eloquent in his argument than another, and so I judge for him according to what I hear from him. So whoever I judge for with anything of his brother's right, let him not take any of it, for I am only cutting off for him a piece of the Fire.”"
+   ],
+   "notes": [],
+   "source_sha256": "00296d457b8c20d7f64df7f82fff885c8c8242458c2f8114d836e857af184ed4"
+  },
+  "36.2": {
+   "text": [
+    "Malik related to me, from Yahya ibn Sa'id, from Sa'id ibn al-Musayyab, that a Muslim and a Jew brought a dispute before Umar ibn al-Khattab. Umar saw that the right belonged to the Jew, and he judged for him. The Jew said to him: “By Allah, you have judged by the truth.” Umar ibn al-Khattab struck him with his whip and then said: “How do you know?” The Jew said to him: “We find that there is no judge who judges by the truth but that there is an angel on his right and an angel on his left, who keep him straight and help him to the truth as long as he is with the truth. When he leaves the truth, they go up and leave him.”"
+   ],
+   "notes": [],
+   "source_sha256": "b2db9b5031cbd6f72acdd28d393af14a788b5160187d8336ba12ca4865011be7"
+  },
+  "36.3": {
+   "text": [
+    "Yahya related to us, from Malik, from Abdullah ibn Abi Bakr ibn Muhammad ibn Amr ibn Hazm, from his father, from Abdullah ibn Amr ibn Uthman, from Abu Amra al-Ansari, from Zayd ibn Khalid al-Juhani, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Shall I not tell you of the best of witnesses? The one who brings his testimony before he is asked for it, or who tells his testimony before he is asked for it.”"
+   ],
+   "notes": [],
+   "source_sha256": "8e2da4f7fe17616778b8b35b86f66227b8f56d150f0cca34f3a6ab5a9964dae8"
+  },
+  "36.4": {
+   "text": [
+    "Malik related to me, from Rabi'a ibn Abi Abd al-Rahman, that he said: A man of the people of Iraq came to Umar ibn al-Khattab and said: “I have come to you about a matter that has neither head nor tail.” Umar said: “What is it?” He said: “False testimonies have appeared in our land.” Umar said: “Has that really happened?” He said: “Yes.” Umar said: “By Allah, no man shall be held captive in Islam except on the word of upright witnesses.”",
+    "Malik related to me that Umar ibn al-Khattab said: “The testimony of an adversary is not permitted, nor that of one who is suspect.”"
+   ],
+   "notes": [
+    "The words “on the word of” and “witnesses” are supplied; the Arabic says “except by the upright.”"
+   ],
+   "source_sha256": "d5b462c63a3c01e5d12ba2e10661b632381e16c909d56977c45b9213c4728a73"
+  },
+  "36.c3.u1": {
+   "text": [
+    "Yahya said, from Malik, that it had reached him from Sulayman ibn Yasar and others that they were asked about a man who had been flogged for a hadd penalty, whether his testimony is permitted, and they said: “Yes, if repentance has appeared from him.”",
+    "Malik related to me that he heard Ibn Shihab being asked about that, and he said the like of what Sulayman ibn Yasar said.",
+    "Malik said: “That is the practice among us, and that is because of the word of Allah, blessed and exalted: ‘And those who accuse chaste women and then do not bring four witnesses, flog them with eighty lashes and never accept any testimony from them; and those are the transgressors, except those who repent after that and make amends, for Allah is forgiving, merciful.’ [al-Nur: 5]”",
+    "Malik said: “So the matter about which there is no disagreement among us is that one who is flogged for a hadd penalty and then repents and makes amends, his testimony is permitted. That is the dearest to me of what I have heard about that.”"
+   ],
+   "notes": [
+    "A hadd penalty is a punishment whose measure is fixed by revelation."
+   ],
+   "source_sha256": "930e3cb5fde2c13435b275b49d00ded831392ee260e7b2074f76faa5b92e8e5d"
+  },
+  "36.5": {
+   "text": [
+    "Yahya said: Malik said, from Ja'far ibn Muhammad, from his father, that the Messenger of Allah, may Allah bless him and grant him peace, gave judgment by an oath together with a witness."
+   ],
+   "notes": [],
+   "source_sha256": "31e7ac2147198ac34653795cb7f9d47cb43931fedfe67746bacab1fd9811d937"
+  },
+  "36.6": {
+   "text": [
+    "And from Malik, from Abu al-Zinad, that Umar ibn Abd al-Aziz wrote to Abd al-Hamid ibn Abd al-Rahman ibn Zayd ibn al-Khattab, who was governor of Kufa: “Give judgment by an oath together with a witness.”"
+   ],
+   "notes": [],
+   "source_sha256": "3d2dbf25e8e128bf57fee5ecfdd277b4ddfe12766fee1ba7d6ad8f8b7437ac5c"
+  },
+  "36.7": {
+   "text": [
+    "Malik related to me that it had reached him that Abu Salama ibn Abd al-Rahman and Sulayman ibn Yasar were asked: “Is judgment given by an oath together with a witness?” They said: “Yes.” Malik said: “The sunna has been established of giving judgment by an oath together with a single witness. The holder of the right swears together with his witness and becomes entitled to his right. If he draws back and refuses to swear, the one claimed against is made to swear. If he swears, that right falls from him, and if he refuses to swear, the right is established against him for its holder.” Malik said: “That applies only in matters of property in particular. It does not take place in any of the hadd penalties, nor in marriage, nor in divorce, nor in the freeing of slaves, nor in theft, nor in slander. If someone says, ‘The freeing of slaves is a matter of property,’ he is mistaken. It is not as he said. If it were as he said, the slave would swear together with his witness when he brought a witness that his master had freed him. And the slave, when he brings a witness to some property that he claims, swears together with his witness and becomes entitled to his right just as the free man swears.” Malik said: “So the sunna among us is that when the slave brings a witness to his being freed, his master is made to swear that he did not free him, and that falls from him.” Malik said: “Likewise the sunna among us in divorce also: when the woman brings a witness that her husband divorced her, her husband is made to swear that he did not divorce her, and when he swears, the divorce does not fall on him.” Malik said: “So the sunna of divorce and of the freeing of slaves with a single witness is one. The oath is only on the husband of the woman and on the master of the slave. The freeing of slaves is one of the matters of fixed limits; the testimony of women is not permitted in it, because when the slave is freed his inviolability is established, and the hadd penalties apply for him and apply against him. If he commits fornication when he has been married, he is stoned. If the slave is killed, his killer is killed for him. And inheritance is established for him between him and those who inherit with him. If someone argues and says, ‘If a man freed his slave, and a man came claiming from the master of the slave a debt that he owed him, and a man and two women testified for him to that right of his, that establishes the right against the master of the slave, so that his freeing is undone by it, if the master of the slave has no property other than the slave,’ meaning by that to permit the testimony of women in the freeing of slaves, it is not as he said. The like of that is only the man who frees his slave, and then the claimant of a right against his master comes with one witness and swears together with his witness, and then becomes entitled to his right, and by that the freeing of the slave is undone. Or a man comes who has had dealings and involvement with the master of the slave, and asserts that the master of the slave owes him property, and the master of the slave is told, ‘Swear that you do not owe what he has claimed.’ If he draws back and refuses to swear, the holder of the right swears and his right is established against the master of the slave. That then undoes the freeing of the slave, when the property is established against his master.” He said: “Likewise also the man who marries a slave woman, and she is his wife, and then the master of the slave woman comes to the man who married her and says, ‘You and So-and-so bought from me my slave girl So-and-so for such-and-such a number of dinars,’ and the husband of the slave woman denies that, and the master of the slave woman brings a man and two women and they testify to what he said. His sale is established and his right is confirmed, and the slave woman becomes forbidden to her husband, and that is a separation between the two of them; yet the testimony of women is not permitted in divorce.” Malik said: “Part of that also is the man who slanders a free man, so that the hadd penalty falls on him, and then a man and two women come and testify that the one who was slandered is an owned slave. That removes the hadd penalty from the slanderer after it had fallen on him; yet the testimony of women is not permitted in slander.” Malik said: “Similar to that also, among the things in which the judgment and what has been established of the sunna differ, is that two women testify to the first cry of a newborn child, and by that his inheritance becomes due, so that he inherits, and his property goes to whoever inherits from him if the child dies, and there is with the two women who testified neither a man nor an oath. That may be in great properties of gold and silver and houses and orchards and slaves and other properties besides. Yet if two women testified to a single dirham, or less than that or more, their testimony would decide nothing and would not be permitted, unless there were with them a witness or an oath.” Malik said: “Among the people there are those who say that there is no oath together with a single witness, and who argue by the word of Allah, blessed and exalted, and His word is the truth: ‘And call to witness two witnesses from among your men; and if there are not two men, then a man and two women, from those you are content with as witnesses.’ [al-Baqara: 282] He says: If he does not bring a man and two women, he has nothing, and he does not swear together with his witness.” Malik said: “Part of the argument against one who says that is that he be told: What do you think, if a man claimed property against a man: does not the one claimed against swear that he does not owe that right, and if he swears, that falls from him, and if he draws back from the oath, the holder of the right swears that his right is true, and his right is established against his opponent? This is something about which there is no disagreement with anyone among the people, nor in any land. So from what did he take this? Or in what place in the Book of Allah did he find it? If he acknowledges this, let him acknowledge the oath together with the witness, even though that is not in the Book of Allah, mighty and majestic. What has been established of the sunna is enough for that. But a person may like to know the right reasoning and where the proof lies, and in this there is a clarification of what was obscure in that, if Allah, exalted is He, wills.”"
+   ],
+   "notes": [
+    "“One of the matters of fixed limits” renders the Arabic “a hadd among the hudud”, the same word as for the hadd penalties, used here in a wider sense.",
+    "“When he has been married” renders the Arabic term muhsan, a free person who has consummated a valid marriage.",
+    "“If the slave is killed, his killer is killed for him” follows the passive reading of the unvowelled verbs; the words “his killer” are supplied."
+   ],
+   "source_sha256": "2e4803a923cb78a059bea7eca10f9bc4c298f4d13c8fcf55604e7199993990fa"
+  },
+  "36.c5.u1": {
+   "text": [
+    "Yahya said: Malik said, about a man who dies and is owed a debt for which there is one witness, and he owes a debt to people for which they have one witness, and his heirs refuse to swear to their rights together with their witness. He said: “The creditors swear and take their rights. If anything is left over, the heirs have nothing of it, because the oaths were offered to them before and they left them, unless they say, ‘We did not know that there would be anything left over for our man,’ and it is known that they left the oaths only on account of that. Then I hold that they swear and take what remains after his debt.”"
+   ],
+   "notes": [
+    "“Our man” renders an Arabic word that literally means “our companion”, that is, the dead man."
+   ],
+   "source_sha256": "13b62b6713cc3f68ddf0dfee141797809b8090b59a529e8d41f901f54dec1836"
+  },
+  "36.8": {
+   "text": [
+    "Yahya said: Malik said, from Jamil ibn Abd al-Rahman the caller to prayer, that he used to be present with Umar ibn Abd al-Aziz when he was judging between people. When a man came to him claiming a right against a man, he would look into it: if there were dealings or involvement between the two of them, he made the one who was claimed against swear, and if there was nothing of that, he did not make him swear. Malik said: “That is the practice among us: whoever brings a claim against a man, it is looked into, and if there are dealings or involvement between the two of them, the one claimed against is made to swear. If he swears, that right falls from him. If he refuses to swear and turns the oath back on the claimant, and the seeker of the right swears, he takes his right.”"
+   ],
+   "notes": [],
+   "source_sha256": "beb8df7d7ad8682fb7eaf2a50c0a4365199f578c885aa19ae37ddffd14577525"
+  },
+  "36.9": {
+   "text": [
+    "Yahya said: Malik said, from Hisham ibn Urwa, that Abdullah ibn al-Zubayr used to give judgment by the testimony of children about the wounds between them. Malik said: “The agreed practice among us is that the testimony of children is permitted about the wounds between them, and is not permitted against others. Their testimony is permitted only about the wounds between them alone; it is not permitted in anything other than that. That is if it is before they separate, or are led astray, or are taught. If they have separated, they have no testimony, unless they called upright people to witness their testimony before they separated.”"
+   ],
+   "notes": [],
+   "source_sha256": "e6499d76660360ab9cb21768b55aebd8a80e7f47cd417241213593229d8d6825"
+  },
+  "36.10": {
+   "text": [
+    "Yahya said: Malik related to us, from Hashim ibn Hashim ibn Utba ibn Abi Waqqas, from Abdullah ibn Nistas, from Jabir ibn Abdullah al-Ansari, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever swears on my pulpit sinfully shall take his seat in the Fire.”"
+   ],
+   "notes": [],
+   "source_sha256": "8b3c4636f9290f9e108c5510ffbc721ce79752b101942d29c183ea975651397d"
+  },
+  "36.11": {
+   "text": [
+    "Malik related to me, from al-Ala ibn Abd al-Rahman, from Ma'bad ibn Ka'b al-Salami, from his brother Abdullah ibn Ka'b ibn Malik al-Ansari, from Abu Umama, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever cuts off the right of a Muslim man by his oath, Allah forbids him the Garden and makes the Fire due for him.” They said: “Even if it is a small thing, Messenger of Allah?” He said: “Even if it is a twig of arak, even if it is a twig of arak, even if it is a twig of arak.” He said it three times."
+   ],
+   "notes": [
+    "Arak is a desert shrub whose twigs are used for cleaning the teeth."
+   ],
+   "source_sha256": "584ea51ace0ea65ac330230505515038f154ac7576618573207b5eae5cb070f8"
+  },
+  "36.12": {
+   "text": [
+    "Yahya said: Malik said, from Dawud ibn al-Husayn, that he heard Abu Ghatafan ibn Tarif al-Murri say: Zayd ibn Thabit al-Ansari and Ibn Muti' brought a dispute over a house that was between them before Marwan ibn al-Hakam, who was amir over Medina. Marwan ruled that Zayd ibn Thabit must take the oath on the pulpit. Zayd ibn Thabit said: “I will swear to him where I am.” He said: Marwan said: “No, by Allah, only at the place where rights are decided.” He said: Zayd ibn Thabit began to swear that his right was true, and refused to swear on the pulpit. He said: And Marwan ibn al-Hakam began to wonder at that. Malik said: “I do not hold that anyone is made to swear on the pulpit for less than a quarter of a dinar, and that is three dirhams.”"
+   ],
+   "notes": [],
+   "source_sha256": "4e67671202889d66bcd094271d52e616392fac10e3df7424941539274710d447"
+  },
+  "36.13": {
+   "text": [
+    "Yahya said: Malik related to us, from Ibn Shihab, from Sa'id ibn al-Musayyab, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The pledge is not forfeited.” Malik said: “The explanation of that, as we see it, and Allah knows best, is that a man pledges a pledge with a man for something, and the pledge is worth more than what it was pledged for, and the pledger says to the pledgee, ‘If I bring you your right by a term,’ which he names to him, ‘well and good; otherwise the pledge is yours for what it was pledged for.’” He said: “This is not sound and not lawful, and this is what was forbidden. If its owner brings what it was pledged for after the term, it is his, and I hold this condition to be void.”"
+   ],
+   "notes": [
+    "The words “well and good” are supplied; the Arabic leaves the first alternative unstated."
+   ],
+   "source_sha256": "b57eb057ad7f1f5fd503018f21c5e19b95a84166c8ed05293c2afc2e5d9be529"
+  },
+  "36.c11.u1": {
+   "text": [
+    "Yahya said: I heard Malik say, about one who pledged an orchard of his until a named term, and the fruit of that orchard comes before that term: “The fruit is not pledged together with the trees, unless the pledgee stipulated that in his pledge. And when a man takes a slave girl in pledge and she is pregnant, or she becomes pregnant after he took her in pledge, her child is with her.” Malik said: “The difference between the fruit and the child of the slave girl is that the Messenger of Allah, may Allah bless him and grant him peace, said: ‘Whoever sells palms that have been pollinated, their fruit belongs to the seller, unless the buyer stipulates it.’” He said: “And the matter about which there is no disagreement among us is that whoever sells a slave girl, or any animal, with an unborn young in her womb, that unborn young belongs to the buyer, whether the buyer stipulated it or did not stipulate it. So palms are not like animals, and fruit is not like the unborn young in its mother's womb.” Malik said: “Part of what also makes that clear is that it is part of the people's practice that a man pledges the fruit of palms and does not pledge the palms, while no one among the people pledges an unborn young in its mother's womb, whether of slaves or of beasts.”"
+   ],
+   "notes": [
+    "“Trees” renders an Arabic word that literally means root or stock."
+   ],
+   "source_sha256": "3fc1a66cd6c7fade60229d162bc1cb2b36f39c01cc39403596b1a11c793a556a"
+  },
+  "36.c12.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The matter about which there is no disagreement among us about the pledge is that whatever is a thing whose loss is known, such as land or a house or an animal, and it perishes in the hand of the pledgee and its loss is known, it is the pledger's loss, and that does not diminish the right of the pledgee at all. And whatever pledge perishes in the hand of the pledgee and its loss is known only by his word, it is the pledgee's loss, and he is liable for its value. He is told, ‘Describe it.’ When he has described it, he is made to swear to his description and to his naming of what he is owed on it. Then the people of insight into that value it. If there is in it a surplus over what the pledgee named, the pledger takes it. If it is less than what he named, the pledger is made to swear about what the pledgee named, and the surplus that the pledgee named above the value of the pledge falls from him. If the pledger refuses to swear, the pledgee is given what is left over after the value of the pledge. If the pledgee says, ‘I have no knowledge of the value of the pledge,’ the pledger swears to the description of the pledge, and that is his, if he brings something that is not objectionable.” Malik said: “That is when the pledgee took possession of the pledge and did not place it in the hands of another.”"
+   ],
+   "notes": [],
+   "source_sha256": "f42d1feada8493b148d914984c8f4f79417b16b31895114b06caa41a814c957c"
+  },
+  "36.c13.u1": {
+   "text": [
+    "Yahya said: I heard Malik say, also about two men who have a pledge between them, and one of them moves to sell his pledge, while the other had granted the debtor a year's delay for his right. He said: “If the pledge can be divided without the right of the one who granted him the delay being diminished, half of the pledge that was between them is sold for him and he is paid his right in full. If it is feared that his right will be diminished, the whole pledge is sold, and the one who moved to sell his pledge is given his right out of that. If the one who granted him the delay for his right is content to hand half of the price to the pledger, well and good; otherwise the pledgee swears that he granted him the delay only so that my pledge would be kept for me as it was, and then he is given his right at once.” He said: And I heard Malik say, about a slave whom his master pledges, when the slave has property: “The property of the slave is not pledged, unless the pledgee stipulates it.”"
+   ],
+   "notes": [
+    "The words “the debtor” and “well and good” are supplied.",
+    "In the oath the Arabic passes from the third person to the first (“my pledge”, “for me”), and the translation keeps the shift."
+   ],
+   "source_sha256": "77b20118fefbcf4a86e04b546776ccd4bd0eead8b439c9731a80852ea564eae0"
+  },
+  "36.c14.u1": {
+   "text": [
+    "Yahya said: I heard Malik say, about one who took goods in pledge and the goods perished with the pledgee, and the one who owes the right acknowledged the stated amount of the right, and the two of them agreed on the stated amount but disputed about the pledge, and the pledger said, “Its value was twenty",
+    "dinars,” and the pledgee said, “Its value was ten dinars,” and the right that the man had on it was twenty dinars: Malik said: “The one in whose hand the pledge was is told, ‘Describe it.’ When he has described it, he is made to swear to it. Then the people who know such things value that description. If the value is more than what it was pledged for, the pledgee is told, ‘Return to the pledger the remainder of his right.’ If the value is less than what it was pledged for, the pledgee takes the remainder of his right from the pledger. If the value is equal to his right, the pledge goes for what it stood for.” Yahya said: And I heard Malik say: “The practice among us about two men who differ about a pledge that one of them pledges to the other, and the pledger says, ‘I pledged it to you for ten dinars,’ and the pledgee says, ‘I took it in pledge from you for twenty dinars,’ and the pledge is there to be seen in the hand of the pledgee.” He said: “The pledgee swears, up to the full value of the pledge. If that is so, with no excess in it and no shortfall from what he swore he was owed on it, the pledgee takes it for his right. He has the better claim to begin with the oath, because he took possession of the pledge and holds it, unless the owner of the pledge wishes to give him his right that he swore to and take his pledge.” He said: “If the pledge is worth less than the twenty that he named, the pledgee is made to swear to the twenty that he named, and then the pledger is told, ‘Either you give him what he swore to and take your pledge, or you swear to what you said you pledged it for, and what the pledgee added above the value of the pledge falls from you.’ If the pledger swears, that falls from him, and if he does not swear, he is bound to pay what the pledgee swore to.” Malik said: “If the pledge has perished and they deny each other as to the right, and the one who has the right says, ‘I had twenty dinars on it,’ and the one who owes the right says, ‘You had only ten dinars on it,’ and the one who has the right says, ‘The value of the pledge was ten dinars,’ and the one who owes the right says, ‘Its value was twenty dinars,’ the one who has the right is told, ‘Describe it.’ When he has described it, he is made to swear to his description, and then the people who know such things value that description. If the value of the pledge is more than what the pledgee claimed on it, he is made to swear to what he claimed, and then the pledger is given what is left over of the value of the pledge. If its value is less than what the pledgee claims on it, he is made to swear to what he asserted he was owed on it, and then it is set off for him against what the pledge amounted to. Then the one who owes the right is made to swear about the surplus that remained for the one claiming against him after the amount of the price of the pledge. That is because the one in whose hand the pledge was has become a claimant against the pledger. If he swears, there falls from him the remainder of what the pledgee swore to, of what he claimed above the value of the pledge, and if he draws back, he is bound by what remains of the right of the pledgee after the value of the pledge.”"
+   ],
+   "notes": [
+    "The source divides this report into two paragraphs in the middle of the pledger's words, between “twenty” and “dinars”; the translation keeps the division.",
+    "“For the one claiming against him” can also be read from the unvowelled Arabic as “for the one claimed against”; the first reading fits the sentence that follows."
+   ],
+   "source_sha256": "171f2471b91a5b72274bd9f5b664a25c49c3fa1dc31e23a13bca66c1cfd59522"
+  },
+  "36.c15.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The practice among us concerning a man who hires a riding animal to a named place and then goes beyond that place and travels further on is that the owner of the animal is given a choice. If he wishes to take the hire of his animal as far as the place to which it was wrongfully taken, he is given that, and he takes back his animal, and he has the first hire as well. And if the owner of the animal wishes, he has the value of his animal as from the place at which the hirer went beyond the terms, and he has the first hire. That is if he hired the animal for the outward journey. If he hired it for going and returning, and then went beyond the terms when he reached the town to which he had hired it, the owner of the animal has only half of the first hire, because half of the hire is for the outward journey and half of it for the return; the transgressor went beyond the terms with the animal when no more than half of the first hire had fallen due from him. And had the animal perished when he reached with it the town to which he had hired it, the hirer would have borne no liability, and the one who let it out would have had only half of the hire.” He said: “That is how the matter stands for those who transgress and act against the terms on which they took the animal.” He said: “It is likewise with one who takes money as qirad from its owner, and the owner of the money says to him: ‘Do not buy animals with it, nor such-and-such goods,’ goods which he names and forbids to him, being unwilling that his money should be put into them; then the one who took the money buys what he was forbidden, intending by that to become liable for the money and to carry off his partner's profit. When he does that, the owner of the money has the choice: if he wishes to come in with him in the goods on the terms of profit they stipulated between them, he does so; and if he wishes, he has his capital, for which the one who took the money and transgressed is liable.” He said: “It is likewise with a man to whom another man entrusts a sum of money to trade with for him, and the owner of the money orders him to buy for him a commodity which he names, and he acts against that and buys with his money something other than what he ordered him, and goes beyond it. The owner of the money has the choice against him: if he wishes to take what was bought with his money, he takes it; and if he wishes the one entrusted with it to be liable for his capital, that is his right.”"
+   ],
+   "notes": [
+    "Qirad is a partnership in which one man gives money to another to trade with and they share the profit.",
+    "“As from the place at which the hirer went beyond the terms” is literal; the sense is the value the animal had at that place."
+   ],
+   "source_sha256": "6f72ea20119c373fd350e7322aa63bffcb6fa049b4615fd478dbb35eae32ba7f"
+  },
+  "36.14": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, that Abd al-Malik ibn Marwan gave judgment, concerning a woman who had been taken by force, that her bride-gift was owed by the one who did that to her. Yahya said: I heard Malik say: “The practice among us concerning a man who violates a woman by force, whether she is a virgin or has been married before, is that if she is a free woman he owes the bride-gift of a woman like her, and if she is a slave woman he owes whatever has been taken off her price. The punishment in that falls on the one who used force, and there is no punishment on the woman who was forced in any of that. If the one who used force is a slave, that falls on his master, unless he wishes to hand him over.”"
+   ],
+   "notes": [],
+   "source_sha256": "f8fe833a759429ed055dfe58a3d145885ccddb488acfdbedf2466552748f6d13"
+  },
+  "36.c17.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The practice among us concerning one who destroys an animal without its owner's permission is that he owes its value on the day he destroyed it. He is not to be held to give an animal like it, nor may he give its owner an animal for what he destroyed; rather he owes its value on the day he destroyed it. The value is the fairest thing between the two of them in animals and goods.” He said: And I heard Malik say, concerning one who destroys some food without its owner's permission, that he only “returns to its owner the like of his food, in the same measure and of the same kind. Food is in the position of gold and silver: for gold only gold is returned, and for silver silver. Animals are not in the position of gold in that. The sunna and the practice that is acted upon have distinguished between them.” Yahya said: And I heard Malik say: “When a man is given money in deposit and buys with it for himself and makes a profit on it, that profit is his, because he is liable for the money until he hands it over to its owner.”"
+   ],
+   "notes": [
+    "“Destroys” renders a word that covers consuming, using up or causing the loss of a thing."
+   ],
+   "source_sha256": "1347c787d33cc3e759bd31d1fddefb7cb117a24cd1e493c45f821bd0d307a9ae"
+  },
+  "36.15": {
+   "text": [
+    "Yahya related to us, from Malik, from Zayd ibn Aslam, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever changes his religion, strike his neck.” The meaning of the saying of the Prophet, may Allah bless him and grant him peace, as we see it, and Allah knows best, “Whoever changes his religion, strike his neck,” is that it concerns whoever leaves Islam for something else, such as the zindiqs and their like. Those, when they are found out, are killed and are not asked to repent, because their repentance cannot be known, and they used to conceal unbelief and profess Islam openly. So I do not hold that these should be asked to repent, and their word is not accepted from them. As for one who leaves Islam for something else and makes that open, he is asked to repent; if he repents, well and good, and otherwise he is killed. That is, if a group of people were in that state, I would hold that they should be called to Islam and asked to repent; if they repent, that is accepted from them, and if they do not repent, they are killed. And by that was not meant, as we see it, and Allah knows best, one who leaves Judaism for Christianity, nor one who leaves Christianity for Judaism, nor one who changes his religion among the people of all the religions, except Islam. So whoever leaves Islam for something else and makes that open, he is the one who was meant by it, and Allah knows best."
+   ],
+   "notes": [
+    "Zindiqs are people who profess Islam outwardly while holding another belief in secret.",
+    "The words “well and good” are supplied; the Arabic says only “if he repents, and otherwise he is killed”."
+   ],
+   "source_sha256": "86f9e5786d81179cd9f2510cb6d3b06050866f471e00c9139ec38ff6321658f9"
+  },
+  "36.16": {
+   "text": [
+    "Malik related to me, from Abd al-Rahman ibn Muhammad ibn Abdullah ibn Abd al-Qari, from his father, that he said: A man came to Umar ibn al-Khattab from Abu Musa al-Ash'ari. He asked him about the people, and he told him. Then Umar said to him: “Has there been any news from far away among you?” He said: “Yes. A man became an unbeliever after his Islam.” He said: “And what did you do with him?” He said: “We brought him forward and struck his neck.” Umar said: “Why did you not confine him for three days, and feed him a loaf every day, and ask him to repent, so that he might repent and return to the command of Allah?” Then Umar said: “O Allah, I was not present, I did not order it, and I was not pleased when it reached me.”"
+   ],
+   "notes": [
+    "“News from far away” renders an idiom for a strange or unusual piece of news."
+   ],
+   "source_sha256": "d119caa8fef6f23965f63096ba7d581ad6795d777e7619d8cc2af384594f41ea"
+  },
+  "36.17": {
+   "text": [
+    "Yahya related to us, from Malik, from Suhayl ibn Abi Salih al-Samman, from his father, from Abu Hurayra, that Sa'd ibn Ubada said to the Messenger of Allah, may Allah bless him and grant him peace: “Tell me, if I find a man with my wife, am I to leave him alone until I bring four witnesses?” The Messenger of Allah, may Allah bless him and grant him peace, said: “Yes.”"
+   ],
+   "notes": [],
+   "source_sha256": "9055009b70c29486dd036d0a0df8c15a26723ec59bd6d0e0976bccb96eb86d34"
+  },
+  "36.18": {
+   "text": [
+    "Malik related to me, from Yahya ibn Sa'id, from Sa'id ibn al-Musayyab, that a man of the people of Syria, called Ibn Khaybari, found a man with his wife and killed him, or killed them both together. The judgment in the case was unclear to Mu'awiya ibn Abi Sufyan, so he wrote to Abu Musa al-Ash'ari to ask Ali ibn Abi Talib about that for him. Abu Musa asked Ali ibn Abi Talib about that, and Ali said to him: “This thing has not happened in my land. I insist that you tell me.” Abu Musa said to him: “Mu'awiya ibn Abi Sufyan wrote to me to ask you about that.” Ali said: “I am Abu Hasan. If he does not bring four witnesses, let him be handed over by his rope.”"
+   ],
+   "notes": [
+    "“Handed over by his rope” is an idiom: let him be given up entirely, that is, to the kin of the slain man for retaliation.",
+    "The name Ibn Khaybari is read from unvowelled text and may be vowelled differently."
+   ],
+   "source_sha256": "1a8661d2ebe8fee1e02c915681c2191125bd484268825ebc86d92bd964b6a463"
+  },
+  "36.19": {
+   "text": [
+    "Yahya said: Malik said, from Ibn Shihab, from Sunayn Abu Jamila, a man of the Banu Sulaym, that he found a foundling in the time of Umar ibn al-Khattab. He said: I brought him to Umar ibn al-Khattab, and he said: “What made you take up this soul?” He said: “I found it abandoned, so I took it.” The headman of his group said to him: “Commander of the Believers, he is a righteous man.” Umar said to him: “Is that so?” He said: “Yes.” Umar ibn al-Khattab said: “Go. He is free, and his wala' is yours, and his maintenance is upon us.” Yahya said: I heard Malik say: “The practice among us concerning the foundling is that he is free and that his wala' belongs to the Muslims; they inherit from him and they pay blood-money on his behalf.”"
+   ],
+   "notes": [
+    "Wala' is the tie of patronage, which carries the right to inherit from a person who has no nearer heirs.",
+    "“The headman of his group” renders one word, the man who answers to the authorities for a tribe or group."
+   ],
+   "source_sha256": "0e2e80385775ba986113ed96928c9657ab3b21c582540f7d956b75bb9f48e41a"
+  },
+  "36.20": {
+   "text": [
+    "Yahya said, from Malik, from Ibn Shihab, from Urwa ibn al-Zubayr, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she said: Utba ibn Abi Waqqas had charged his brother Sa'd ibn Abi Waqqas: “The son of Zam'a's slave girl is mine, so take him into your keeping.” She said: When it was the year of the Conquest, Sa'd took him and said: “He is my brother's son; he had charged me concerning him.” Abd ibn Zam'a rose up against him and said: “He is my brother, and the son of my father's slave girl; he was born on his bed.” They brought each other before the Messenger of Allah, may Allah bless him and grant him peace. Sa'd said: “Messenger of Allah, he is my brother's son; he had charged me concerning him.” And Abd ibn Zam'a said: “He is my brother, and the son of my father's slave girl; he was born on his bed.” The Messenger of Allah, may Allah bless him and grant him peace, said: “He is yours, Abd ibn Zam'a.” Then the Messenger of Allah, may Allah bless him and grant him peace, said: “The child belongs to the bed, and for the fornicator there is the stone.” Then he said to Sawda bint Zam'a: “Veil yourself from him,” because of the likeness to Utba ibn Abi Waqqas that he saw in him. She said: And he did not see her until he met Allah, mighty and majestic is He."
+   ],
+   "notes": [],
+   "source_sha256": "05fe075a3e3d174df50c70fc2b525aa5567320cf66da5619e92e4bf5f872aaf6"
+  },
+  "36.21": {
+   "text": [
+    "Malik related to me, from Yazid ibn Abdullah ibn al-Hadi, from Muhammad ibn Ibrahim ibn al-Harith al-Taymi, from Sulayman ibn Yasar, from Abdullah ibn Abi Umayya, that a woman's husband died, and she kept the waiting period of four months and ten days, and then married when she became free to do so. She stayed with her husband four and a half months and then gave birth to a fully formed child. Her husband came to Umar ibn al-Khattab and mentioned that to him. Umar summoned some old women from among the women of the time of ignorance and asked them about that. One of the women said: “I will tell you about this woman. Her husband died when she had conceived by him, and then blood was shed over it, and her child dried up in her womb. When the husband who married her lay with her and the water reached the child, the child moved in her womb and grew.” Umar ibn al-Khattab believed her and separated the two of them. Umar said: “Truly, nothing but good has reached me about the two of you.” And he attached the child to the first husband."
+   ],
+   "notes": [
+    "The word “days” after “four months and ten” and the word “husband” at the end are supplied.",
+    "“Blood was shed over it” means that she bled while carrying the child."
+   ],
+   "source_sha256": "dff3d9a8e094e448a9b636b9ea84822e2f4cd6979a420008fd6571b69c61d6db"
+  },
+  "36.22": {
+   "text": [
+    "Malik related to me, from Yahya ibn Sa'id, from Sulayman ibn Yasar, that Umar ibn al-Khattab used to attach the children of the time of ignorance to those who claimed them in Islam. Two men came, each of them claiming a woman's child. Umar ibn al-Khattab summoned a reader of likenesses, who looked at them, and the reader of likenesses said: “They both had a share in him.” Umar ibn al-Khattab struck him with the whip. Then he summoned the woman and said: “Tell me your story.” She said: “This one,” meaning one of the two men, “used to come to me,” she being among the camels of her people, “and he would not leave her until he thought, and she thought, that a pregnancy had taken hold in her. Then he went away from her, and blood was shed over it. Then this one,” she meant the other, “took his place with her, and I do not know from which of them he is.” He said: The reader of likenesses exclaimed “Allah is greatest.” Umar said to the boy: “Take as your kin whichever of them you wish.”"
+   ],
+   "notes": [
+    "“Reader of likenesses” renders one word, a man skilled in judging kinship from bodily resemblance.",
+    "The woman's account shifts between “me” and “her” in the Arabic, and the translation keeps the shift."
+   ],
+   "source_sha256": "f69ed52d7a6e735463175fe47a8fa3db3ddad8273044cdc10748d2e3145ef7e1"
+  },
+  "36.23": {
+   "text": [
+    "Malik related to me that it had reached him that Umar ibn al-Khattab or Uthman ibn Affan, one of the two, gave judgment concerning a woman who deceived a man about herself and said that she was a free woman, so that he married her and she bore him children; he judged that he should ransom his children with their like. Yahya said: I heard Malik say: “The value is fairer in this, if Allah wills.”"
+   ],
+   "notes": [],
+   "source_sha256": "e66e082f9067371a0c4ee696b7845bcafabe31d29f6ab4e06ce259418c783714"
+  },
+  "36.c22.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The agreed practice among us concerning a man who dies leaving sons, one of whom says: ‘My father acknowledged that so-and-so is his son,’ is that such a lineage is not established by the testimony of a single person, and the acknowledgement of the one who acknowledged is valid only against himself, in his own portion of his father's property. The one for whom he testified is given the amount that falls to him out of the property that is in his hand.” Malik said: “The explanation of that is that a man dies and leaves two sons of his, and leaves six hundred dinars, and each of them takes three hundred dinars. Then one of them testifies that his dead father acknowledged that so-and-so is his son. The one who testified then owes the one claimed as kin one hundred dinars, and that is half of the inheritance of the one claimed as kin, had he been attached. If the other acknowledged him, he would take the other hundred, and so receive his right in full, and his lineage would be established. It is also in the position of a woman who acknowledges a debt against her father or against her husband while the heirs deny it. She must pay to the one for whom she acknowledged the debt the amount of that debt that would fall on her if it were established against all the heirs. If she is a wife who inherited an eighth, she pays the creditor an eighth of his debt, and if she is a daughter who inherited a half, she pays the creditor half of his debt. On this reckoning whichever of the women has acknowledged it to him pays him.” Malik said: “If a man testifies to the like of what the woman testified to, that so-and-so is owed a debt by his father, the creditor is made to swear along with the testimony of his witness, and the creditor is given his whole right. This is not in the position of the woman, because the testimony of a man is valid, and the creditor must swear, along with the testimony of his witness, and he takes his whole right. If he does not swear, he takes from the inheritance of the one who acknowledged it to him the amount of that debt that falls on him, because he acknowledged his right and the heirs denied it, and his acknowledgement is valid against him.”"
+   ],
+   "notes": [],
+   "source_sha256": "4d35894242cf9448caa2a49e297c61046b3a9a3eb039f87d334c821359146b37"
+  },
+  "36.24": {
+   "text": [
+    "Yahya said: Malik said, from Ibn Shihab, from Salim ibn Abdullah ibn Umar, from his father, that Umar ibn al-Khattab said: “What is the matter with men who lie with their slave girls and then withdraw from them? No slave girl comes to me whose master admits that he has been with her without my attaching her child to him. So withdraw after this, or leave it.”"
+   ],
+   "notes": [
+    "“Withdraw” means withdrawing before emission."
+   ],
+   "source_sha256": "dd8a4d2147734fb9f795b99f821297a570ceb6df982c92f869dccbb7894e2d28"
+  },
+  "36.25": {
+   "text": [
+    "Malik related to me, from Nafi, from Safiyya bint Abi Ubayd, that she told him that Umar ibn al-Khattab said: “What is the matter with men who lie with their slave girls and then let them go out? No slave girl comes to me whose master admits that he has been with her without my having attached her child to him. So let them go about after this, or keep them in.” Yahya said: I heard Malik say: “The practice among us concerning an umm walad, when she commits an injury, is that her master is liable for it up to the amount of her value. He may not hand her over, and he does not have to bear more of her injury than her value.”"
+   ],
+   "notes": [
+    "An umm walad is a slave woman who has borne her master a child.",
+    "“Up to the amount of her value” renders words that are literally “what is between it and her value”."
+   ],
+   "source_sha256": "f1471f53d5284432536c03fc318c52db7e800c6ca6e2421cbb056606c6c4ce30"
+  },
+  "36.26": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, from his father, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever brings dead land to life, it is his, and a wrongful root has no right.” Malik said: “The wrongful root is everything that is dug, or taken, or planted without right.”"
+   ],
+   "notes": [],
+   "source_sha256": "38ea167a375e3eca64ec7c786cec6aa28b4ab9522468414411b8e57672fadd22"
+  },
+  "36.27": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, from Salim ibn Abdullah, from his father, that Umar ibn al-Khattab said: “Whoever brings dead land to life, it is his.” Malik said: “And that is the practice among us.”"
+   ],
+   "notes": [],
+   "source_sha256": "d4c28b3dfc7dab8cd1f251b5e627ad238c68252712cd5a0f37855c41a619dca8"
+  },
+  "36.28": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Abi Bakr ibn Muhammad ibn Amr ibn Hazm, that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, said, concerning the flood water of Mahzur and Mudhaynib: “It is held back up to the ankles, and then the higher one lets it go to the lower one.”"
+   ],
+   "notes": [],
+   "source_sha256": "9a8469a49290af36ef14a340af18492343d541151d135e0718431e78d60a3596"
+  },
+  "36.29": {
+   "text": [
+    "Malik related to me, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Surplus water is not to be withheld so that pasture is withheld by it.”"
+   ],
+   "notes": [],
+   "source_sha256": "4baed36c28dc4a4d09232e5fbc781d57564dc3e8615f39c74465e5332b1f1cc8"
+  },
+  "36.30": {
+   "text": [
+    "Malik related to me, from Abu al-Rijal Muhammad ibn Abd al-Rahman, from his mother Amra bint Abd al-Rahman, that she told him that the Messenger of Allah, may Allah bless him and grant him peace, said: “The water standing in a well is not to be withheld.”"
+   ],
+   "notes": [],
+   "source_sha256": "8a202faa23e9f5e05c41a584291b492aaf9f345173496ada2abb01b965d0d96b"
+  },
+  "36.31": {
+   "text": [
+    "Yahya related to me, from Malik, from Amr ibn Yahya al-Mazini, from his father, that the Messenger of Allah, may Allah bless him and grant him peace, said: “There is to be no harm and no harming in return.”"
+   ],
+   "notes": [
+    "The two Arabic nouns are from one root; the second may also mean harming one another."
+   ],
+   "source_sha256": "a5a286efcd74c483f9f70d59ba79868471889dce8fcd8c49bee6af35053ac586"
+  },
+  "36.32": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “None of you is to prevent his neighbour from fixing a piece of timber in his wall.” Then Abu Hurayra would say: “Why do I see you turning away from it? By Allah, I will throw it between your shoulders.”"
+   ],
+   "notes": [],
+   "source_sha256": "48945a53c026dbdd753a826f21d7675dbe770804545c2c601d7a6b49b62bca5b"
+  },
+  "36.33": {
+   "text": [
+    "Malik related to me, from Amr ibn Yahya al-Mazini, from his father, that al-Dahhak ibn Khalifa led a water channel of his from al-Urayd and wanted to run it through the land of Muhammad ibn Maslama, and Muhammad refused. Al-Dahhak said to him: “Why do you prevent me, when it is a benefit to you? You will drink from it first and last, and it does you no harm.” Muhammad refused. Al-Dahhak spoke about it to Umar ibn al-Khattab, and Umar ibn al-Khattab summoned Muhammad ibn Maslama and ordered him to let it through. Muhammad said: “No.” Umar said: “Why do you prevent your brother from what benefits him, when it is useful to you as well? You will water with it first and last, and it does you no harm.” Muhammad said: “No, by Allah.” Umar said: “By Allah, he shall run it through, even if it is over your belly.” So Umar ordered him to run it through, and al-Dahhak did so."
+   ],
+   "notes": [],
+   "source_sha256": "51218723aaec4d1eee3d7472d49bad0516f68fcbb5d669ca16a6e90661820825"
+  },
+  "36.34": {
+   "text": [
+    "Malik related to me, from Amr ibn Yahya al-Mazini, from his father, that he said: In his grandfather's walled garden there was a water channel belonging to Abd al-Rahman ibn Awf. Abd al-Rahman ibn Awf wanted to move it to a side of the garden that was nearer to his land, and the owner of the garden prevented him. Abd al-Rahman ibn Awf spoke to Umar ibn al-Khattab about that, and he gave judgment for Abd al-Rahman ibn Awf that it be moved."
+   ],
+   "notes": [],
+   "source_sha256": "53bcb961558a59382befa9d11bfacc9508ca3fe305ba364836757a4286da1902"
+  },
+  "36.35": {
+   "text": [
+    "Yahya related to me, from Malik, from Thawr ibn Zayd al-Dili, that he said: It has reached me that the Messenger of Allah, may Allah bless him and grant him peace, said: “Any house or land that was divided in the time of ignorance stands on the division of the time of ignorance, and any house or land that Islam reached when it had not been divided stands on the division of Islam.”"
+   ],
+   "notes": [],
+   "source_sha256": "3430978ff25df5056a16e535516efba4692754029fbd94c5a486a4d1bc935e18"
+  },
+  "36.36": {
+   "text": [
+    "Yahya said: I heard Malik say, concerning one who dies and leaves properties in the upper district and the lower district: “Land watered by rain alone is not divided together with land watered by drawn water, unless its owners consent to that. Land watered by rain alone is divided together with land watered by a spring, when it resembles it. And when properties are in one tract of land and what lies between them is close, each of those properties is valued and then it is divided among them. Dwellings and houses are in this same position.”"
+   ],
+   "notes": [
+    "“The upper district and the lower district” render al-Aliya and al-Safila, the higher and lower parts of the land of Medina.",
+    "“Land watered by rain alone” renders one word, land whose plants drink without irrigation."
+   ],
+   "source_sha256": "f5e274db1fd8622faa812ddd5d19c4ecd15c6d210ac0aed013c447bc33083ac6"
+  },
+  "36.37": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Haram ibn Sa'd ibn Muhayyisa, that a she-camel belonging to al-Bara ibn Azib went into a man's walled garden and did damage in it. The Messenger of Allah, may Allah bless him and grant him peace, gave judgment that the owners of walled gardens must guard them by day, and that what livestock damage by night is the liability of their owners."
+   ],
+   "notes": [],
+   "source_sha256": "bc9c109c3f49fa60379b5b22dc7a5d53d511108376887e63688db7a84cbea559"
+  },
+  "36.38": {
+   "text": [
+    "Malik related to me, from Hisham ibn Urwa, from his father, from Yahya ibn Abd al-Rahman ibn Hatib, that some slaves of Hatib stole a she-camel belonging to a man of Muzayna and slaughtered it. That was brought before Umar ibn al-Khattab, and Umar ordered Kathir ibn al-Salt to cut off their hands. Then Umar said: “I think you are starving them.” Then Umar said: “By Allah, I will make you pay a fine that will be hard on you.” Then he said to the man of Muzayna: “What is the price of your she-camel?” The man of Muzayna said: “By Allah, I used to refuse four hundred dirhams for her.” Umar said: “Give him eight hundred dirhams.” Yahya said: I heard Malik say: “The practice among us does not follow this, as regards doubling the value. Rather, what people have gone by among us is that a man is made to pay only the value of the camel or the animal on the day he takes it.”"
+   ],
+   "notes": [
+    "The Arabic does not say to whom Umar addressed the words “I think you are starving them.”"
+   ],
+   "source_sha256": "e0d316fc99772f2553c4798fb7b1151281bd5aa27fb2be5e29fa015d479fba75"
+  },
+  "36.c29.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The practice among us concerning one who injures an animal is that the one who injured it owes the amount by which its price has been reduced.” Yahya said: And I heard Malik say, concerning a camel that attacks a man, so that he fears for his life from it and kills it or hamstrings it: “If he has clear proof that it made for him and attacked him, he owes no compensation. If no proof stands for him except his own word, he is liable for the camel.”"
+   ],
+   "notes": [],
+   "source_sha256": "bc6aedb83888ecde1b88827c91d1f084bf77b2f474794ab370d06fc6e86b413f"
+  },
+  "36.c30.u1": {
+   "text": [
+    "Yahya said: I heard Malik say, concerning one who hands a garment to a launderer to dye, and he dyes it, and the owner of the garment says: “I did not order you to use this dye,” and the launderer says: “No, you did order me to do that”: “The launderer is believed in that, and the tailor is like that, and the goldsmith is like that, and they swear to it, unless they come with something for the like of which they are not employed. Then their word is not allowed in that, and the owner of the garment is to swear. If he turns the oath back and refuses to swear, the dyer swears.” He said: And I heard Malik say, concerning a dyer to whom a garment is handed and who makes a mistake with it and hands it to another man, so that the one to whom he gave it wears it: “There is no compensation owed by the one who wore it, and the launderer pays compensation to the owner of the garment. That is when the one to whom the garment was handed wore it without knowing that it was not his. If he wore it knowing that it was not his garment, he is liable for it.”"
+   ],
+   "notes": [
+    "The Arabic uses “launderer” and “dyer” for the same craftsman.",
+    "“Something for the like of which they are not employed” is literal; the sense is a piece of work that such craftsmen are not ordinarily given."
+   ],
+   "source_sha256": "74de70d331e4518262bc2f3deb55bd529b978c40027c98e286c7435fe858164b"
+  },
+  "36.c31.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The practice among us concerning a man who refers a man to another man for a debt that he owes him is that if the one to whom he was referred becomes bankrupt, or dies and does not leave enough to pay, the one who was referred has nothing against the one who referred him, and he does not go back to his first debtor.” Malik said: “This is the matter about which there is no disagreement among us.” Malik said: “As for a man for whom another man stands surety for a debt that he is owed by a third man, and then the surety dies or becomes bankrupt, the one for whom he stood surety goes back to his first debtor.”"
+   ],
+   "notes": [],
+   "source_sha256": "4ac363399ffd0104ac7240cb3cb100cb166246968395532ad36dcd688d26d2e1"
+  },
+  "36.c32.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “When a man buys a garment that has a defect in it, a burn or something else, which the seller knew of, and that is testified against him or he admits it, and the one who bought it has made some change in it, such as cutting it up, which lowers the price of the garment, and then the buyer learns of the defect, it goes back to the seller, and the one who bought it owes no compensation for having cut it up.” He said: “If a man buys a garment that has a defect in it, a burn or a flaw, and the one who sold it claims that he did not know of that, and the one who bought it has cut the garment up or dyed it, the buyer has the choice. If he wishes that the amount by which the burn or the flaw lowers the price of the garment be taken off for him, and to keep the garment, he does so. And if he wishes to pay for what the cutting or the dyeing has taken off the price of the garment, and to return it, he does so. He has the choice in that. If the buyer has dyed the garment with a dye that adds to its price, the buyer has the choice. If he wishes, the amount by which the defect lowers the price of the garment is taken off for him. And if he wishes to be a partner with the one who sold him the garment, he does so. It is seen how much the garment is worth with the burn or the flaw in it. If its price is ten dirhams, and the price of what the dye has added to it is five dirhams, they are partners in the garment, each of them according to his share. On this reckoning is treated what the dye has added to the price of the garment.”"
+   ],
+   "notes": [],
+   "source_sha256": "7ddb19f3ec2682c14f14a019029a305cb486d8eaf2efc8db40dcb0b03bb9b2cf"
+  },
+  "36.39": {
+   "text": [
+    "Yahya related to us, from Malik, from Ibn Shihab, from Humayd ibn Abd al-Rahman ibn Awf and from Muhammad ibn al-Nu'man ibn Bashir, that they both related to him from al-Nu'man ibn Bashir, that he said: His father Bashir brought him to the Messenger of Allah, may Allah bless him and grant him peace, and said: “I have given this son of mine a slave boy that I had.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Have you given every child of yours the like of this?” He said: “No.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Then take it back.”"
+   ],
+   "notes": [],
+   "source_sha256": "cfcaf659be99b8aa3300cbca761d1508926b141114e89457583cc0441c3e63f8"
+  },
+  "36.40": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, from Urwa ibn al-Zubayr, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she said: Abu Bakr al-Siddiq had given her a cut crop of twenty wasqs from his property at al-Ghaba. When death came to him, he said: “By Allah, my daughter, there is no one among the people whose being rich after me is dearer to me than yours, and no one whose being poor after me is harder on me than yours. I had given you a cut crop of twenty wasqs. Had you cut it and taken possession of it, it would have been yours. But today it is the property of an heir, and they are your two brothers and your two sisters, so divide it according to the Book of Allah.” A'isha said: I said: “Father, by Allah, even if it were such-and-such an amount, I would give it up. There is only Asma, so who is the other one?” Abu Bakr said: “The one in the womb of the daughter of Kharija. I think it is a girl.”"
+   ],
+   "notes": [
+    "A wasq is a measure of volume for dates and grain, equal to sixty sa'.",
+    "“A cut crop of twenty wasqs” means palm trees yielding twenty wasqs of dates at harvest."
+   ],
+   "source_sha256": "c4b6ad931b552a8448c20dc678d57abe3d6730e7e46749d7464c5b4cca5e3c3d"
+  },
+  "36.41": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, from Urwa ibn al-Zubayr, from Abd al-Rahman ibn Abd al-Qari, that Umar ibn al-Khattab said: “What is the matter with men who give their sons gifts and then hold on to them? If the son of one of them dies, he says: ‘My property is in my hand; I have not given it to anyone.’ And if he himself is dying, he says: ‘It belongs to my son; I had given it to him.’ Whoever gives a gift, and the one to whom it was given does not take possession of it, so that if he died it would belong to his heirs, it is void.”"
+   ],
+   "notes": [
+    "In “so that if he died it would belong to his heirs” the Arabic does not make plain whether the giver or the receiver is meant."
+   ],
+   "source_sha256": "fe84f15106ead1cd3e86789092cee9822e702f36fc4b2464f0361df605ae9dff"
+  },
+  "36.c34.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The practice among us concerning one who gives someone a grant, not wanting a return for it, and has it witnessed, is that it is established for the one to whom it was given, unless the giver dies before the one to whom it was given takes possession of it.” He said: “If the giver wants to keep it after he has had it witnessed, he may not do that. When its owner presses him for it, he takes it.” Malik said: “Whoever gives a grant, and then the one who gave it draws back, and the one to whom it was given comes with a witness who testifies for him that he gave him that, whether it is goods, or gold, or silver, or animals, the one to whom it was given is made to swear along with the testimony of his witness. If the one to whom it was given refuses to swear, the giver swears. If he also refuses to swear, he hands over to the receiver what he claimed against him, when he has one witness. If he has no witness, there is nothing for him.” Malik said: “Whoever gives a grant, not wanting a return for it, and then the receiver dies, his heirs are in his position. If the giver dies before the receiver takes possession of his grant, there is nothing for him, because he was given a grant that he did not take possession of. If the giver wants to keep it, when he has had it witnessed at the time he gave it, he may not do that; when its owner presses for it, he takes it.”"
+   ],
+   "notes": [],
+   "source_sha256": "068c8b53692c2feefe80a2852b02c13de4bc14bfd70b4d540a3b55593a9b7b8e"
+  },
+  "36.42": {
+   "text": [
+    "Malik related to me, from Dawud ibn al-Husayn, from Abu Ghatafan ibn Tarif al-Murri, that Umar ibn al-Khattab said: “Whoever gives a gift to keep up ties of kinship, or by way of alms, does not go back on it. And whoever gives a gift when it is seen that he only wanted a return by it, he keeps his right to his gift and may go back on it if he is not satisfied with what he gets for it.” Yahya said: I heard Malik say: “The agreed practice among us is that when a gift given for a return changes in the hands of the one to whom it was given, by increase or by decrease, the one to whom it was given must give its owner its value on the day he took possession of it.”"
+   ],
+   "notes": [],
+   "source_sha256": "6a69f355e1a57ce5fd1124b893f602e4c6da75957fd4f44107e1af88bec03097"
+  },
+  "36.c36.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The practice among us, about which there is no disagreement, is that anyone who gives alms to his son, which the son takes possession of, or who is in his father's care and for whom he has his alms witnessed, may not take back any of that, because nothing given as alms is gone back on.” He said: And I heard Malik say: “The agreed practice among us concerning one who gives his child a gift, or gives him a grant that is not alms, is that he may take that back, as long as the child has not taken on a debt that people lend to him, and trust him with, because of that grant which his father gave him. His father may not take back any of that after the debts are upon him. Or a man gives to his son or his daughter, and a woman marries the man, and she marries him only for his wealth and for the property his father gave him, and the father wants to take that back. Or a man marries a woman whose father has given her a gift, and he marries her and raises her bride-gift only for her wealth and her property and what her father gave her, and then the father says: ‘I am taking that back.’ He may not take back any of that from his son or from his daughter, when it is as I have described to you.”"
+   ],
+   "notes": [
+    "“Take back” renders a special word for a parent's reclaiming of what he has given to his child."
+   ],
+   "source_sha256": "f93b7ce28bc701bb8024323faa12503e2fa4dfd04d7453000c351d9bc5684c34"
+  },
+  "36.43": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, from Abu Salama ibn Abd al-Rahman ibn Awf, from Jabir ibn Abdullah al-Ansari, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Any man who is given a life-grant for himself and for his descendants, it belongs to the one to whom it is given. It never returns to the one who gave it, because he gave a gift in which the rules of inheritance have taken effect.”"
+   ],
+   "notes": [
+    "A life-grant is the gift of the use of a property, usually a house, for the lifetime of the receiver."
+   ],
+   "source_sha256": "48293edd2909333f7c58613ef7a2b8adfe456b5314bddc10d1df36a06987b4d2"
+  },
+  "36.44": {
+   "text": [
+    "Malik related to me, from Yahya ibn Sa'id, from Abd al-Rahman ibn al-Qasim, that he heard Makhul al-Dimashqi asking al-Qasim ibn Muhammad about the life-grant and what people say about it. Al-Qasim ibn Muhammad said: “I have never found the people otherwise than keeping to their conditions in their properties and in what they gave.” Yahya said: I heard Malik say: “And that is the practice among us: the life-grant returns to the one who granted it if he did not say: ‘It is for you and for your descendants.’”"
+   ],
+   "notes": [],
+   "source_sha256": "c709851f8f8fda802d1c6d3c012aeedfc9bef7d94c2e4499fc63d9b1643089c7"
+  },
+  "36.45": {
+   "text": [
+    "Malik related to me, from Nafi, that Abdullah ibn Umar inherited her house from Hafsa bint Umar. He said: “Hafsa had let the daughter of Zayd ibn al-Khattab live in it for as long as she lived. When the daughter of Zayd died, Abdullah ibn Umar took possession of the dwelling and held that it was his.”"
+   ],
+   "notes": [],
+   "source_sha256": "f8d056c00b01703408231d58f9763c7c7ef5f3a4faf7581fe15c9d6e4f840949"
+  },
+  "36.46": {
+   "text": [
+    "Malik related to me, from Rabi'a ibn Abi Abd al-Rahman, from Yazid, the freedman of al-Munba'ith, from Zayd ibn Khalid al-Juhani, that he said: A man came to the Messenger of Allah, may Allah bless him and grant him peace, and asked him about found property. He said: “Take note of its container and its tie-string, then make it known for a year. If its owner comes, well and good; otherwise, do with it as you will.” He said: “And the stray sheep, Messenger of Allah?” He said: “It is yours, or your brother's, or the wolf's.” He said: “And the stray camel?” He said: “What have you to do with it? It has its water-skin and its footwear with it. It goes down to water and eats from the trees until its owner finds it.”"
+   ],
+   "notes": [
+    "The words “well and good” are supplied; the Arabic says only “if its owner comes, and otherwise do with it as you will”."
+   ],
+   "source_sha256": "2ca87b15b91441ef6b590f16e4dc413f0b55b6152cd12e6b837da64a4865fff5"
+  },
+  "36.47": {
+   "text": [
+    "Malik related to me, from Ayyub ibn Musa, from Mu'awiya ibn Abdullah ibn Badr al-Juhani, that his father told him that he stopped at a halting place of some people on the road to Syria and found a purse with eighty dinars in it. He mentioned it to Umar ibn al-Khattab, and Umar said to him: “Make it known at the doors of the mosques, and mention it to everyone who comes from Syria, for a year. When the year has passed, do with it as you will.”"
+   ],
+   "notes": [],
+   "source_sha256": "a8853383047ebbe22e38c9d22c1a1e13279f8e91fcbb438a211e2c81ea67150e"
+  },
+  "36.48": {
+   "text": [
+    "Malik related to me, from Nafi, that a man found some lost property and came to Abdullah ibn Umar and said to him: “I have found some lost property. What do you think about it?” Abdullah ibn Umar said to him: “Make it known.” He said: “I have done so.” He said: “Do more.” He said: “I have done so.” Abdullah said: “I do not tell you to consume it. Had you wished, you need not have taken it.”"
+   ],
+   "notes": [],
+   "source_sha256": "6197da5a76a1f9c790ad120f4c73208eb0e3f9e2fcbf2eba35a36cdba8c9e72d"
+  },
+  "36.c39.u1": {
+   "text": [
+    "Yahya said: I heard Malik say: “The practice among us concerning a slave who finds lost property and uses it up before it reaches the term that has been set for found property, which is a year, is that it is charged on his person: either his master gives the price of what his slave used up, or he hands his slave over to them. If he kept it until the term set for found property came and then used it up, it is a debt against him for which he is pursued; it is not charged on his person, and his master owes nothing for it.”"
+   ],
+   "notes": [
+    "“On his person” is literally “on his neck”: the claim is met from the slave himself."
+   ],
+   "source_sha256": "a94e487688948a56a8b6396d8f333db45b9bc74cbb39054ddc3e25d94973b1c6"
+  },
+  "36.c40.u1": {
+   "text": [
+    "There related to me"
+   ],
+   "notes": [
+    "The source divides the sentence here; it continues in the next report."
+   ],
+   "source_sha256": "f5f3cb70381c13344e352d7bf278f3a9271fdfd2c21333c5db4cdfe38863518f"
+  },
+  "36.49": {
+   "text": [
+    "Malik, from Yahya ibn Sa'id, from Sulayman ibn Yasar, that Thabit ibn al-Dahhak al-Ansari told him that he found a camel at al-Harra and hobbled it. Then he mentioned it to Umar ibn al-Khattab, and Umar ordered him to make it known three times. Thabit said to him: “It has kept me from my land.” Umar said to him: “Let it go where you found it.”"
+   ],
+   "notes": [],
+   "source_sha256": "3783048085bf6e1727a0a63a6d2b8581ea67765d1c543d1055ddf2ed4a1891bf"
+  },
+  "36.50": {
+   "text": [
+    "Malik related to me, from Yahya ibn Sa'id, from Sa'id ibn al-Musayyab, that Umar ibn al-Khattab said, while leaning his back against the Ka'ba: “Whoever takes a stray is himself astray.”"
+   ],
+   "notes": [],
+   "source_sha256": "45c9c5dc920dd9a0854378fc4031b8b71c578d6ce242cc7a3cc9a0ead8b8ceed"
+  },
+  "36.51": {
+   "text": [
+    "Malik related to me that he heard Ibn Shihab say: “Stray camels in the time of Umar ibn al-Khattab were camels left to themselves, breeding, and no one touched them. Then, when it was the time of Uthman ibn Affan, he ordered that they be made known and then sold; and when their owner came, he was given their price.”"
+   ],
+   "notes": [],
+   "source_sha256": "4db2adb01836293aace4ce446dde164585d70c4787f719ae3a2762caeb5f7403"
+  },
+  "36.52": {
+   "text": [
+    "Malik related to me, from Sa'id ibn Amr ibn Shurahbil ibn Sa'id ibn Sa'd ibn Ubada, from his father, from his grandfather, that he said: Sa'd ibn Ubada went out with the Messenger of Allah, may Allah bless him and grant him peace, on one of his campaigns. Death came to his mother in Medina, and she was told: “Make a bequest.” She said: “Out of what am I to make a bequest? The property is Sa'd's property.” She died before Sa'd came back. When Sa'd ibn Ubada came back, that was mentioned to him. Sa'd said: “Messenger of Allah, will it benefit her if I give alms on her behalf?” The Messenger of Allah, may Allah bless him and grant him peace, said: “Yes.” Sa'd said: “Such-and-such a garden is alms on her behalf,” of a garden that he named."
+   ],
+   "notes": [],
+   "source_sha256": "2eda5a8759710e1ddc2f3994e6c656209ffeee5442210ff3c727f0d99b6e13bd"
+  },
+  "36.53": {
+   "text": [
+    "Malik related to me, from Hisham ibn Urwa, from his father, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that a man said to the Messenger of Allah, may Allah bless him and grant him peace: “My mother's life was snatched away suddenly, and I think that if she had spoken, she would have given alms. Shall I give alms on her behalf?” The Messenger of Allah, may Allah bless him and grant him peace, said: “Yes.”"
+   ],
+   "notes": [],
+   "source_sha256": "51e738089dfd288ab833ccc6287467eb87aa6d8db528b3515ce308a7294619ed"
+  },
+  "36.54": {
+   "text": [
+    "Malik related to me that it had reached him that a man of the Ansar, of the Banu al-Harith ibn al-Khazraj, gave alms to his parents. They died, and their son inherited the property, which was palm trees. He asked the Messenger of Allah, may Allah bless him and grant him peace, about that, and he said: “You have been rewarded for your alms; take it as your inheritance.”"
+   ],
+   "notes": [],
+   "source_sha256": "da537edb7421a5d8620bdba5f3956cecd5b7184f9eb73e6710ae47cb18738d2a"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

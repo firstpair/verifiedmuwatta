@@ -1,0 +1,395 @@
+{
+ "book": 15,
+ "language": "en",
+ "title": "The Book of the Quran",
+ "chapters": {
+  "1": "The command to perform ablution for one who touches the Quran",
+  "2": "The concession for reciting the Quran without ablution",
+  "3": "What has come down about dividing the Quran into portions",
+  "4": "What has come down about the Quran",
+  "5": "What has come down about the prostrations of the Quran",
+  "6": "What has come down about reciting “Say: He is Allah, One” and “Blessed is He in whose hand is the dominion”",
+  "7": "What has come down about the remembrance of Allah, the Blessed and Exalted",
+  "8": "What has come down about supplication",
+  "9": "The practice in supplication",
+  "10": "The prohibition of prayer after the dawn prayer and after the afternoon prayer"
+ },
+ "reports": {
+  "15.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Abi Bakr ibn Hazm, that in the letter which the Messenger of Allah, may Allah bless him and grant him peace, wrote for Amr ibn Hazm there was: “That none should touch the Quran except one who is pure.” Malik said: “No one should carry the codex of the Quran by its strap, or on a cushion, unless he is pure. If that were permitted, it would be carried in its wrapping. And that is not disliked because there might be something on the hands of the one carrying it by which the codex would be soiled. Rather, it is disliked only for one who carries it while he is not pure, out of honour for the Quran and reverence for it.” Malik said: “The best that I have heard about this verse, ‘None touch it but the purified’ [al-Waqi'a: 79], is that it is in the same position as this verse which is in ‘He frowned and turned away’ [Abasa: 1], the words of Allah, the Blessed and Exalted: ‘No indeed! It is a reminder. So whoever wills may remember it. In honoured pages, exalted, purified, by the hands of scribes, noble, virtuous’ [Abasa: 12].”"
+   ],
+   "notes": [
+    "“The codex of the Quran” renders the Arabic mushaf, the written copy of the Quran.",
+    "“In its wrapping” renders a rare word, literally “in its hiding place”; the sense of a cover or case is taken from the context."
+   ],
+   "source_sha256": "ecae2fecc28762c87a5003e936879c60cb6bddca43618801a3608af67263ab8f"
+  },
+  "15.2": {
+   "text": [
+    "Yahya related to me, from Malik, from Ayyub ibn Abi Tamima al-Sakhtiyani, from Muhammad ibn Sirin, that Umar ibn al-Khattab was among some people while they were reciting the Quran. He went to relieve himself, then came back reciting the Quran. A man said to him: “Commander of the Believers, do you recite the Quran when you are not in a state of ablution?” Umar said to him: “Who gave you this ruling? Was it Musaylima?”"
+   ],
+   "notes": [],
+   "source_sha256": "52787291fea55ee02908bda61e0112a5e6aed02f408149932d8495c64f07f73b"
+  },
+  "15.3": {
+   "text": [
+    "Yahya related to me, from Malik, from Dawud ibn al-Husayn, from al-A'raj, from Abd al-Rahman ibn Abd al-Qari, that Umar ibn al-Khattab said: “Whoever misses his portion of the night and recites it between the time the sun declines and the noon prayer has not missed it, or it is as though he had caught it.”"
+   ],
+   "notes": [
+    "“His portion” is the part of the Quran a person sets himself to recite each night."
+   ],
+   "source_sha256": "1d723aeee1ac601c8959a8f9505f0208d047af761171bc2699c9b008da91e677"
+  },
+  "15.4": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he said: I and Muhammad ibn Yahya ibn Habban were sitting, and Muhammad called a man over and said: “Tell me what you heard from your father.” The man said: My father told me that he came to Zayd ibn Thabit and said to him: “What do you think of reciting the Quran in seven?” Zayd said: “It is good. But to recite it in half, or ten, is dearer to me. Ask me why that is.” He said: “Then I ask you.” Zayd said: “So that I may reflect on it and dwell upon it.”"
+   ],
+   "notes": [
+    "The Arabic says only “in seven”, “in half” and “ten”; seven days, half a month and ten days appear to be meant."
+   ],
+   "source_sha256": "512582b71ac4e181eca0cf1c053996bf4f97c6ebdf398793d892ced545ab77e6"
+  },
+  "15.5": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Urwa ibn al-Zubayr, from Abd al-Rahman ibn Abd al-Qari, that he said: I heard Umar ibn al-Khattab say: I heard Hisham ibn Hakim ibn Hizam reciting the sura al-Furqan differently from the way I recite it, and it was the Messenger of Allah, may Allah bless him and grant him peace, who had taught me to recite it. I was on the point of rushing at him, but then I gave him time until he had finished. Then I seized him by his cloak at the neck and brought him to the Messenger of Allah, may Allah bless him and grant him peace, and said: “Messenger of Allah, I heard this man reciting the sura al-Furqan differently from the way you taught me to recite it.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Let him go.” Then he said: “Recite, Hisham.” He recited in the way I had heard him recite. The Messenger of Allah, may Allah bless him and grant him peace, said: “Thus it was sent down.” Then he said to me: “Recite,” and I recited it. He said: “Thus it was sent down. This Quran was sent down in seven modes, so recite of it whatever is easy.”"
+   ],
+   "notes": [
+    "“Modes” renders the Arabic ahruf, literally “letters” or “edges”; what exactly the seven are is disputed."
+   ],
+   "source_sha256": "28fd70e8624ab079f7fac56f5f3028381ce3496caccfe26489dad36aaa2e325d"
+  },
+  "15.6": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The likeness of the one who has the Quran is as the likeness of the owner of hobbled camels: if he keeps watch over them, he holds on to them, and if he lets them loose, they go off.”"
+   ],
+   "notes": [],
+   "source_sha256": "3bf7880f2d5298def7d17d67bc26875ffb06df3a1207bf0560900ee80cf1d11f"
+  },
+  "15.7": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that al-Harith ibn Hisham asked the Messenger of Allah: “How does the revelation come to you?” The Messenger of Allah, may Allah bless him and grant him peace, said: “Sometimes it comes to me like the ringing of a bell, and that is the hardest for me. Then it leaves me, and I have retained what he said. And sometimes the angel takes the form of a man for me and speaks to me, and I retain what he says.” A'isha said: “I saw it come down upon him on a day of severe cold, and when it left him his forehead was streaming with sweat.”"
+   ],
+   "notes": [],
+   "source_sha256": "8affbadba06474ba2061fa34dcec60906c6063995a11351278d911ff3e6284a9"
+  },
+  "15.8": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he said: “‘He frowned and turned away’ [Abasa: 1] was sent down about Abdullah ibn Umm Maktum.” He came to the Messenger of Allah, may Allah bless him and grant him peace, and began to say: “Muhammad, bring me close to you.” With the Prophet, may Allah bless him and grant him peace, was a man from among the great men of the idolaters. The Prophet, may Allah bless him and grant him peace, began to turn away from him and to turn towards the other man, saying: “Father of so-and-so, do you see any harm in what I say?” And he would say: “No, by the blood, I see no harm in what you say.” Then there was sent down: ‘He frowned and turned away, because the blind man came to him’ [Abasa: 2]."
+   ],
+   "notes": [
+    "“By the blood” is an oath, apparently by the blood of sacrifices; the unvowelled word can also be read as “by the idols”."
+   ],
+   "source_sha256": "7103af614baabf3eeb84265305b9d956eb4b09a466c37d0049ba1b540d3d88aa"
+  },
+  "15.9": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from his father, that the Messenger of Allah, may Allah bless him and grant him peace, was travelling on one of his journeys, and Umar ibn al-Khattab was travelling with him by night. Umar asked him about something and he did not answer him. Then he asked him and he did not answer him. Then he asked him and he did not answer him. Umar said: “May your mother be bereaved of you, Umar! You have pressed the Messenger of Allah, may Allah bless him and grant him peace, three times, and each time he does not answer you.” Umar said: So I urged on my camel until I was in front of the people, and I was afraid that some Quran would be sent down about me. It was not long before I heard a crier calling out to me. He said: I said: “I was afraid that some Quran had been sent down about me.” He said: So I came to the Messenger of Allah, may Allah bless him and grant him peace, and greeted him. He said: “This night a sura has been sent down to me which is dearer to me than everything on which the sun has risen.” Then he recited: ‘We have opened for you a clear victory’ [al-Fath: 1]."
+   ],
+   "notes": [],
+   "source_sha256": "eadabc5bc238db4b99026b5b2ca91061f102285097c15c279d6d4731ad8c1076"
+  },
+  "15.10": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Muhammad ibn Ibrahim ibn al-Harith al-Taymi, from Abu Salama ibn Abd al-Rahman, from Abu Sa'id, who said: I heard the Messenger of Allah, may Allah bless him and grant him peace, say: “There will come out among you a people beside whose prayer you will think little of your own prayer, and of your fasting beside their fasting, and of your deeds beside their deeds. They recite the Quran, and it does not go beyond their throats. They pass out of the religion as an arrow passes through the game. You look at the arrowhead and see nothing, you look at the shaft and see nothing, you look at the feathers and see nothing, and you are in doubt about the notch.”"
+   ],
+   "notes": [],
+   "source_sha256": "895ecca4309cd0396c7b747f1f8c3006cb2720f49ca2e40cb579dbe668db6d24"
+  },
+  "15.11": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abdullah ibn Umar stayed with the sura al-Baqara for eight years, learning it."
+   ],
+   "notes": [],
+   "source_sha256": "ca4fe190d4082c9b22721d07d8a93121495d55796421bcba8d28e93d802959c2"
+  },
+  "15.12": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Yazid, the freedman of al-Aswad ibn Sufyan, from Abu Salama ibn Abd al-Rahman, that Abu Hurayra recited for them “When the sky is split apart” and prostrated in it. When he had finished, he told them that the Messenger of Allah, may Allah bless him and grant him peace, had prostrated in it."
+   ],
+   "notes": [],
+   "source_sha256": "f4c58f58e1203d7b1184d20f74b3d229afdd7574a1421d10cf1423b2e597ba15"
+  },
+  "15.13": {
+   "text": [
+    "He related to me from Malik, from Nafi, the freedman of Ibn Umar, that a man from the people of Egypt told him that Umar ibn al-Khattab recited the sura al-Hajj and prostrated twice in it, and then said: “This sura has been given preference by two prostrations.”"
+   ],
+   "notes": [],
+   "source_sha256": "dbaafe3019136088e4503a079898afd6d4e449babb5ae6983d73e6c8eaf603f2"
+  },
+  "15.14": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Dinar, that he said: I saw Abdullah ibn Umar prostrate twice in the sura al-Hajj."
+   ],
+   "notes": [],
+   "source_sha256": "1e0a78f06f593e4f9f9fb7d9d625b67a4264566f4fdf43c7252627e4fb33cdf8"
+  },
+  "15.15": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from al-A'raj, that Umar ibn al-Khattab recited “By the star when it sets” and prostrated in it, then stood up and recited another sura."
+   ],
+   "notes": [],
+   "source_sha256": "e439d7483d5f9fce8f6cb7f5ca9f3e1f052e2efe8b8f4ea146b5b29e27ec01d6"
+  },
+  "15.16": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that Umar ibn al-Khattab recited a verse of prostration while he was on the pulpit on a Friday. He came down and prostrated, and the people prostrated with him. Then he recited it on the following Friday, and the people made ready to prostrate, but he said: “Stay as you are. Allah has not prescribed it for us, unless we wish.” He did not prostrate, and he stopped them from prostrating. Malik said: “The practice is not that the imam comes down and prostrates when he recites a verse of prostration on the pulpit.” Malik said: “The practice among us is that the firmly required prostrations of the Quran are eleven prostrations, and none of them is in the Mufassal.” Malik said: “No one ought to recite any of the prostrations of the Quran after the dawn prayer or after the afternoon prayer. That is because the Messenger of Allah, may Allah bless him and grant him peace, forbade prayer after the dawn prayer until the sun rises, and prayer after the afternoon prayer until the sun sets, and the prostration is part of the prayer. So no one ought to recite a verse of prostration at those two times.” Malik was asked about someone who recited a verse of prostration while a menstruating woman was listening: may she prostrate? Malik said: “Neither a man nor a woman prostrates unless they are pure.” He was asked about a woman who recited a verse of prostration while a man who was with her was listening: is he obliged to prostrate with her? Malik said: “He is not obliged to prostrate with her. The prostration is obligatory only on people who are with a man and take him as their imam, and he recites the verse of prostration and they prostrate with him. Someone who hears a verse of prostration from a person reciting it who is not an imam for him is not obliged to make that prostration.”"
+   ],
+   "notes": [
+    "The Mufassal is the last part of the Quran, made up of the shorter suras."
+   ],
+   "source_sha256": "916e03e7e7600926ebde56b52751e4fdd2cd54620827db4a12037a61b603b42c"
+  },
+  "15.17": {
+   "text": [
+    "Yahya related to me, from Malik, from Abd al-Rahman ibn Abdullah ibn Abi Sa'sa'a, from his father, from Abu Sa'id al-Khudri, that he heard a man reciting “Say: He is Allah, One”, repeating it. When morning came he went to the Messenger of Allah, may Allah bless him and grant him peace, and mentioned that to him, and it was as though the man thought it little. The Messenger of Allah, may Allah bless him and grant him peace, said: “By Him in whose hand my soul is, it is equal to a third of the Quran.”"
+   ],
+   "notes": [],
+   "source_sha256": "eb255e0a90acde1bc6dc26194a9623a05af3192db56e9e862d54f2d513f718f4"
+  },
+  "15.18": {
+   "text": [
+    "He related to me from Malik, from Ubaydullah ibn Abd al-Rahman, from Ubayd ibn Hunayn, the freedman of the family of Zayd ibn al-Khattab, that he said: I heard Abu Hurayra say: I was coming along with the Messenger of Allah, may Allah bless him and grant him peace, and he heard a man reciting “Say: He is Allah, One.” The Messenger of Allah, may Allah bless him and grant him peace, said: “It has become due.” I asked him: “What, Messenger of Allah?” He said: “The Garden.” Abu Hurayra said: I wanted to go to him and give him the good news. Then I was afraid that I would miss the morning meal with the Messenger of Allah, may Allah bless him and grant him peace, so I preferred the morning meal with the Messenger of Allah, may Allah bless him and grant him peace. Then I went to the man and found that he had gone."
+   ],
+   "notes": [],
+   "source_sha256": "fde4b0cfe94cafe98909cceff8519e88637698cb5e225fff43a939c5e2b92444"
+  },
+  "15.19": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Humayd ibn Abd al-Rahman ibn Awf, that he told him that “Say: He is Allah, One” is equal to a third of the Quran, and that “Blessed is He in whose hand is the dominion” argues on behalf of the one who has it."
+   ],
+   "notes": [],
+   "source_sha256": "3ba962504928be170941f5d0650cb895ac2829d3400ebfa35a7aee720bf8167e"
+  },
+  "15.20": {
+   "text": [
+    "Yahya related to me, from Malik, from Sumayy, the freedman of Abu Bakr, from Abu Salih al-Samman, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever says ‘There is no god but Allah, alone, with no partner; His is the dominion and His is the praise, and He has power over all things’ a hundred times in a day, it is for him the equal of ten slaves; a hundred good deeds are written for him and a hundred bad deeds are erased from him; and it is a protection for him from Satan for that day of his until evening. No one brings anything better than what he has brought, except one who has done more than that.”"
+   ],
+   "notes": [
+    "“The equal of ten slaves” is literally “the equal of ten necks”; the freeing of ten slaves is meant."
+   ],
+   "source_sha256": "eefb86f552917b87d2efe6e2e7475affdd527e2f48706cc93ce8b92655788b7e"
+  },
+  "15.21": {
+   "text": [
+    "He related to me from Malik, from Sumayy, the freedman of Abu Bakr, from Abu Salih al-Samman, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever says ‘Glory be to Allah, and His is the praise’ a hundred times in a day, his sins are taken off him, even if they are like the foam of the sea.”"
+   ],
+   "notes": [],
+   "source_sha256": "41a58c68b9e284f482781ceca8cc8bcea0f58b2f64cd55cf2121f1462d74dc1d"
+  },
+  "15.22": {
+   "text": [
+    "He related to me from Malik, from Abu Ubayd, the freedman of Sulayman ibn Abd al-Malik, from Ata ibn Yazid al-Laythi, from Abu Hurayra, that he said: “Whoever, after every prayer, says ‘Glory be to Allah’ thirty-three times, ‘Allah is greatest’ thirty-three times and ‘Praise be to Allah’ thirty-three times, and completes the hundred with ‘There is no god but Allah, alone, with no partner; His is the dominion and His is the praise, and He has power over all things’, his sins are forgiven, even if they were like the foam of the sea.”"
+   ],
+   "notes": [
+    "The Arabic has single verbs for saying each of the three phrases; the phrases themselves are supplied."
+   ],
+   "source_sha256": "499f9574c25119cb5a47ee91ac42685115268aef61bdf11f309eda44fcbfabf2"
+  },
+  "15.23": {
+   "text": [
+    "He related to me from Malik, from Umara ibn Sayyad, from Sa'id ibn al-Musayyab, that he heard him say about “the lasting good deeds”: they are the servant's saying “Allah is greatest”, “Glory be to Allah”, “Praise be to Allah”, “There is no god but Allah” and “There is no might and no power except through Allah”."
+   ],
+   "notes": [],
+   "source_sha256": "b55a46ae44189813fdcb467eb9ac6ad68b97fd4c7aa6219754b0dd876534ebe2"
+  },
+  "15.24": {
+   "text": [
+    "He related to me from Malik, from Ziyad ibn Abi Ziyad, that he said: Abu al-Darda said: “Shall I not tell you of the best of your deeds, the one that raises you highest in your ranks, the purest of them with your King, better for you than giving gold and silver, and better for you than meeting your enemy and striking their necks while they strike your necks?” They said: “Yes.” He said: “The remembrance of Allah, the Exalted.” Ziyad ibn Abi Ziyad said: And Abu Abd al-Rahman Mu'adh ibn Jabal said: “No deed that a son of Adam does is more sure to save him from the punishment of Allah than the remembrance of Allah.”"
+   ],
+   "notes": [],
+   "source_sha256": "2a9c4f1f9c7f7684ad2e59321b39af393416ba20b2db8a293ae478d07b808e17"
+  },
+  "15.25": {
+   "text": [
+    "Malik related to me, from Nu'aym ibn Abdullah al-Mujmir, from Ali ibn Yahya al-Zuraqi, from his father, from Rifa'a ibn Rafi, that he said: One day we were praying behind the Messenger of Allah, may Allah bless him and grant him peace. When the Messenger of Allah, may Allah bless him and grant him peace, raised his head from the bowing and said, “Allah hears the one who praises Him,” a man behind him said: “Our Lord, and Yours is the praise, praise that is abundant, good and blessed.” When the Messenger of Allah, may Allah bless him and grant him peace, had finished, he said: “Who was it that spoke just now?” The man said: “I, Messenger of Allah.” The Messenger of Allah, may Allah bless him and grant him peace, said: “I saw thirty-odd angels racing one another for it, to see which of them would write them down first.”"
+   ],
+   "notes": [],
+   "source_sha256": "d07be214b810ef9fa4e3137e81a812119d5af5a69424a68791bb60c9491c1d35"
+  },
+  "15.26": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Every prophet has a supplication that he makes, and I wish to keep my supplication hidden away as an intercession for my community in the hereafter.”"
+   ],
+   "notes": [],
+   "source_sha256": "e95eaeb72444bb029bdbde087a3889ac6243c1e0e118bad807688a428058cf4a"
+  },
+  "15.27": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, used to supplicate, saying: “O Allah, Cleaver of the daybreak, who made the night a rest ‘and the sun and the moon a reckoning’ [al-An'am: 96], settle my debt for me, free me from poverty, and let me have the enjoyment of my hearing, my sight and my strength in Your way.”"
+   ],
+   "notes": [],
+   "source_sha256": "6aca506c0237736cf49a051e56a45c399d5f0814f079a2a9f2e7a8a804fa2810"
+  },
+  "15.28": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Let none of you say when he supplicates: ‘O Allah, forgive me if You will. O Allah, have mercy on me if You will.’ Let him be resolute in what he asks, for there is no one who can compel Him.”"
+   ],
+   "notes": [],
+   "source_sha256": "ecb0746b682b5914d9f4d893d8c46d43ede86fcca245ff34a9f1089c2af12642"
+  },
+  "15.29": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Abu Ubayd, the freedman of Ibn Azhar, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Each one of you is answered so long as he does not grow hasty and say: ‘I have supplicated and I have not been answered.’”"
+   ],
+   "notes": [],
+   "source_sha256": "228e88392407a44da0e93887101015a35e9a296d55b7d42f517e875b12159d77"
+  },
+  "15.30": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Abu Abdullah al-Agharr and from Abu Salama, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Our Lord, the Blessed and Exalted, descends every night to the lowest heaven when the last third of the night remains, and says: ‘Who will call on Me, so that I may answer him? Who will ask of Me, so that I may give to him? Who will ask My forgiveness, so that I may forgive him?’”"
+   ],
+   "notes": [],
+   "source_sha256": "f93a4271b1d35253fa8aeb500291d9d6ff39d2b9d2f139267c756b1797d9310f"
+  },
+  "15.31": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Muhammad ibn Ibrahim ibn al-Harith al-Taymi, that A'isha, the Mother of the Believers, said: I was sleeping at the side of the Messenger of Allah, may Allah bless him and grant him peace, and I missed him in the night. I felt for him with my hand, and I put my hand on his feet while he was in prostration, saying: “I seek refuge in Your good pleasure from Your anger, and in Your pardon from Your punishment, and in You from You. I cannot count the praise due to You. You are as You have praised Yourself.”"
+   ],
+   "notes": [],
+   "source_sha256": "e5b4109490f1df52a66b04e0e58bace71a4277b60f5cf052db4428e62317b80b"
+  },
+  "15.32": {
+   "text": [
+    "He related to me from Malik, from Ziyad ibn Abi Ziyad, from Talha ibn Ubaydullah ibn Kariz, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The best supplication is the supplication of the day of Arafa, and the best thing that I and the prophets before me have said is: ‘There is no god but Allah, alone, with no partner.’”"
+   ],
+   "notes": [],
+   "source_sha256": "89d5fc703ac3e1422dd9186ba4eda15a74fae97b6177072c5f7a38ab82a30a42"
+  },
+  "15.33": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zubayr al-Makki, from Tawus al-Yamani, from Abdullah ibn Abbas, that the Messenger of Allah, may Allah bless him and grant him peace, used to teach them this supplication as he would teach them a sura of the Quran, saying: “O Allah, I seek refuge in You from the punishment of Hell, and I seek refuge in You from the punishment of the grave, and I seek refuge in You from the trial of the False Messiah, and I seek refuge in You from the trial of life and of death.”"
+   ],
+   "notes": [
+    "“The False Messiah” renders al-Masih al-Dajjal, literally “the Messiah, the great deceiver”."
+   ],
+   "source_sha256": "a8c88f1a92cabdc2a713a97742e6df71f611276e5610c9ada90cdb7eb67e429e"
+  },
+  "15.34": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zubayr al-Makki, from Tawus al-Yamani, from Abdullah ibn Abbas, that the Messenger of Allah, may Allah bless him and grant him peace, when he stood up for prayer in the middle of the night, used to say: “O Allah, Yours is the praise. You are the light of the heavens and the earth. And Yours is the praise. You are the sustainer of the heavens and the earth. And Yours is the praise. You are the Lord of the heavens and the earth and of those who are in them. You are the Truth, and Your word is the truth, and Your promise is the truth, and the meeting with You is true, and the Garden is true, and the Fire is true, and the Hour is true. O Allah, to You I have submitted, in You I have believed, on You I have relied, to You I have turned, by You I have disputed, and to You I have come for judgement. So forgive me what I have sent ahead and what I have left behind, what I have kept secret and what I have made public. You are my god; there is no god but You.”"
+   ],
+   "notes": [],
+   "source_sha256": "7acc5da09c93ba4f14100c6290ca83dfbade6a4954066545bb1a06177f372394"
+  },
+  "15.35": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abdullah ibn Jabir ibn Atik, that he said: Abdullah ibn Umar came to us among the Banu Mu'awiya, which is one of the villages of the Ansar, and said: “Do you know where in this mosque of yours the Messenger of Allah, may Allah bless him and grant him peace, prayed?” I said to him: “Yes,” and I pointed out a part of it to him. He said: “Do you know what the three things are that he supplicated for in it?” I said: “Yes.” He said: “Then tell me them.” I said: “He supplicated that He would not give an enemy from outside them the upper hand over them, and that He would not destroy them by years of drought, and he was granted both. And he supplicated that He would not set their violence among themselves, and that was refused him.” He said: “You have spoken the truth.” Ibn Umar said: “So the turmoil will not cease until the Day of Resurrection.”"
+   ],
+   "notes": [
+    "“Turmoil” renders the Arabic harj, which also means killing."
+   ],
+   "source_sha256": "c9cc47c2ee909c7f572d6ec890fe19115de8bc9c1b924d9fcdf8dbc775f2814a"
+  },
+  "15.36": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, that he used to say: “There is no one who supplicates but he is in one of three states: either he is answered, or it is stored up for him, or it is made an expiation for him.”"
+   ],
+   "notes": [],
+   "source_sha256": "d155e4386c02e9ad1fa80a4d547c2656accefca6c52a3f0ee864de67627e53c0"
+  },
+  "15.37": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Dinar, who said: Abdullah ibn Umar saw me while I was supplicating and pointing with two fingers, one finger from each hand, and he forbade me."
+   ],
+   "notes": [],
+   "source_sha256": "bb06aaaeb8becf1f6a75a390ea6ebefef630eaae9f84b2837a5f85a2e0efed48"
+  },
+  "15.38": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that Sa'id ibn al-Musayyab used to say: “A man is raised up by the supplication of his child after him,” and he gestured with his hands towards the sky and raised them."
+   ],
+   "notes": [],
+   "source_sha256": "31b881c28aa5cf9f6d9f2dd3db32286363b98f53fc7ea81b785d9e625bd183ea"
+  },
+  "15.39": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he said: “This verse, ‘Do not be loud in your prayer and do not be silent in it, but seek a way between the two’ [al-Isra: 110], was sent down only about supplication.” Yahya said: Malik was asked about supplication in the prescribed prayer, and he said: “There is no harm in supplicating in it.”"
+   ],
+   "notes": [],
+   "source_sha256": "839acbc3fe0be573dcdc53897110ad1e8f4941f4a1a8f1daa40456307115eaeb"
+  },
+  "15.40": {
+   "text": [
+    "He related to me from Malik that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, used to supplicate, saying: “O Allah, I ask You for the doing of good deeds, the giving up of wrong deeds, and love of the poor. And when You will a trial among the people, take me to Yourself untried.”"
+   ],
+   "notes": [],
+   "source_sha256": "d58e36cdf3687f5387aa843350c451063b3b7b7621bd4f345dcf8d7b3124e6cd"
+  },
+  "15.41": {
+   "text": [
+    "He related to me from Malik that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, said: “There is no caller who calls to guidance but he has the like of the reward of those who follow him, and that takes nothing away from their rewards. And there is no caller who calls to error but he bears the like of their burdens, and that takes nothing away from their burdens.”"
+   ],
+   "notes": [],
+   "source_sha256": "059aae453600ed1f2267ebabdeb004f3d8e1dfceac90e1f99371bd5e4d143a9c"
+  },
+  "15.42": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abdullah ibn Umar said: “O Allah, make me one of the leaders of the godfearing.”"
+   ],
+   "notes": [],
+   "source_sha256": "6690be35023f19143c40bcc8b7b53982d4c46b9b306cb138770a277020a67f51"
+  },
+  "15.43": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abu al-Darda used to rise in the middle of the night and say: “The eyes have slept and the stars have set, and You are the Living, the Self-Subsisting.”"
+   ],
+   "notes": [],
+   "source_sha256": "72a467384e52d73da61ca211ea8de60f35cf9370d6831920e9e43c6f03a4a45c"
+  },
+  "15.44": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, from Abdullah al-Sunabihi, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The sun rises and with it is the horn of Satan. When it has risen high, he parts from it. Then when it stands at its height, he joins it, and when it declines, he parts from it. When it draws near to setting, he joins it, and when it has set, he parts from it.” And the Messenger of Allah, may Allah bless him and grant him peace, forbade prayer at those times."
+   ],
+   "notes": [
+    "The Arabic says only “it parts from it” and “it joins it”; the subject may be the horn or Satan."
+   ],
+   "source_sha256": "ea3265cdd5ef160371eb28c267fbfa659f520b9d7c2f1b8268e5d1b188e77392"
+  },
+  "15.45": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he said: The Messenger of Allah, may Allah bless him and grant him peace, used to say: “When the rim of the sun appears, delay the prayer until it has come out fully. And when the rim of the sun disappears, delay the prayer until it has gone down.”"
+   ],
+   "notes": [],
+   "source_sha256": "beb81b58558200333c380ba545849a98f8ae0a959658220230d81bf542e7aacf"
+  },
+  "15.46": {
+   "text": [
+    "He related to me from Malik, from al-Ala ibn Abd al-Rahman, who said: We went in to Anas ibn Malik after the noon prayer, and he stood up to pray the afternoon prayer. When he had finished his prayer, we mentioned praying early, or he mentioned it, and he said: I heard the Messenger of Allah, may Allah bless him and grant him peace, say: “That is the prayer of the hypocrites. That is the prayer of the hypocrites. That is the prayer of the hypocrites. One of them sits until, when the sun has turned yellow and is between the two horns of Satan, or on the horn of Satan, he gets up and pecks out four, remembering Allah in them only a little.”"
+   ],
+   "notes": [
+    "“Four” means the four rak'as of the afternoon prayer, hurried through like a bird pecking."
+   ],
+   "source_sha256": "eb2f08280194aef81f4c1af1e9f4f149bd143fc64536a704fc1bdbf7db2aab20"
+  },
+  "15.47": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Let none of you make a point of praying at the rising of the sun or at its setting.”"
+   ],
+   "notes": [],
+   "source_sha256": "2e1d6f086e990e6d1af2198f3e6cd179aa78c8673b2af2696ff396a9630ec18e"
+  },
+  "15.48": {
+   "text": [
+    "He related to me from Malik, from Muhammad ibn Yahya ibn Habban, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, forbade prayer after the afternoon prayer until the sun sets, and prayer after the dawn prayer until the sun rises."
+   ],
+   "notes": [],
+   "source_sha256": "21c51a7b51eada08ea4644c02c22b376b02b0d414bc4dd9197144a11e4b203a1"
+  },
+  "15.49": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Dinar, from Abdullah ibn Umar, that Umar ibn al-Khattab used to say: “Do not aim with your prayer at the rising of the sun or at its setting, for the two horns of Satan rise with the rising of the sun and set with its setting.” And he used to beat people for that prayer."
+   ],
+   "notes": [],
+   "source_sha256": "a13631d75a46eed873b1d5b7edecb73fa5b64a925f252c646acd04e954b946cf"
+  },
+  "15.50": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from al-Sa'ib ibn Yazid, that he saw Umar ibn al-Khattab beating al-Munkadir for praying after the afternoon prayer."
+   ],
+   "notes": [],
+   "source_sha256": "05a58fcf48031f604684f89f9e85679a1ee14be5c7f5498acaa9d768073e61f1"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

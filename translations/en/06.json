@@ -1,0 +1,69 @@
+{
+ "book": 6,
+ "language": "en",
+ "title": "The Book of Prayer in Ramadan",
+ "chapters": {
+  "1": "Encouragement to pray in Ramadan",
+  "2": "What has come down about standing in prayer at night in Ramadan"
+ },
+ "reports": {
+  "6.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Urwa ibn al-Zubayr, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, prayed in the mosque one night, and some people prayed following his prayer. Then he prayed the next night, and the people grew many. Then they gathered on the third or the fourth night, and the Messenger of Allah, may Allah bless him and grant him peace, did not come out to them. When morning came he said: “I saw what you did, and nothing kept me from coming out to you except that I feared it would be made obligatory for you.” That was in Ramadan."
+   ],
+   "notes": [],
+   "source_sha256": "fcbf706920fe19e50c89eaf5423801b37368fd84960cba572157c3577a04217f"
+  },
+  "6.2": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Abu Salama ibn Abd al-Rahman ibn Awf, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, used to encourage standing in prayer at night in Ramadan, without ordering it as a binding duty, and would say: “Whoever stands in prayer at night in Ramadan, out of faith and in hope of reward, his past sins are forgiven him.” Ibn Shihab said: The Messenger of Allah, may Allah bless him and grant him peace, died while the matter stood so. Then the matter stood so during the caliphate of Abu Bakr and the early part of the caliphate of Umar ibn al-Khattab."
+   ],
+   "notes": [
+    "“Standing in prayer at night” renders one Arabic word, qiyam, literally “standing”."
+   ],
+   "source_sha256": "d0f1934cc249b8d7a55793fb1e1efde59b4e63d0a2ce9780ad1dd2e0a8a0704b"
+  },
+  "6.3": {
+   "text": [
+    "Malik related to me, from Ibn Shihab, from Urwa ibn al-Zubayr, from Abd al-Rahman ibn Abd al-Qari, that he said: I went out with Umar ibn al-Khattab in Ramadan to the mosque, and there the people were in scattered groups, one man praying by himself, and another man praying with a small group following his prayer. Umar said: “By Allah, I think that if I gathered these people behind a single reciter it would be better.” So he gathered them behind Ubayy ibn Ka'b. He said: Then I went out with him another night, and the people were praying following the prayer of their reciter. Umar said: “What a good innovation this is! But the part you sleep through is better than the part you stand in,” meaning the end of the night, and the people used to stand in its first part."
+   ],
+   "notes": [],
+   "source_sha256": "11e6ed280f2fbceaa1b8b0d27d50303754b583fbed707d42b867a91ca9cb5766"
+  },
+  "6.4": {
+   "text": [
+    "He related to me from Malik, from Muhammad ibn Yusuf, from al-Sa'ib ibn Yazid, that he said: Umar ibn al-Khattab ordered Ubayy ibn Ka'b and Tamim al-Dari to lead the people in standing for eleven rak'as. He said: “The reciter would recite the suras of a hundred verses, until we would lean on staffs because of the length of the standing, and we would not leave until the first signs of dawn.”"
+   ],
+   "notes": [
+    "“The suras of a hundred verses” renders al-mi'in, “the hundreds”, a name for the suras of about a hundred verses or more.",
+    "“The first signs of dawn” renders words that are literally “the branches of dawn”."
+   ],
+   "source_sha256": "28c67b534d3a0dd74ac3bcfc091b0a79a28433db047bbeca9ae543d663c0cb9f"
+  },
+  "6.5": {
+   "text": [
+    "He related to me from Malik, from Yazid ibn Ruman, that he said: “In the time of Umar ibn al-Khattab the people used to stand in prayer in Ramadan for twenty-three rak'as.”"
+   ],
+   "notes": [],
+   "source_sha256": "b5fd2c948ff8af5d9b904bc12938e45803285a611199e1a1778c9a167532cb9d"
+  },
+  "6.6": {
+   "text": [
+    "He related to me from Malik, from Dawud ibn al-Husayn, that he heard al-A'raj say: “I never found the people otherwise than cursing the unbelievers in Ramadan.” He said: “The reciter would recite sura al-Baqara in eight rak'as, and if he stood with it for twelve rak'as, the people considered that he had made it light.”"
+   ],
+   "notes": [],
+   "source_sha256": "b97e94bffd435fdad16acb6678bdad09b3b6ec4dc3dd0d6157dcdbe7db93d0c1"
+  },
+  "6.7": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abi Bakr, who said: I heard my father say: “We used to finish in Ramadan and hurry the servants to bring the food, for fear of the dawn.”",
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that Dhakwan Abu Amr, who was a slave of A'isha, the wife of the Prophet, may Allah bless him and grant him peace, and whom she set free to take effect after her death, used to stand and recite for her in Ramadan."
+   ],
+   "notes": [
+    "“Set free to take effect after her death” renders the phrase an dubur minha; a slave freed in this way is called a mudabbar."
+   ],
+   "source_sha256": "4c5794cbe3e002fcfc4d0ec3c545033a1957c09bd676ec47e6957b75494cf6a6"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

@@ -2,3 +2,4 @@
 __pycache__/
 # The layout driver comes from the Rattle fork and is fetched, not vendored. See AnTT/README.md.
 /AnTT/worker/
+/.cache/

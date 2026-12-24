@@ -1,0 +1,489 @@
+{
+ "book": 18,
+ "language": "en",
+ "title": "The Book of Fasting",
+ "chapters": {
+  "1": "What has come down about sighting the new moon for fasting and for breaking the fast in Ramadan",
+  "2": "One who resolves to fast before dawn",
+  "3": "What has come down about hastening to break the fast",
+  "4": "What has come down about the fasting of one who enters the morning in major impurity in Ramadan",
+  "5": "What has come down about the allowance for kissing for one who is fasting",
+  "6": "What has come down about strictness regarding kissing for one who is fasting",
+  "7": "What has come down about fasting on a journey",
+  "8": "What one does who arrives from a journey or intends one in Ramadan",
+  "9": "The expiation of one who breaks the fast in Ramadan",
+  "10": "What has come down about cupping for one who is fasting",
+  "11": "Fasting the day of Ashura",
+  "12": "Fasting on the day of the breaking of the fast, on the day of sacrifice, and perpetually",
+  "13": "The prohibition of joining fasts together",
+  "14": "The fasting of one who kills by mistake or pronounces zihar",
+  "15": "What a sick person does about his fasting",
+  "16": "Vows of fasting, and fasting on behalf of the dead",
+  "17": "What has come down about making up Ramadan and about expiations",
+  "18": "Making up a voluntary fast",
+  "19": "The ransom of one who breaks the fast in Ramadan for a cause",
+  "20": "Making up fasts in general",
+  "21": "Fasting the day about which there is doubt",
+  "22": "Fasting in general"
+ },
+ "reports": {
+  "18.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, mentioned Ramadan and said: “Do not fast until you see the new moon, and do not break the fast until you see it. If it is hidden from you by clouds, then reckon it.”"
+   ],
+   "notes": [
+    "The words “by clouds” are supplied; the Arabic says only “if it is covered from you”."
+   ],
+   "source_sha256": "cf4eb33a6c5fcd6409124d01522bdcd3ef3a3878f8938c8160dc718a0fe45a58"
+  },
+  "18.2": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Dinar, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The month is twenty-nine. So do not fast until you see the new moon, and do not break the fast until you see it. If it is hidden from you by clouds, then reckon it.”"
+   ],
+   "notes": [
+    "The words “by clouds” are supplied; the Arabic says only “if it is covered from you”."
+   ],
+   "source_sha256": "0e47adba42252096295fcb772c1690d3303c04d0d6a983f8fddc385a02e8cec3"
+  },
+  "18.3": {
+   "text": [
+    "He related to me from Malik, from Thawr ibn Zayd al-Dili, from Abdullah ibn Abbas, that the Messenger of Allah, may Allah bless him and grant him peace, mentioned Ramadan and said: “Do not fast until you see the new moon, and do not break the fast until you see it. If it is hidden from you by clouds, then complete the number of thirty.”"
+   ],
+   "notes": [
+    "The words “by clouds” are supplied; the Arabic says only “if it is covered from you”."
+   ],
+   "source_sha256": "f4e8ce2ee4a4145b18994be4bbbe05a3f42d1b081393d1d63e904abccca0580e"
+  },
+  "18.4": {
+   "text": [
+    "He related to me from Malik that it had reached him that the new moon was seen in the time of Uthman ibn Affan in the late afternoon, and Uthman did not break the fast until evening came and the sun had set. Yahya said: I heard Malik say, about one who sees the new moon of Ramadan alone: “He fasts. He ought not to break the fast when he knows that that day is part of Ramadan.” He said: “One who sees the new moon of Shawwal alone does not break the fast, because people are suspected, lest those of them who are not trustworthy break the fast and then say, when they are found out: ‘We saw the new moon.’ One who sees the new moon of Shawwal during the day does not break the fast, and he completes the fast of that day of his, for it is only the new moon of the night that is coming.” Yahya said: I heard Malik say: “If the people fast on the day of the breaking of the fast, thinking that it is part of Ramadan, and then firm proof comes to them that the new moon of Ramadan was seen a day before they began to fast, and that that day of theirs is the thirty-first, they break the fast on that day at whatever hour the news comes to them, except that they do not pray the festival prayer if that came to them after the sun had declined.”"
+   ],
+   "notes": [],
+   "source_sha256": "72d780a6f6ac97789b24064530fc284d2ee2375ee978404e5b63074adce19dbe"
+  },
+  "18.5": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that he used to say: “No one fasts except one who has resolved to fast before dawn.” He related to me from Malik, from Ibn Shihab, from A'isha and Hafsa, the wives of the Prophet, may Allah bless him and grant him peace, the like of that."
+   ],
+   "notes": [],
+   "source_sha256": "8bd00aa0b5a9002ec88ab87fd553c39d222fd85cdb401fafd17b0e7e3a66ebe4"
+  },
+  "18.6": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu Hazim ibn Dinar, from Sahl ibn Sa'd al-Sa'idi, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The people will remain in a good state as long as they hasten to break the fast.”"
+   ],
+   "notes": [],
+   "source_sha256": "8cf648dc134436284c02398ddfdb6d75eb9ddcaeeea95a958291ac3067af6897"
+  },
+  "18.7": {
+   "text": [
+    "He related to me from Malik, from Abd al-Rahman ibn Harmala al-Aslami, from Sa'id ibn al-Musayyab, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The people will remain in a good state as long as they hasten to break the fast.”"
+   ],
+   "notes": [],
+   "source_sha256": "4a24ba89983c01ba99f21fa51d4de95ea935dbeec0302af89f48562bbf30a06e"
+  },
+  "18.8": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Humayd ibn Abd al-Rahman, that Umar ibn al-Khattab and Uthman ibn Affan used to pray the sunset prayer when they saw the black of the night, before they broke the fast, and then they would break the fast after the prayer. That was in Ramadan."
+   ],
+   "notes": [],
+   "source_sha256": "8996fdcc5cfda12d1f42e679a94af259b1ebf9d6a9e72d951b46eafba5e85d3b"
+  },
+  "18.9": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Abd al-Rahman ibn Ma'mar al-Ansari, from Abu Yunus, the freedman of A'isha, from A'isha, that a man said to the Messenger of Allah, may Allah bless him and grant him peace, while he was standing at the door and I was listening: “Messenger of Allah, I enter the morning in major impurity when I intend to fast.” He, may Allah bless him and grant him peace, said: “I too enter the morning in major impurity when I intend to fast, and I perform the full washing and fast.” The man said to him: “Messenger of Allah, you are not like us. Allah has forgiven you your past and your later sins.” The Messenger of Allah, may Allah bless him and grant him peace, became angry and said: “By Allah, I hope that I am the most fearful of Allah among you, and the one of you who knows best what I should guard against.”"
+   ],
+   "notes": [
+    "“While he was standing at the door” can refer either to the man or to the Messenger of Allah."
+   ],
+   "source_sha256": "5b5de0e0efe7342d9e95020d43e2181f9c40b91111ebdf9e7975e96b2abdad27"
+  },
+  "18.10": {
+   "text": [
+    "He related to me from Malik, from Abd Rabbih ibn Sa'id, from Abu Bakr ibn Abd al-Rahman ibn al-Harith ibn Hisham, from A'isha and Umm Salama, the wives of the Prophet, may Allah bless him and grant him peace, that they said: “The Messenger of Allah, may Allah bless him and grant him peace, used to enter the morning in major impurity from intercourse, not from a dream, in Ramadan, and then he would fast.”"
+   ],
+   "notes": [],
+   "source_sha256": "8905b70eb26e2c6ff56f298b658f3352f1c60c0f1f278a41b1c6696e5d16dfa6"
+  },
+  "18.11": {
+   "text": [
+    "He related to me from Malik, from Sumayy, the freedman of Abu Bakr ibn Abd al-Rahman ibn al-Harith ibn Hisham, that he heard Abu Bakr ibn Abd al-Rahman ibn al-Harith ibn Hisham say: My father and I were with Marwan ibn al-Hakam when he was governor of Medina, and it was mentioned to him that Abu Hurayra said: “Whoever enters the morning in major impurity has broken the fast of that day.” Marwan said: “I adjure you, Abd al-Rahman, to go to the two Mothers of the Believers, A'isha and Umm Salama, and ask them about that.” So Abd al-Rahman went, and I went with him, until we came in to A'isha. He greeted her and then said: “Mother of the Believers, we were with Marwan ibn al-Hakam, and it was mentioned to him that Abu Hurayra says: ‘Whoever enters the morning in major impurity has broken the fast of that day.’” A'isha said: “It is not as Abu Hurayra said. Abd al-Rahman, do you turn away from what the Messenger of Allah, may Allah bless him and grant him peace, used to do?” Abd al-Rahman said: “No, by Allah.” A'isha said: “Then I bear witness about the Messenger of Allah, may Allah bless him and grant him peace, that he used to enter the morning in major impurity from intercourse, not from a dream, and then fast that day.” He said: Then we went out until we came in to Umm Salama, and he asked her about that, and she said the like of what A'isha had said. He said: Then we went out until we came to Marwan ibn al-Hakam, and Abd al-Rahman mentioned to him what the two of them had said. Marwan said: “I adjure you, Abu Muhammad, to mount my riding animal, for it is at the door, and go to Abu Hurayra, for he is on his land at al-Aqiq, and tell him that.” So Abd al-Rahman mounted, and I mounted with him, until we came to Abu Hurayra. Abd al-Rahman talked with him for a while and then mentioned that to him. Abu Hurayra said to him: “I have no knowledge of that. Someone merely told it to me.”"
+   ],
+   "notes": [],
+   "source_sha256": "48abf38b023f077eb7260c9c34206659ece32d3164cdd334766691a635809b78"
+  },
+  "18.12": {
+   "text": [
+    "He related to me from Malik, from Sumayy, the freedman of Abu Bakr, from Abu Bakr ibn Abd al-Rahman, from A'isha and Umm Salama, the wives of the Prophet, may Allah bless him and grant him peace, that they said: “The Messenger of Allah, may Allah bless him and grant him peace, would indeed enter the morning in major impurity from intercourse, not from a dream, and then fast.”"
+   ],
+   "notes": [],
+   "source_sha256": "79f9ecddc865a2024674e81c614e4d9edd6c222e4e05764a9e481e1da8a67976"
+  },
+  "18.13": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that a man kissed his wife while he was fasting in Ramadan, and he was greatly distressed by that. He sent his wife to ask about that for him. She came in to Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, and mentioned that to her, and Umm Salama told her that the Messenger of Allah, may Allah bless him and grant him peace, kisses while he is fasting. She went back and told her husband that, and that only made it worse for him. He said: “We are not like the Messenger of Allah, may Allah bless him and grant him peace. Allah makes lawful for the Messenger of Allah, may Allah bless him and grant him peace, whatever He wills.” Then his wife went back to Umm Salama and found the Messenger of Allah, may Allah bless him and grant him peace, with her. The Messenger of Allah, may Allah bless him and grant him peace, said: “What is the matter with this woman?” Umm Salama told him, and the Messenger of Allah, may Allah bless him and grant him peace, said: “Did you not tell her that I do that?” She said: “I did tell her, and she went to her husband and told him, and that only made it worse for him, and he said: ‘We are not like the Messenger of Allah, may Allah bless him and grant him peace. Allah makes lawful for His Messenger, may Allah bless him and grant him peace, whatever He wills.’” The Messenger of Allah, may Allah bless him and grant him peace, became angry and said: “By Allah, I am the most God-fearing of you towards Allah and the one of you who knows His limits best.”"
+   ],
+   "notes": [],
+   "source_sha256": "22e841398fa9e887e613d4302e092052ede3a783f6600a57b0a826be1afaf03f"
+  },
+  "18.14": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, from A'isha, the Mother of the Believers, may Allah be pleased with her, that she said: “The Messenger of Allah, may Allah bless him and grant him peace, would indeed kiss one of his wives while he was fasting.” Then she laughed."
+   ],
+   "notes": [],
+   "source_sha256": "5f3f9ce7271f213d4140b15ee59517ee4458dc457cc1996a016129b31a360aac"
+  },
+  "18.15": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that Atika, the daughter of Zayd ibn Amr ibn Nufayl, the wife of Umar ibn al-Khattab, used to kiss the head of Umar ibn al-Khattab while he was fasting, and he did not forbid her."
+   ],
+   "notes": [],
+   "source_sha256": "a82215976ad432a074b7469f661c44e7682dfe398adbefc3418707734fa38987"
+  },
+  "18.16": {
+   "text": [
+    "He related to me from Malik, from Abu al-Nadr, the freedman of Umar ibn Ubaydullah, that A'isha bint Talha told him that she was with A'isha, the wife of the Prophet, may Allah bless him and grant him peace, and her husband came in to her there, he being Abdullah ibn Abd al-Rahman ibn Abi Bakr al-Siddiq, and he was fasting. A'isha said to him: “What prevents you from drawing near to your wife and kissing her and playing with her?” He said: “Shall I kiss her when I am fasting?” She said: “Yes.”"
+   ],
+   "notes": [],
+   "source_sha256": "24784fc92f01dc7bb25e6517c9b5d01e1de4fe6b5e413610aba2f9499df3779b"
+  },
+  "18.17": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, that Abu Hurayra and Sa'd ibn Abi Waqqas used to allow kissing for one who is fasting."
+   ],
+   "notes": [],
+   "source_sha256": "c9b9998cfb6fbbef59a5f380cfcc78a06709135466bc60ecd35c1e9b52c11abe"
+  },
+  "18.18": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, when she mentioned that the Messenger of Allah, may Allah bless him and grant him peace, kisses while he is fasting, would say: “And which of you has more control over himself than the Messenger of Allah, may Allah bless him and grant him peace?”",
+    "Yahya said: Malik said: Hisham ibn Urwa said: Urwa ibn al-Zubayr said: “I have not seen kissing lead one who is fasting to any good.”"
+   ],
+   "notes": [],
+   "source_sha256": "a585a926e4b75c54fcb6d3e186fc9da31e266ccf71db410fae6f6f6d3b45fffa"
+  },
+  "18.19": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that Abdullah ibn Abbas was asked about kissing for one who is fasting, and he allowed it for the old man and disliked it for the young man."
+   ],
+   "notes": [],
+   "source_sha256": "1d6c1efe47ba9d83a64a2f2fb7c8bd24d0a0ab5098b44855663add17d948da3e"
+  },
+  "18.20": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar used to forbid kissing and fondling for one who is fasting."
+   ],
+   "notes": [
+    "“Fondling” renders mubashara, literally contact of skin with skin."
+   ],
+   "source_sha256": "5792f39bf75bfc460cab29dad37b02bef075ba90b7e29e08318f90adc8520834"
+  },
+  "18.21": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Ubaydullah ibn Abdullah ibn Utba ibn Mas'ud, from Abdullah ibn Abbas, that the Messenger of Allah, may Allah bless him and grant him peace, set out for Mecca in the year of the Conquest in Ramadan, and he fasted until he reached al-Kadid. Then he broke the fast, and the people broke the fast. They used to follow the most recent, and then the most recent, of what the Messenger of Allah did."
+   ],
+   "notes": [],
+   "source_sha256": "0d3ef7f556f9ae8d1208b4c981070e30d4aef7a291bc344214bef73b075086c6"
+  },
+  "18.22": {
+   "text": [
+    "He related to me from Malik, from Sumayy, the freedman of Abu Bakr ibn Abd al-Rahman, from Abu Bakr ibn Abd al-Rahman, from one of the Companions of the Messenger of Allah, may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, ordered the people on his journey in the year of the Conquest to break the fast, and said: “Gain strength for your enemy.” And the Messenger of Allah, may Allah bless him and grant him peace, fasted.",
+    "Abu Bakr said: The one who related it to me said: “I saw the Messenger of Allah, may Allah bless him and grant him peace, at al-Arj pouring water over his head because of thirst or because of the heat.” Then it was said to the Messenger of Allah, may Allah bless him and grant him peace: “Messenger of Allah, a group of the people have fasted because you fasted.” He said: When the Messenger of Allah, may Allah bless him and grant him peace, was at al-Kadid, he called for a cup and drank, and the people broke the fast."
+   ],
+   "notes": [],
+   "source_sha256": "69b5e0c131c082492cd6926044572303bffc4c33d4ea536a76fdddf2d2627907"
+  },
+  "18.23": {
+   "text": [
+    "He related to me from Malik, from Humayd al-Tawil, from Anas ibn Malik, that he said: “We travelled with the Messenger of Allah, may Allah bless him and grant him peace, in Ramadan, and the one fasting did not find fault with the one not fasting, nor the one not fasting with the one fasting.”"
+   ],
+   "notes": [],
+   "source_sha256": "f747c87b8771dfe637958d39b4d702efc9cfb743bda9e252dca7ecd6491d8755"
+  },
+  "18.24": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, from his father, that Hamza ibn Amr al-Aslami said to the Messenger of Allah, may Allah bless him and grant him peace: “Messenger of Allah, I am a man who fasts. Shall I fast on a journey?” The Messenger of Allah, may Allah bless him and grant him peace, said to him: “If you wish, fast, and if you wish, break the fast.”"
+   ],
+   "notes": [],
+   "source_sha256": "2587ba805c7e2d6168e73d77ee9176d0679e98212bca573a5f4f9542ca4bb82d"
+  },
+  "18.25": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar used not to fast on a journey."
+   ],
+   "notes": [],
+   "source_sha256": "54405f408063b97927319ff554a8e4aba9cc9082255183f0de4bd253dbd93922"
+  },
+  "18.26": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he used to travel in Ramadan, and we would travel with him, and Urwa would fast while we did not fast, and he would not order us to fast."
+   ],
+   "notes": [],
+   "source_sha256": "a7c648d597fa8b5cbe734c2148f57e3b9ae8e943ca150450c62676423b4fd87d"
+  },
+  "18.27": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Umar ibn al-Khattab, when he was on a journey in Ramadan and knew that he would enter Medina at the beginning of his day, would enter it fasting. Yahya said: Malik said: “One who is on a journey and knows that he will come in to his family at the beginning of his day, and dawn breaks on him before he enters, enters fasting.” Malik said: “If he intends to set out in Ramadan and dawn breaks on him while he is in his own land, before he sets out, he fasts that day.” Malik said, about a man who arrives from his journey not fasting, and his wife is not fasting, having just become pure from her menstruation in Ramadan: “Her husband may have intercourse with her if he wishes.”"
+   ],
+   "notes": [],
+   "source_sha256": "f7edb00c4497a1fdf61b35d79d254f79b2c30c97c8ce90ea6ca9177763d3c9ce"
+  },
+  "18.28": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Humayd ibn Abd al-Rahman ibn Awf, from Abu Hurayra, that a man broke the fast in Ramadan, and the Messenger of Allah, may Allah bless him and grant him peace, ordered him to make expiation by freeing a slave, or fasting two consecutive months, or feeding sixty poor people. He said: “I do not have the means.” Then a large basket of dates was brought to the Messenger of Allah, may Allah bless him and grant him peace, and he said: “Take this and give it as alms.” He said: “Messenger of Allah, there is no one more in need than I am.” The Messenger of Allah, may Allah bless him and grant him peace, laughed until his eye-teeth showed, and then said: “Eat it.”"
+   ],
+   "notes": [
+    "“A large basket” renders araq, a basket woven of palm leaves."
+   ],
+   "source_sha256": "d53238b1b6fa2193159cd62dca433a7ad4b0e6cf96895d0afc8f32aa5d424e20"
+  },
+  "18.29": {
+   "text": [
+    "He related to me from Malik, from Ata ibn Abdullah al-Khurasani, from Sa'id ibn al-Musayyab, that he said: A Bedouin came to the Messenger of Allah, may Allah bless him and grant him peace, beating his upper chest and tearing out his hair and saying: “The wretch is ruined!” The Messenger of Allah, may Allah bless him and grant him peace, said to him: “What is that?” He said: “I had intercourse with my wife while I was fasting in Ramadan.” The Messenger of Allah, may Allah bless him and grant him peace, said to him: “Are you able to free a slave?” He said: “No.” He said: “Are you able to offer a sacrificial camel?” He said: “No.” He said: “Then sit down.” Then a large basket of dates was brought to the Messenger of Allah, may Allah bless him and grant him peace, and he said: “Take this and give it as alms.” He said: “There is no one more in need than I am.” He said: “Eat it, and fast a day in place of the one in which you did that.” Malik said: Ata said: I asked Sa'id ibn al-Musayyab: “How many dates were in that basket?” He said: “Between fifteen and twenty sa'.” Malik said: I heard the people of knowledge say: “One who breaks the fast on a day when he is making up Ramadan, by having intercourse with his wife during the day or otherwise, does not owe the expiation that is reported from the Messenger of Allah, may Allah bless him and grant him peace, for one who has intercourse with his wife during the day in Ramadan. He owes only the making up of that day.” Malik said: “This is what I like best of what I have heard about it.”"
+   ],
+   "notes": [
+    "“The wretch” renders al-ab'ad, literally “the most remote one”, by which the man means himself.",
+    "A sa' is a measure of volume for dry goods, equal to four mudds."
+   ],
+   "source_sha256": "c7ba6344182998ebab9932dba7a66acc78b08ae2d5f8ce8287566508bd229dd3"
+  },
+  "18.30": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that he used to be cupped while he was fasting. He said: “Then he gave that up afterwards, and when he fasted he would not be cupped until he had broken the fast.”"
+   ],
+   "notes": [],
+   "source_sha256": "00044a5f48874207b13deaa0831752520d9d4c8f8e31c84703298220317beee8"
+  },
+  "18.31": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, that Sa'd ibn Abi Waqqas and Abdullah ibn Umar used to be cupped while they were fasting."
+   ],
+   "notes": [],
+   "source_sha256": "8baca43887067821fe6e05329b596de47ba996ab8b27daff4c4401b29fc19c43"
+  },
+  "18.32": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he used to be cupped while he was fasting, and then he would not break the fast. He said: “I never saw him cupped except when he was fasting.” Malik said: “Cupping is disliked for one who is fasting only out of fear that he will become weak. Were it not for that, it would not be disliked. If a man were cupped in Ramadan and then came through without breaking the fast, I would not think he owed anything, and I would not order him to make up that day on which he was cupped, because cupping is disliked for one who is fasting only because it puts the fast at risk. So one who is cupped and comes through without breaking the fast until evening, I do not think he owes anything, and he does not have to make up that day.”"
+   ],
+   "notes": [],
+   "source_sha256": "9b57e5e22911baa0824cb22c07bb13f2997c941eb11523b94a8685e79fc136c2"
+  },
+  "18.33": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, from his father, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she said: “The day of Ashura was a day that Quraysh used to fast in the time of ignorance, and the Messenger of Allah, may Allah bless him and grant him peace, used to fast it in the time of ignorance. When the Messenger of Allah, may Allah bless him and grant him peace, came to Medina, he fasted it and ordered that it be fasted. Then when Ramadan was made obligatory, that became the obligation, and the day of Ashura was left, so whoever wished fasted it, and whoever wished left it.”"
+   ],
+   "notes": [
+    "“The time of ignorance” renders al-jahiliyya, the time before Islam."
+   ],
+   "source_sha256": "8f292bd60f338f22d6ad0132ddc5d05a409662bb76282cac72f3ea63e19fc223"
+  },
+  "18.34": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Humayd ibn Abd al-Rahman ibn Awf, that he heard Mu'awiya ibn Abi Sufyan on the day of Ashura, in the year in which he made the hajj, saying while he was on the pulpit: “People of Medina, where are your learned men? I heard the Messenger of Allah, may Allah bless him and grant him peace, say of this day: ‘This is the day of Ashura, and fasting it has not been prescribed for you. I am fasting, so whoever wishes, let him fast, and whoever wishes, let him not fast.’”"
+   ],
+   "notes": [],
+   "source_sha256": "4d94e46c8f7140578cddfdcd1d9224c0cc418510cfd7061f156d7ca2c021b267"
+  },
+  "18.35": {
+   "text": [
+    "He related to me from Malik that it had reached him that Umar ibn al-Khattab sent word to al-Harith ibn Hisham: “Tomorrow is the day of Ashura, so fast, and order your family to fast.”"
+   ],
+   "notes": [],
+   "source_sha256": "c1ea09e031c391697e9b52ea20961e1f7b7b17364440f5d408fd6dc1930d9ee4"
+  },
+  "18.36": {
+   "text": [
+    "Yahya related to me, from Malik, from Muhammad ibn Yahya ibn Habban, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, forbade fasting on two days: the day of the breaking of the fast and the day of sacrifice."
+   ],
+   "notes": [],
+   "source_sha256": "e798dfca5702afe27fc0dc41e8732659b3c0ee7b71d1877b873ab227b39f2b19"
+  },
+  "18.37": {
+   "text": [
+    "He related to me from Malik that he heard the people of knowledge say: “There is no harm in fasting perpetually, if one does not fast on the days on which the Messenger of Allah, may Allah bless him and grant him peace, forbade fasting, which are the days of Mina, the day of sacrifice and the day of the breaking of the fast, according to what has reached us.” He said: “That is what I like best of what I have heard about that.”"
+   ],
+   "notes": [],
+   "source_sha256": "44439e4b3302bb66b75cbedc31b785291dbce730c3fd83d9dd2aad5ae51e2a2d"
+  },
+  "18.38": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, forbade joining fasts together. They said: “Messenger of Allah, but you join fasts together.” He said: “I am not as you are. I am given food and given drink.”"
+   ],
+   "notes": [
+    "“Joining fasts together” renders wisal, fasting for two or more days in succession without breaking the fast at night."
+   ],
+   "source_sha256": "e46bbd0a575bf554fbca3adc9e398c5dc33639e29d3efba6ffd632596d6ddaaf"
+  },
+  "18.39": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Beware of joining fasts together! Beware of joining fasts together!” They said: “But you join fasts together, Messenger of Allah.” He said: “I am not as you are. I spend the night with my Lord giving me food and giving me drink.”"
+   ],
+   "notes": [],
+   "source_sha256": "4368a83d7ee10e4d884346f54d756b1c303b16cec829190dcd256ef44bcaf333"
+  },
+  "18.40": {
+   "text": [
+    "Yahya related to me: I heard Malik say: “The best that I have heard about one who is obliged to fast two consecutive months, for killing by mistake or for zihar, and then an illness befalls him that overcomes him and interrupts his fasting, is that if he recovers from his illness and is strong enough to fast, he may not delay it, and he builds on what he has already fasted. Likewise the woman who is obliged to fast for killing a person by mistake: if she menstruates in the midst of her fasting, then when she becomes pure she does not delay the fasting, and she builds on what she has fasted. No one who is obliged to fast two consecutive months according to the Book of Allah may break the fast except for a cause: illness or menstruation. He may not travel and then break the fast.” Malik said: “This is the best that I have heard about that.”"
+   ],
+   "notes": [
+    "Zihar is a husband's declaring his wife to be to him like his mother's back, which makes her forbidden to him until he makes an expiation.",
+    "The Arabic opens “Yahya related to me, and I heard Malik say”."
+   ],
+   "source_sha256": "f44888fb69869a665f1047a7fb4fd968d1ac7e731a66f1217262ac36fee7dd85"
+  },
+  "18.41": {
+   "text": [
+    "Yahya said: I heard Malik say: “What I have heard from the people of knowledge is that when a sick person is struck by an illness with which fasting is hard for him and wearies him and takes its toll on him, he may break the fast. Likewise the sick person for whom standing in the prayer has become severe and has taken its toll on him; and Allah knows better than the servant what excuse there is in that, and some of that cannot be fully described. When it reaches that point, he prays sitting. The religion of Allah is ease. Allah has given an allowance to the traveller to break the fast on a journey, and he is stronger for fasting than the sick person. Allah the Exalted said in His Book: ‘Whoever among you is sick or on a journey, then a number of other days’ [al-Baqara: 184]. So Allah has given an allowance to the traveller to break the fast on a journey, and he is stronger for fasting than the sick person. This is what I like best of what I have heard, and it is the practice on which there is agreement.”"
+   ],
+   "notes": [
+    "The clause about the servant's excuse is obscure and is translated literally."
+   ],
+   "source_sha256": "94247d48b81576bb52c546948b5b16483b9c0d5e43071acf6475caa55d1c66cd"
+  },
+  "18.42": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him from Sa'id ibn al-Musayyab that he was asked about a man who vowed to fast a month: may he fast voluntarily? Sa'id said: “Let him begin with the vow before he fasts voluntarily.” Malik said: The like of that has reached me from Sulayman ibn Yasar. Malik said: “One who dies owing a vow, of a slave to be freed, or fasting, or alms, or a sacrificial camel, and makes a bequest that it be fulfilled on his behalf from his property: the alms and the sacrificial camel come out of his third, and it is given precedence over his other bequests, except what is like it. That is because what is obligatory on him, of vows and other things, is not like what he does voluntarily and is not obligatory. That is placed in his third specifically, and not in his whole estate, because if that were allowed him from his whole estate, the dying man would put off such matters that are obligatory on him until, when death came to him and the property became his heirs', he would name things like these, which no claimant had been demanding from him. So if that were allowed him, he would put off these things until, at his death, he named them, and they might take up all his property. So that is not for him.”"
+   ],
+   "notes": [
+    "“His third” is the third of the estate, within which a dying person may make bequests."
+   ],
+   "source_sha256": "6e35053a476c6b9a53c7f1ae28cd07f906d6f65db56fc9325a2c464a63573570"
+  },
+  "18.43": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abdullah ibn Umar used to be asked: “May anyone fast on behalf of anyone, or may anyone pray on behalf of anyone?” and he would say: “No one fasts on behalf of anyone, and no one prays on behalf of anyone.”"
+   ],
+   "notes": [],
+   "source_sha256": "9227a5dcc9d1cd69fd9b825af1ec00c7bb3f5f39d20fac3808d97ef2f800a43a"
+  },
+  "18.44": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from his brother Khalid ibn Aslam, that Umar ibn al-Khattab broke the fast one day in Ramadan on a cloudy day, thinking that evening had come and the sun had set. Then a man came to him and said: “Commander of the Believers, the sun has come out.” Umar said: “The matter is easy, and we did our best.” Malik said: By his words “the matter is easy” he means making up the day, as we see it, and Allah knows best, and the lightness of its burden and its ease. He is saying: We fast a day in its place."
+   ],
+   "notes": [],
+   "source_sha256": "7601f77cdb56a700ebc369ce0fde8cc3396968e2d5cc80036283cfea148721a8"
+  },
+  "18.45": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar used to say: “One who did not fast Ramadan, because of illness or on a journey, fasts to make it up consecutively.”"
+   ],
+   "notes": [],
+   "source_sha256": "2d99810c90f78b7c76b4929a988f20f5e3a33a2ce991f83ea80a1863cde86769"
+  },
+  "18.46": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, that Abdullah ibn Abbas and Abu Hurayra differed about making up Ramadan. One of them said: “It may be separated,” and the other said: “It may not be separated.” I do not know which of them said: “It may be separated.”"
+   ],
+   "notes": [],
+   "source_sha256": "7a7920a236fdab89f58853a12b28cca8a2694f920373ed44ea31c3eb4400aad8"
+  },
+  "18.47": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that he used to say: “One who makes himself vomit while he is fasting must make it up, and one who is overcome by vomiting does not have to make it up.”"
+   ],
+   "notes": [],
+   "source_sha256": "0f779c35a5901375f2987ae958d87014b10911620e86e3cc084caf0114688c2c"
+  },
+  "18.48": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he heard Sa'id ibn al-Musayyab being asked about making up Ramadan. Sa'id said: “I prefer that the making up of Ramadan not be separated, and that it be done one day after another.” Yahya said: I heard Malik say, about one who separates the making up of Ramadan: “He does not have to repeat it, and that suffices him. What I prefer is that he do it consecutively.” Malik said: “One who eats or drinks in Ramadan, inattentively or forgetfully, or in any fast that is obligatory on him, must make up a day in its place.”"
+   ],
+   "notes": [],
+   "source_sha256": "04ba5d1dc6ab9f173b231c36f59336a551283e43a372cb8fc4067c34d9aa48dd"
+  },
+  "18.49": {
+   "text": [
+    "He related to me from Malik, from Humayd ibn Qays al-Makki, that he told him and said: I was with Mujahid while he was circling the House, and a person came to him and asked him about the fasting of the days of expiation: are they consecutive, or may he break them up? Humayd said: I said to him: “Yes, he may break them up if he wishes.” Mujahid said: “He does not break them up, for in the reading of Ubayy ibn Ka'b it is ‘three consecutive days’.” Malik said: “I prefer that whatever Allah has named in the Quran be fasted consecutively.” Malik was asked about a woman who begins the day fasting in Ramadan and then discharges a gush of fresh blood outside the time of her menstruation. Then she waits until evening to see the like of that, and she sees nothing. Then on another day she begins the day and discharges another gush, which is less than the first. Then that stops for her some days before her menstruation. Malik was asked: “What does she do about her fasting and her prayer?” Malik said: “That blood is part of menstruation. When she sees it, let her break the fast, and let her make up what she did not fast. When the blood leaves her, let her perform the full washing and fast.” He was asked about one who becomes a Muslim on the last day of Ramadan: does he have to make up all of Ramadan, or is he obliged to make up the day on which he became a Muslim? He said: “He does not have to make up what has passed. He only begins fasting in what lies ahead. I prefer that he make up the day on which he became a Muslim.”"
+   ],
+   "notes": [],
+   "source_sha256": "d474596ba43d788f7040e03f0f6959cc96aaeed835cacca81bc71027aee8ce78"
+  },
+  "18.50": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, that A'isha and Hafsa, the wives of the Prophet, may Allah bless him and grant him peace, began the day fasting voluntarily, and food was given to them as a gift, and they broke their fast with it. Then the Messenger of Allah, may Allah bless him and grant him peace, came in to them. A'isha said: Hafsa said, getting ahead of me in speaking - and she was her father's daughter - “Messenger of Allah, A'isha and I began the day fasting voluntarily, and food was given to us as a gift, and we broke our fast with it.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Make up another day in its place.” Yahya said: I heard Malik say: “One who eats or drinks inattentively or forgetfully in a voluntary fast does not have to make it up. Let him complete his day in which he ate or drank while fasting voluntarily, and not break its fast. One who is befallen by something that interrupts his fast while he is fasting voluntarily does not have to make it up, if he broke the fast only for an excuse, not breaking it deliberately. Nor do I think he has to make up a voluntary prayer if he interrupted it because of something breaking his purity that he could not hold back, for which ablution is needed.” Malik said: “A man ought not to enter into any righteous deed, prayer, fasting, hajj and such righteous deeds as people do voluntarily, and then interrupt it before he completes it according to its sunna: when he has said ‘Allah is greater’, he does not leave until he has prayed two rak'as; when he fasts, he does not break the fast until he completes the fast of his day; when he has entered ihram, he does not turn back until he completes his hajj; and when he has begun circling the House, he does not interrupt it until he completes his seven circuits. He ought not to leave any of this, once he has entered into it, until he has carried it through, except for something that befalls him of what befalls people, of illnesses for which they are excused and matters for which they are excused. That is because Allah, the Blessed and Exalted, says in His Book: ‘And eat and drink until the white thread becomes distinct to you from the black thread of the dawn; then complete the fast until the night’ [al-Baqara: 187]. So he must complete the fast, as Allah said. And Allah the Exalted said: ‘And complete the hajj and the umra for Allah’ [al-Baqara: 196]. So if a man entered ihram for a voluntary hajj, having already performed the obligatory one, he would not be allowed to abandon the hajj after entering into it and turn back from the road out of ihram. Everyone who enters into a voluntary act must complete it once he has entered into it, just as he completes the obligatory one. This is the best that I have heard.”"
+   ],
+   "notes": [
+    "A rak'a is one cycle of the prayer; ihram is the consecrated state of a pilgrim; the umra is the lesser pilgrimage."
+   ],
+   "source_sha256": "eeba92558980c1f3881c7b36ccc8e5f71acbda68a4b8c6b54c1679ed19a4dd18"
+  },
+  "18.51": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Anas ibn Malik grew old until he was not able to fast, and he used to pay a ransom. Malik said: “I do not consider that obligatory, but I prefer that he do it if he is able to. Whoever pays a ransom feeds, in place of each day, one mudd by the mudd of the Prophet, may Allah bless him and grant him peace.”"
+   ],
+   "notes": [
+    "A mudd is a measure of volume, a quarter of a sa'."
+   ],
+   "source_sha256": "c70d8ad445549fcf6e1e3537028fd4a5be9c74cdfad09413c14c7bc478341c11"
+  },
+  "18.52": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abdullah ibn Umar was asked about a pregnant woman who fears for her child and for whom fasting has become hard. He said: “She breaks the fast and feeds a poor person in place of each day, one mudd of wheat by the mudd of the Prophet, may Allah bless him and grant him peace.” Malik said: “The people of knowledge consider that she must make it up, as Allah, the Mighty and Majestic, said: ‘Whoever among you is sick or on a journey, then a number of other days’ [al-Baqara: 184], and they consider that to be an illness among illnesses, together with the fear for her child.”"
+   ],
+   "notes": [],
+   "source_sha256": "bec9d8c0492bc4b560962a63cbee62f062cef28f5f7fe739d30be2ca9ae37c91"
+  },
+  "18.53": {
+   "text": [
+    "He related to me from Malik, from Abd al-Rahman ibn al-Qasim, from his father, that he used to say: “One who has days of Ramadan to make up and does not make them up, though he is strong enough to fast them, until another Ramadan comes, feeds a poor person in place of each day, one mudd of wheat, and besides that he must make them up.” He related to me from Malik that the like of that had reached him from Sa'id ibn Jubayr."
+   ],
+   "notes": [],
+   "source_sha256": "1a3f5a3f724a0ad7d9f5592c21543332d1cc18c733fb0f70ce22b2a5b764ed75"
+  },
+  "18.54": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Abu Salama ibn Abd al-Rahman, that he heard A'isha, the wife of the Prophet, may Allah bless him and grant him peace, say: “I would have fasting from Ramadan owing, and I would not be able to fast it until Sha'ban came.”"
+   ],
+   "notes": [],
+   "source_sha256": "e598b6a1050fd620dbf1ec000cfc827168b3fc7487c9200374f97c164049e008"
+  },
+  "18.55": {
+   "text": [
+    "Yahya related to me, from Malik, that he heard the people of knowledge forbidding the fasting of the day of Sha'ban about which there is doubt, if by it one intends the fast of Ramadan. They consider that one who fasted it without a sighting, and then firm proof came that it was part of Ramadan, must make it up. They see no harm in fasting it voluntarily. Malik said: “This is the practice among us and what I found the people of knowledge in our city following.”"
+   ],
+   "notes": [],
+   "source_sha256": "2303689bd73e1ffd523aa35913169698b9c56e3ee96a837cdbadfde7f0dc4ab5"
+  },
+  "18.56": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Nadr, the freedman of Umar ibn Ubaydullah, from Abu Salama ibn Abd al-Rahman, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she said: “The Messenger of Allah, may Allah bless him and grant him peace, used to fast until we said that he would not break the fast, and he would not fast until we said that he would not fast. I never saw the Messenger of Allah, may Allah bless him and grant him peace, complete the fast of a month except Ramadan, and I did not see him fast more in any month than in Sha'ban.”"
+   ],
+   "notes": [],
+   "source_sha256": "2c605b85a26f0288f0aae2e72e7bb63b8c5946e99e66ac68f51a4530e5f07d92"
+  },
+  "18.57": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Fasting is a shield. So when one of you is fasting, let him not speak obscenely and not behave ignorantly. If a man fights him or reviles him, let him say: ‘I am fasting, I am fasting.’”"
+   ],
+   "notes": [],
+   "source_sha256": "d44a3242d8fb53a88116d947439ab3a9893c2efad1f3a6b91b9121f770696240"
+  },
+  "18.58": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “By the One in whose hand my soul is, he only leaves his desire, his food and his drink for My sake. So fasting is Mine, and I give the reward for it. Every good deed is rewarded with ten of its like, up to seven hundred times over, except fasting: it is Mine, and I give the reward for it.”"
+   ],
+   "notes": [
+    "After the oath the words pass, without any marking in the Arabic, into speech in the first person of Allah about the one who fasts.",
+    "The word “rewarded” is supplied."
+   ],
+   "source_sha256": "2f9a56fe5e8dc7190535b845de679648078cd210b914567d1a6161513417551e"
+  },
+  "18.59": {
+   "text": [
+    "He related to me from Malik, from his paternal uncle Abu Suhayl ibn Malik, from his father, from Abu Hurayra, that he said: “When Ramadan comes in, the gates of the Garden are opened, the gates of the Fire are locked, and the devils are put in chains.”"
+   ],
+   "notes": [],
+   "source_sha256": "3b56ebfb226977c0ab8d2c3c96052cc5782bc59ce87ff8982132788d55da223f"
+  },
+  "18.60": {
+   "text": [
+    "He related to me from Malik that he heard that the people of knowledge do not dislike the tooth-stick for one who is fasting in Ramadan at any hour of the day, neither at its beginning nor at its end. “And I have not heard any of the people of knowledge disliking that or forbidding it.” Yahya said: I heard Malik say, about fasting six days after the breaking of the fast of Ramadan, that he had not seen any of the people of knowledge and understanding fasting them. “That has not reached me from any of the early generations. The people of knowledge dislike that, and they fear that it would become an innovation, and that ignorant and coarse people would join to Ramadan what is not part of it, if they saw an allowance for that among the people of knowledge and saw them doing it.” Yahya said: I heard Malik say: “I have not heard any of the people of knowledge and understanding, or anyone whose example is followed, forbidding the fasting of Friday. Fasting it is good. I have seen one of the people of knowledge fasting it, and I think that he used to seek it out.”"
+   ],
+   "notes": [
+    "The Arabic passes between reported speech about Malik and his own words in the first person; the quotation marks follow that shift."
+   ],
+   "source_sha256": "2ae79b9571859c745c146a1ac79ef7bbe749c265be0e82ba0e6bd9a96300d9e2"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

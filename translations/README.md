@@ -10,7 +10,9 @@ No published translation could be copied. Aisha Bewley's and Muhammad Rahimuddin
 
 ## Coverage
 
-Book 1 of 61, as a pilot: 30 of 1,891 reports and passages, in both languages. Run `python3 scripts/translations.py` for the current count.
+All 61 books: 1,891 reports and passages, in both languages, about 240,000 English and 197,000 Russian words with 982 translator's notes. Run `python3 scripts/translations.py` for the current count.
+
+Book 1 was translated first, as a pilot. Books 2 to 61 were translated on 2026-12-24 in 92 pieces of up to 2,600 Arabic words, by 27 separate runs of the same model working from one written brief. Each run saw only its own pieces, so the wording of a rarer term or name can differ from one book to another. A sample of six reports was read against the Arabic afterwards; the rest has been checked for form only.
 
 ## Layout
 
@@ -25,6 +27,8 @@ Book 1 of 61, as a pilot: 30 of 1,891 reports and passages, in both languages. R
 - The blessing on the Prophet is translated every time it occurs: "may Allah bless him and grant him peace", «да благословит его Аллах и приветствует».
 - The five prayers are named by their times: dawn, noon, afternoon, sunset and night.
 - The divine name is kept as "Allah" in English and «Аллах» in Russian, as in the Quran translations of the reader this library serves.
+- Where the Beirut file keeps a printed page number or a metre label as a paragraph of its own, the translation keeps it in the same place, as "[p. 111]".
+- A term kept in Arabic (mukatab, qirad, li'an) is explained in a note at its first use in a piece.
 - Names are transliterated without diacritics. A name is a spelling, as in the Arabic. No person is identified.
 - A word that the translator supplied, or a reading that the unvowelled Arabic leaves open, is recorded in a note on that report.
 - Square brackets are used only where the Beirut file has them, such as a reference to the Quran.

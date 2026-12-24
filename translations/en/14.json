@@ -1,0 +1,129 @@
+{
+ "book": 14,
+ "language": "en",
+ "title": "The Book of the Qibla",
+ "chapters": {
+  "1": "The prohibition of facing the qibla while a person is relieving himself",
+  "2": "The allowance to face the qibla for urine or excrement",
+  "3": "The prohibition of spitting in the direction of the qibla",
+  "4": "What has come down about the qibla",
+  "5": "What has come down about the mosque of the Prophet, may Allah bless him and grant him peace",
+  "6": "What has come down about women going out to the mosques"
+ },
+ "reports": {
+  "14.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Ishaq ibn Abdullah ibn Abi Talha, from Rafi ibn Ishaq, a freedman of the family of al-Shifa, who used to be called the freedman of Abu Talha, that he heard Abu Ayyub al-Ansari, the Companion of the Messenger of Allah, may Allah bless him and grant him peace, say while he was in Egypt: “By Allah, I do not know what to do with these privies, when the Messenger of Allah, may Allah bless him and grant him peace, said: ‘When one of you goes to relieve himself or to urinate, let him not face the qibla nor turn his back to it with his private parts.’”"
+   ],
+   "notes": [
+    "The qibla is the direction of prayer, towards the Ka'ba."
+   ],
+   "source_sha256": "241afa90af81bb8955fac849400428e2fcdfcfffba6681315c139f337484d62b"
+  },
+  "14.2": {
+   "text": [
+    "He related to me from Malik, from Nafi, from a man of the Ansar, that the Messenger of Allah, may Allah bless him and grant him peace, forbade facing the qibla for excrement or urine."
+   ],
+   "notes": [],
+   "source_sha256": "20b3adfc8805b6d7d36739816c7484a88b2623b588033e6fc408887daa04fb33"
+  },
+  "14.3": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Muhammad ibn Yahya ibn Habban, from his paternal uncle Wasi ibn Habban, from Abdullah ibn Umar, that he used to say: “Some people say: ‘When you sit to relieve yourself, do not face the qibla or Jerusalem.’” Abdullah said: “I once climbed onto the roof of a house of ours, and I saw the Messenger of Allah, may Allah bless him and grant him peace, on two bricks, facing Jerusalem, relieving himself.” Then he said: “Perhaps you are one of those who pray on their haunches.” He said: I said: “I do not know, by Allah.” Malik said: “He means one who prostrates without lifting himself off the ground, prostrating while he clings to the ground.”"
+   ],
+   "notes": [
+    "“Jerusalem” renders Bayt al-Maqdis, “the Holy House”."
+   ],
+   "source_sha256": "b469aff56f01375de24e8589fb91c757679c16588148a33b6c0eda362fb4034b"
+  },
+  "14.4": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of Allah, may Allah bless him and grant him peace, saw spittle on the wall of the qibla and scraped it off. Then he turned to the people and said: “When one of you is praying, let him not spit in front of his face, for Allah, the Blessed and Exalted, is in front of his face when he prays.”"
+   ],
+   "notes": [],
+   "source_sha256": "1b33110549dcf6c272db1b198b8f2273003c67020a5c8db43dfa6fd70decfd34"
+  },
+  "14.5": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, saw on the wall of the qibla spittle, or mucus, or phlegm, and scraped it off."
+   ],
+   "notes": [],
+   "source_sha256": "6891d43b4a8eb528b8cf74910ab80e9a120babf973e6e24593ec067116420baf"
+  },
+  "14.6": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Dinar, from Abdullah ibn Umar, that he said: While the people were at Quba in the dawn prayer, someone came to them and said: “Quran was sent down to the Messenger of Allah, may Allah bless him and grant him peace, tonight, and he has been commanded to face the Ka'ba, so face it.” Their faces were towards Syria, and they turned round towards the Ka'ba."
+   ],
+   "notes": [
+    "The unvowelled Arabic of “so face it” can also be read as a report, “and they faced it”."
+   ],
+   "source_sha256": "03ceed669a14196945a930d96742181843c4978f3bc80bbe91ec2a10530da135"
+  },
+  "14.7": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Sa'id ibn al-Musayyab, that he said: “The Messenger of Allah, may Allah bless him and grant him peace, prayed towards Jerusalem for sixteen months after he came to Medina. Then the qibla was changed two months before Badr.”"
+   ],
+   "notes": [],
+   "source_sha256": "8c08e8d4d435e8d09489da061e74df6643ef889d5891f7ef614b0bab0f76a02d"
+  },
+  "14.8": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Umar ibn al-Khattab said: “What is between the east and the west is a qibla, when one turns towards the House.”"
+   ],
+   "notes": [],
+   "source_sha256": "61cd5ec092f673ed9a34daaa35445b08c08afdb93df781e1c9134c5d5c4a1bc2"
+  },
+  "14.9": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Rabah and Ubaydullah ibn Abi Abdullah, from Abu Abdullah Salman al-Agharr, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “A prayer in this mosque of mine is better than a thousand prayers in any other, except the Sacred Mosque.”"
+   ],
+   "notes": [],
+   "source_sha256": "c491000f683ec1feacfe5bdb340ddefa43cd9b9c3d61d1bd80cb0c26c2ec86b2"
+  },
+  "14.10": {
+   "text": [
+    "He related to me from Malik, from Khubayb ibn Abd al-Rahman, from Hafs ibn Asim, from Abu Hurayra, or from Abu Sa'id al-Khudri, that the Messenger of Allah, may Allah bless him and grant him peace, said: “What is between my house and my pulpit is one of the meadows of the Garden, and my pulpit is upon my Basin.”"
+   ],
+   "notes": [
+    "“Pulpit” renders minbar, the raised stand in the mosque from which the sermon is given."
+   ],
+   "source_sha256": "f90273477e3355d61eca8b81301ce7dc50062597cbdc4834b7799ed349d0dcb9"
+  },
+  "14.11": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abi Bakr, from Abbad ibn Tamim, from Abdullah ibn Zayd al-Mazini, that the Messenger of Allah, may Allah bless him and grant him peace, said: “What is between my house and my pulpit is one of the meadows of the Garden.”"
+   ],
+   "notes": [],
+   "source_sha256": "ad21a87d6f997facb6a6d5363ac6dffa626af9e1c8302540aee0b52333d33a59"
+  },
+  "14.12": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him from Abdullah ibn Umar that he said: The Messenger of Allah, may Allah bless him and grant him peace, said: “Do not keep the handmaids of Allah from the mosques of Allah.”"
+   ],
+   "notes": [],
+   "source_sha256": "b6425cdcaff8bb11a4fcda006be5490a47b20e79be15074dddd7262f6660b7dc"
+  },
+  "14.13": {
+   "text": [
+    "He related to me from Malik that it had reached him from Busr ibn Sa'id that the Messenger of Allah, may Allah bless him and grant him peace, said: “When one of you women attends the night prayer, let her not touch perfume.”"
+   ],
+   "notes": [],
+   "source_sha256": "d3f6cbf0ed4f052b0242fd5b87a4baed9be944b85863f037769e8e808f5108c9"
+  },
+  "14.14": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Atika bint Zayd ibn Amr ibn Nufayl, the wife of Umar ibn al-Khattab, that she used to ask Umar ibn al-Khattab for permission to go to the mosque, and he would be silent, and she would say: “By Allah, I will go out unless you forbid me.” And he would not forbid her."
+   ],
+   "notes": [],
+   "source_sha256": "266dcd117bc22461d0d3500b4b6bb010568f140d19bbcd0d5b6e97cf0d3af116"
+  },
+  "14.15": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Amra bint Abd al-Rahman, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she said: “Had the Messenger of Allah, may Allah bless him and grant him peace, lived to see what women have newly begun to do, he would have kept them from the mosques, as the women of the Children of Israel were kept from them.” Yahya ibn Sa'id said: I said to Amra: “Were the women of the Children of Israel kept from the mosques?” She said: “Yes.”"
+   ],
+   "notes": [],
+   "source_sha256": "eaeee9f449508014bc50295b9d9025c6f7e9639b79c15e645ea203ab2d2ca840"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

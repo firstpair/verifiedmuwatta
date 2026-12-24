@@ -23,5 +23,6 @@ State on 2026-12-23 (America/Los_Angeles), Capitola.
 
 - A reading of the 3,530 differences of wording between the two printings, and a statement in Lean of what the alignment says. Comparison with the other two transmissions and with the page scans.
 - Name identities for the 526 link spellings. An audit of `scripts/chains.py` report by report.
-- Translation of books 2 to 61. No published English or Russian translation has reuse terms, so on 2026-12-23 the user chose a new machine translation into both, kept under `translations/` and checked by `scripts/translations.py`. Book 1 is the pilot, waiting for the user's judgment before the rest. No scholar has reviewed it.
+- A review of the translation. No published English or Russian translation has reuse terms, so on 2026-12-23 the user chose a new machine translation into both, kept under `translations/` and checked by `scripts/translations.py`. All 61 books were done by 2026-12-24. No scholar has reviewed it, and terms were not harmonised across books (Russian has both «Шам» and «Сирия», for one).
+- The parser leaves residue that the translators met: 13 chapter headings carry a markup token such as `ms076`, a few reports hold a printed page number as a paragraph of its own (5.18, 20.255, 21.41, 31.77), 49.15 has a stray numeral, and 36.c40.u1 is the first word of the next report's chain. Fixing these changes the index and so the Lean and AnTT text statements of those books.
 - A byte comparison of the witness files with the Zenodo release archive.

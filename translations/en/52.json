@@ -1,0 +1,64 @@
+{
+ "book": 52,
+ "language": "en",
+ "title": "The Book of Dreams",
+ "chapters": {
+  "1": "What has come down about dreams",
+  "2": "What has come down about nard"
+ },
+ "reports": {
+  "52.1": {
+   "text": [
+    "He related to me from Malik, from Ishaq ibn Abdullah ibn Abi Talha al-Ansari, from Anas ibn Malik, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The good dream of the righteous man is one part of forty-six parts of prophethood.” He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, from the Messenger of Allah, may Allah bless him and grant him peace, the like of that."
+   ],
+   "notes": [],
+   "source_sha256": "0f1972d1b2e5b19811af1e9bac1ae8ca6d494026224592c93eb01c59135b19f1"
+  },
+  "52.2": {
+   "text": [
+    "He related to me from Malik, from Ishaq ibn Abdullah ibn Abi Talha, from Zufar ibn Sa'sa'a, from his father, from Abu Hurayra, that when the Messenger of Allah, may Allah bless him and grant him peace, turned away from the early morning prayer, he used to say: “Did any of you see a dream last night?” and he used to say: “Nothing of prophethood will remain after me except the righteous dream.”"
+   ],
+   "notes": [],
+   "source_sha256": "60e01078afba959820b296ad70d97bd86fac2630144dc2c831914f98322b916d"
+  },
+  "52.3": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Nothing of prophethood will remain after me except the bearers of good tidings.” They said: “What are the bearers of good tidings, Messenger of Allah?” He said: “The righteous dream that the righteous man sees, or that is seen for him: one part of forty-six parts of prophethood.”"
+   ],
+   "notes": [],
+   "source_sha256": "a4f1145a226ba5d87d86b8979fc8a8a741296e647b0c7907cba1daf20afd2e36"
+  },
+  "52.4": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from Abu Salama ibn Abd al-Rahman, that he said: I heard Abu Qatada ibn Rib'i say: I heard the Messenger of Allah, may Allah bless him and grant him peace, say: “The righteous dream is from Allah, and the bad dream is from Satan. So when one of you sees something he dislikes, let him spit lightly to his left three times when he wakes up, and let him seek refuge in Allah from its evil; then it will not harm him, if Allah wills.” Abu Salama said: “I used to see dreams that weighed on me more heavily than a mountain, but once I had heard this report I no longer worried about them.”"
+   ],
+   "notes": [],
+   "source_sha256": "c59953227c8c18c779879f5792afb5457c8f8d1c11552c09dcfcdfc3fe7bb08c"
+  },
+  "52.5": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he used to say about this verse, ‘For them are good tidings in the life of this world and in the hereafter’ [Yunus: 64]; he said: “It is the righteous dream that the righteous man sees, or that is seen for him.”"
+   ],
+   "notes": [],
+   "source_sha256": "b272323ab28dfd9747d8a16f55ff6d5f40b86574ff4c0ff6ded557ca668334df"
+  },
+  "52.6": {
+   "text": [
+    "He related to me from Malik, from Musa ibn Maysara, from Sa'id ibn Abi Hind, from Abu Musa al-Ash'ari, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever plays nard has disobeyed Allah and His Messenger.”",
+    "He related to me from Malik, from Alqama ibn Abi Alqama, from his mother, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that it reached her that the people of a household in her house, who were lodgers in it, had a nard set with them. She sent word to them: “If you do not get it out, I will put you out of my house,” and she condemned them for that."
+   ],
+   "notes": [
+    "Nard is a board game played with dice, the forerunner of backgammon."
+   ],
+   "source_sha256": "ae50fbd89347b0adfea9dcd6a5cf1418cc7a84b50071025dc21f4858e25963e7"
+  },
+  "52.7": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that when he found one of his family playing nard, he would strike him and break it. Yahya said: I heard Malik say: “There is no good in chess,” and he disliked it. I heard him express dislike of playing it and other vain things, and he would recite this verse: ‘And what is there after the truth but error?’ [Yunus: 32]."
+   ],
+   "notes": [],
+   "source_sha256": "cdca3279e4d5f680a0f3c8e53d3ebafe6f6fc87bf8e17b500f07c5b4815e8c0f"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

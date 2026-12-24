@@ -1,0 +1,68 @@
+{
+ "book": 26,
+ "language": "en",
+ "title": "The Book of the Aqiqa",
+ "chapters": {
+  "1": "What has come down about the aqiqa",
+  "2": "The practice in the aqiqa"
+ },
+ "reports": {
+  "26.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from a man of the Banu Damra, from his father, that he said: The Messenger of Allah, may Allah bless him and grant him peace, was asked about the aqiqa. He said: “I do not like undutifulness,” as though he disliked only the name, and he said: “Whoever has a child born to him and would like to offer a sacrifice for his child, let him do so.”"
+   ],
+   "notes": [
+    "The aqiqa is the animal slaughtered for a newborn child.",
+    "“Undutifulness” renders uquq, the breaking of ties with one's parents, a word from the same root as aqiqa; this is why the name was disliked."
+   ],
+   "source_sha256": "68edb1cf39ad1c15bc287b827ed638fcf499ef38f1abf7004596e88904ace3a5"
+  },
+  "26.2": {
+   "text": [
+    "He related to me from Malik, from Ja'far ibn Muhammad, from his father, that he said: “Fatima, the daughter of the Messenger of Allah, may Allah bless him and grant him peace, weighed the hair of Hasan and Husayn, and of Zaynab and Umm Kulthum, and gave the weight of that in silver as alms.”"
+   ],
+   "notes": [],
+   "source_sha256": "82f668c04c9fb86125181652669455cbb2349933662ed0e28a859389f4e80398"
+  },
+  "26.3": {
+   "text": [
+    "He related to me from Malik, from Rabi'a ibn Abi Abd al-Rahman, from Muhammad ibn Ali ibn al-Husayn, that he said: “Fatima, the daughter of the Messenger of Allah, may Allah bless him and grant him peace, weighed the hair of Hasan and Husayn and gave its weight in silver as alms.”"
+   ],
+   "notes": [],
+   "source_sha256": "ce1a4db90f0ffe50719145451245bbd8b321f0c00e69aa7899d98159120f258b"
+  },
+  "26.4": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, that none of the family of Abdullah ibn Umar asked him for an aqiqa without his giving it to him, and he used to make the aqiqa for his children with a sheep each, for the males and the females."
+   ],
+   "notes": [],
+   "source_sha256": "58b22839bf3561decbb8084165021bb31c41519b861b2cbdd4fc3fe44b5577c8"
+  },
+  "26.5": {
+   "text": [
+    "He related to me from Malik, from Rabi'a ibn Abi Abd al-Rahman, from Muhammad ibn Ibrahim ibn al-Harith al-Taymi, that he said: I heard my father say: “The aqiqa is recommended, even if it is with a sparrow.”"
+   ],
+   "notes": [
+    "The word “say” is supplied. The unvowelled Arabic can also be read: “I heard my father recommending the aqiqa, even with a sparrow.”"
+   ],
+   "source_sha256": "37c135438ddf1897300f4c3c0cc8625b7b7d6eee83c182487f1623c16721423a"
+  },
+  "26.6": {
+   "text": [
+    "He related to me from Malik that it had reached him that an aqiqa was made for Hasan and Husayn, the two sons of Ali ibn Abi Talib."
+   ],
+   "notes": [],
+   "source_sha256": "23840385ed22b115a01b64e51da8fea1d527f3ca2dc6c9261de034dc72440b7d"
+  },
+  "26.7": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, that his father Urwa ibn al-Zubayr used to make the aqiqa for his children, the males and the females, with a sheep each. Malik said: “The practice among us concerning the aqiqa is that whoever makes it makes it for his children with a sheep each, the males and the females. The aqiqa is not obligatory, but it is recommended to act on it, and it is one of the things that people among us have never ceased to do. Whoever makes the aqiqa for his child, it has the same standing as the rites and the festival sacrifices: a one-eyed animal is not allowed in it, nor an emaciated one, nor one with a broken limb, nor a sick one. Nothing of its meat is sold, nor its hide. Its bones are broken, and its people eat of its meat and give alms from it, and the child is not touched with any of its blood.”"
+   ],
+   "notes": [
+    "The words “with a broken limb” render one Arabic word, “broken”."
+   ],
+   "source_sha256": "b90b3b24d89b33b7eebe334a0551b2aff2fec65ac14ae75d9108853ae3c51d49"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

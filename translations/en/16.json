@@ -1,0 +1,469 @@
+{
+ "book": 16,
+ "language": "en",
+ "title": "The Book of Funerals",
+ "chapters": {
+  "1": "Washing the dead",
+  "2": "What has come down about the shroud of the dead",
+  "3": "Walking in front of the bier",
+  "4": "The prohibition of following the bier with fire",
+  "5": "Saying “Allah is greatest” over the dead",
+  "6": "What the one who prays over the dead says",
+  "7": "The funeral prayer after the dawn prayer until it grows light, and after the afternoon prayer until the sun turns yellow",
+  "8": "The funeral prayer in the mosque",
+  "9": "The funeral prayer, gathered together",
+  "10": "What has come down about burying the dead",
+  "11": "Standing for funerals and sitting on graves",
+  "12": "The prohibition of weeping over the dead",
+  "13": "Looking to Allah for the reward in misfortune",
+  "14": "Looking to Allah for the reward in misfortune, gathered together",
+  "15": "What has come down about robbing graves",
+  "16": "Funerals, gathered together"
+ },
+ "reports": {
+  "16.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Ja'far ibn Muhammad, from his father, that the Messenger of Allah, may Allah bless him and grant him peace, was washed in a shirt."
+   ],
+   "notes": [],
+   "source_sha256": "498e25d7d224812d6ce3c7bb296ca7a9922cbcc9caeeab4d40672f5f293e1bb6"
+  },
+  "16.2": {
+   "text": [
+    "He related to me from Malik, from Ayyub ibn Abi Tamima al-Sakhtiyani, from Muhammad ibn Sirin, from Umm Atiyya al-Ansariyya, who said: The Messenger of Allah, may Allah bless him and grant him peace, came in to us when his daughter died and said: “Wash her three times, or five, or more than that if you see fit, with water and lote-tree leaves, and in the last put camphor, or some camphor. When you have finished, let me know.” She said: When we had finished we let him know, and he gave us his waist-wrapper and said: “Wrap her in it next to her body.” By “his waist-wrapper” she means his lower garment."
+   ],
+   "notes": [
+    "The last sentence explains one Arabic word for the garment (haqw) by a commoner one (izar)."
+   ],
+   "source_sha256": "c463b54abfaa2fef3cb9ee5254ae9db91de5cd2fb25595c24ec973945b6194ec"
+  },
+  "16.3": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abi Bakr, that Asma bint Umays washed Abu Bakr al-Siddiq when he died. Then she came out and asked those of the Emigrants who were present with her, saying: “I am fasting, and this is a day of severe cold. Do I have to perform a full washing?” They said: “No.”"
+   ],
+   "notes": [],
+   "source_sha256": "1265c4a06038c7778c26a1a1dd6ce87da17528d02624470ad32bb7c1dc1248a7"
+  },
+  "16.4": {
+   "text": [
+    "He related to me from Malik that he heard the people of knowledge say: “When a woman dies and there are no women with her to wash her, nor any man of her close kin to take charge of that for her, nor a husband to take charge of that for her, she is given tayammum: her face and her hands are wiped with clean earth.” Malik said: “And when a man dies and there is no one with him but women, they also give him tayammum.” Malik said: “With us the washing of the dead has nothing laid down for it, and there is no known description of it. Rather, he is washed and made pure.”"
+   ],
+   "notes": [
+    "Tayammum is purification with clean earth in place of water.",
+    "“A man of her close kin” renders the Arabic for those relatives whom she could never marry."
+   ],
+   "source_sha256": "5d7ba406aa746cc2d19ad0b4093c3fb14a58d82adac6d7462e1435c0197c61ce"
+  },
+  "16.5": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, from his father, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, was shrouded in three white Sahuli cloths, among which there was neither a shirt nor a turban."
+   ],
+   "notes": [
+    "“Sahuli” is kept from the Arabic; it is explained either as cloth from Sahul, a place in Yemen, or as clean white cotton cloth."
+   ],
+   "source_sha256": "89770049841a64c4c65f1bc0364e2e63588d77e8f87aeac5168db576807b5ce7"
+  },
+  "16.6": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he said: It has reached me that Abu Bakr al-Siddiq said to A'isha while he was ill: “In how many cloths was the Messenger of Allah, may Allah bless him and grant him peace, shrouded?” She said: “In three white Sahuli cloths.” Abu Bakr said: “Take this cloth” — a cloth he had on, which had been stained with red ochre or saffron — “and wash it, then shroud me in it together with two other cloths.” A'isha said: “What is this?” Abu Bakr said: “The living have more need of what is new than the dead. This is only for the matter that runs from the body.”"
+   ],
+   "notes": [
+    "“Sahuli” is kept from the Arabic; it is explained either as cloth from Sahul, a place in Yemen, or as clean white cotton cloth.",
+    "“The matter that runs from the body” renders one Arabic word, muhla, the fluid of a decaying corpse; it can also be vowelled to mean “for a short while”."
+   ],
+   "source_sha256": "c03c4cb4cb5bd9b2920dd17d9a3710b931678e9db90f6455aa15134a0a0a26ac"
+  },
+  "16.7": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Humayd ibn Abd al-Rahman ibn Awf, from Abdullah ibn Amr ibn al-As, that he said: “The dead man is dressed in a shirt and a waist-wrapper and wound in the third cloth. If there is only one cloth, he is shrouded in it.”"
+   ],
+   "notes": [],
+   "source_sha256": "7efbcb69294a115b41c3446ab3802942ae537260b54a09a8e65f6550ef47d399"
+  },
+  "16.8": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, that the Messenger of Allah, may Allah bless him and grant him peace, and Abu Bakr and Umar used to walk in front of the bier, and so did the caliphs, one after another, and Abdullah ibn Umar."
+   ],
+   "notes": [],
+   "source_sha256": "dcac5e9041a8089fce068b4eb1766273b20b1ce2b4f84d7ed0af8ee71bb5799f"
+  },
+  "16.9": {
+   "text": [
+    "He related to me from Malik, from Muhammad ibn al-Munkadir, from Rabi'a ibn Abdullah ibn al-Hudayr, that he told him that he saw Umar ibn al-Khattab sending the people forward in front of the bier at the funeral of Zaynab bint Jahsh."
+   ],
+   "notes": [
+    "The unvowelled Arabic can also be read “walking ahead of the people in front of the bier”."
+   ],
+   "source_sha256": "29d5e194113caa9ca80c50c27e900ea00a0f6a74a40db1778bf4eb7fb9bc88b3"
+  },
+  "16.10": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, who said: “I never saw my father at a funeral except in front of it.” He said: “Then he would come to al-Baqi and sit until they passed by him.”"
+   ],
+   "notes": [
+    "Al-Baqi is the burial ground of Medina."
+   ],
+   "source_sha256": "b16095b8ab68b57607d12b998282956e88b65f9645731c82bb449ae993eb2274"
+  },
+  "16.11": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, that he said: “Walking behind the bier is a way of missing the sunna.”"
+   ],
+   "notes": [
+    "Literally “is from the error of the sunna”, that is, a departure from it."
+   ],
+   "source_sha256": "08c8509b8a1c4e7b938bba621f6b87dbb5ce3d9482dad829e2798ab51ac915b6"
+  },
+  "16.12": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, from Asma bint Abi Bakr, that she said to her family: “Scent my clothes with incense when I die, then put the perfume of the dead on me. Do not sprinkle any of that perfume on my shroud, and do not follow me with fire.”"
+   ],
+   "notes": [
+    "“The perfume of the dead” renders the Arabic hanut, a mixture of aromatics applied to a corpse."
+   ],
+   "source_sha256": "43e29b12f40d0526574a92acd8f842b99bafe9d19e8e5e9650dd4c5a254422ea"
+  },
+  "16.13": {
+   "text": [
+    "He related to me from Malik, from Sa'id ibn Abi Sa'id al-Maqburi, from Abu Hurayra, that he forbade that he be followed with fire after his death. Yahya said: I heard Malik disapprove of that."
+   ],
+   "notes": [],
+   "source_sha256": "a70d3d1fecabea79ebe680407c44049158997da7cb32b8e6da84c7a6f82e348c"
+  },
+  "16.14": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Sa'id ibn al-Musayyab, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, announced the death of the Negus to the people on the day on which he died, went out with them to the place of prayer, drew them up in rows and said “Allah is greatest” four times."
+   ],
+   "notes": [
+    "The Negus is the king of Abyssinia."
+   ],
+   "source_sha256": "7108439b51feb041a975e28f1241434677b04463a3c9bfc27d054dcad344d9ac"
+  },
+  "16.15": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Abu Umama ibn Sahl ibn Hunayf, that he told him that a poor woman fell ill, and the Messenger of Allah, may Allah bless him and grant him peace, was told of her illness. The Messenger of Allah, may Allah bless him and grant him peace, used to visit the poor and ask after them. The Messenger of Allah, may Allah bless him and grant him peace, said: “When she dies, let me know of it.” Her bier was taken out at night, and they did not like to wake the Messenger of Allah, may Allah bless him and grant him peace. When morning came, the Messenger of Allah, may Allah bless him and grant him peace, was told what had happened with her. He said: “Did I not order you to let me know of it?” They said: “Messenger of Allah, we did not like to bring you out at night and wake you.” So the Messenger of Allah, may Allah bless him and grant him peace, went out, and he drew the people up in rows at her grave and said “Allah is greatest” four times."
+   ],
+   "notes": [],
+   "source_sha256": "3711002b776bd3dcff97224623d2ab0a51743e62fae8f36f0710798708365def"
+  },
+  "16.16": {
+   "text": [
+    "He related to me from Malik that he asked Ibn Shihab about a man who catches some of the sayings of “Allah is greatest” over the dead and misses some of them. He said: “He makes up what he has missed of that.”"
+   ],
+   "notes": [],
+   "source_sha256": "5395728cd489d8ee74895e1b4270dedc41983927a0922d7c16042dc36195e43b"
+  },
+  "16.17": {
+   "text": [
+    "Yahya related to me, from Malik, from Sa'id ibn Abi Sa'id al-Maqburi, from his father, that he asked Abu Hurayra: “How do you pray over the dead?” Abu Hurayra said: “By the life of Allah, I will tell you. I follow the bier from its people. When it is set down, I say ‘Allah is greatest’, and I praise Allah and ask for blessing on His Prophet. Then I say: ‘O Allah, he is Your servant, the son of Your servant and the son of Your handmaid. He used to bear witness that there is no god but You and that Muhammad is Your servant and Your messenger, and You know him best. O Allah, if he did good, add to his good, and if he did wrong, pass over his wrong deeds. O Allah, do not deprive us of his reward, and do not put us to trial after him.’”"
+   ],
+   "notes": [],
+   "source_sha256": "e35c1771af381cf1f0fff97a846bff5121f86d1e60ff32095fd5467ac000e1fe"
+  },
+  "16.18": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he said: I heard Sa'id ibn al-Musayyab say: I prayed behind Abu Hurayra over a boy who had never done a wrong, and I heard him say: “O Allah, protect him from the punishment of the grave.”"
+   ],
+   "notes": [],
+   "source_sha256": "af0f7edbe1dfa4c638034c768411878c1279cc688dd900b3b586d53e05e6aa0f"
+  },
+  "16.19": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar did not recite in the funeral prayer."
+   ],
+   "notes": [],
+   "source_sha256": "08d4cbc7be005147fbf0e5d8a2bced01f929aa41b51f7937227f0fde3f7bdb15"
+  },
+  "16.20": {
+   "text": [
+    "Yahya related to me, from Malik, from Muhammad ibn Abi Harmala, the freedman of Abd al-Rahman ibn Abi Sufyan ibn Huwaytib, that Zaynab bint Abi Salama died while Tariq was governor of Medina. Her bier was brought after the dawn prayer and set down at al-Baqi. He said: Tariq used to pray the dawn prayer in the last darkness of the night. Ibn Abi Harmala said: I heard Abdullah ibn Umar say to her family: “Either you pray over your dead now, or you leave her until the sun has risen high.”"
+   ],
+   "notes": [],
+   "source_sha256": "ac6aaae2e6cf1117e09774a965bace442f471a7efcfe139f04d12e0e70f60993"
+  },
+  "16.21": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar said: “The funeral prayer may be prayed after the afternoon prayer and after the dawn prayer, when those two have been prayed at their times.”"
+   ],
+   "notes": [],
+   "source_sha256": "586e0f847b09c6f1b26f56cd72af6a1cec3d5296b729392b499217e9d096cd9a"
+  },
+  "16.22": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Nadr, the freedman of Umar ibn Ubaydullah, from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that she ordered that Sa'd ibn Abi Waqqas be carried past her in the mosque when he died, so that she might supplicate for him. The people found fault with her for that. A'isha said: “How quick people are! The Messenger of Allah, may Allah bless him and grant him peace, prayed over Suhayl ibn Bayda nowhere but in the mosque.”"
+   ],
+   "notes": [
+    "“How quick people are” is literal; quick to forget or quick to find fault may be meant."
+   ],
+   "source_sha256": "74e92e38ae9a1807ad3c77b5d1877a6f7c3f0c2dc54142e5af185ae8a1994c27"
+  },
+  "16.23": {
+   "text": [
+    "He related to me from Malik, from Nafi, from Abdullah ibn Umar, that he said: “Umar ibn al-Khattab was prayed over in the mosque.”"
+   ],
+   "notes": [],
+   "source_sha256": "e0fc74e4e4101efb2cbdd7860dc1cab066990fe79bf1de91908f8a849f5216b1"
+  },
+  "16.24": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Uthman ibn Affan, Abdullah ibn Umar and Abu Hurayra used to pray over the dead in Medina, men and women, and they would put the men next to the imam and the women next to the direction of prayer."
+   ],
+   "notes": [
+    "“Men and women” refers to the dead who were prayed over together."
+   ],
+   "source_sha256": "f0be62606e0888075ea79b831dbc721f43e0315d0aa7fecac4e14c982d72d07d"
+  },
+  "16.25": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar, when he prayed over the dead, would say the greeting of peace so that those next to him could hear."
+   ],
+   "notes": [],
+   "source_sha256": "40e13cca3b6a3c728ab9229b9e86895aa966905775d04d14ca78c98b145b3309"
+  },
+  "16.26": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar used to say: “A man does not pray over the dead unless he is pure.” Yahya said: I heard Malik say: “I have not seen any of the people of knowledge disapprove of praying over a child of fornication and his mother.”"
+   ],
+   "notes": [],
+   "source_sha256": "2cbbc03df0295e554a422ecc8ed315a8862e0b83a99de492f9bbd9d2ca97bf1b"
+  },
+  "16.27": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that the Messenger of Allah, may Allah bless him and grant him peace, died on Monday and was buried on Tuesday, and the people prayed over him one by one, with no one leading them. Some people said: “He should be buried by the pulpit.” Others said: “He should be buried at al-Baqi.” Then Abu Bakr al-Siddiq came and said: I heard the Messenger of Allah, may Allah bless him and grant him peace, say: “No prophet was ever buried except in the place where he died.” So a grave was dug for him there. When it was time to wash him, they wanted to take off his shirt, and they heard a voice saying: “Do not take off the shirt.” So the shirt was not taken off, and he was washed with it on him, may Allah bless him and grant him peace."
+   ],
+   "notes": [],
+   "source_sha256": "44f332de5ee1daa48790beb626488fbf54e4e939767cf061cb461a76d9b53641"
+  },
+  "16.28": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he said: There were two men in Medina, one of whom made a niche in the side of the grave and the other of whom did not. They said: “Whichever of them comes first shall do his work.” The one who made the niche came, and he made a niche for the Messenger of Allah, may Allah bless him and grant him peace."
+   ],
+   "notes": [
+    "“A niche in the side of the grave” renders the Arabic lahd, a recess dug in the side wall at the bottom of the grave for the body."
+   ],
+   "source_sha256": "f9425f65ac7a78c1d4e5ad3e5b9eaa796b158ad85f62e6a92b1864f2f5673794"
+  },
+  "16.29": {
+   "text": [
+    "He related to me from Malik that it had reached him that Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, used to say: “I did not believe in the death of the Prophet, may Allah bless him and grant him peace, until I heard the sound of the pickaxes.”"
+   ],
+   "notes": [],
+   "source_sha256": "02d293be0dec282049028710ac5350216989465463e5f7035c89deb38912d712"
+  },
+  "16.30": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, said: “I saw three moons fall into my room,” and I told my dream to Abu Bakr al-Siddiq. She said: When the Messenger of Allah, may Allah bless him and grant him peace, died and was buried in her house, Abu Bakr said to her: “This is one of your moons, and he is the best of them.”"
+   ],
+   "notes": [
+    "The Arabic itself shifts from “my room” to “her house”."
+   ],
+   "source_sha256": "986b112772e15892d8d3996448ea942f7c3325796de9514df0939c7c966f78d3"
+  },
+  "16.31": {
+   "text": [
+    "He related to me from Malik, from more than one of those whom he trusts, that Sa'd ibn Abi Waqqas and Sa'id ibn Zayd ibn Amr ibn Nufayl died at al-Aqiq and were carried to Medina and buried there."
+   ],
+   "notes": [],
+   "source_sha256": "e85309134e40b73640486e95ee0db6eb1b63ae3043cdb73ae21d608abac83bfa"
+  },
+  "16.32": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that he said: “I do not like to be buried in al-Baqi. To be buried somewhere else is dearer to me than to be buried there. It is only one of two men: either a wrongdoer, and I do not like to be buried with him, or a righteous man, and I do not like his bones to be dug up for my sake.”"
+   ],
+   "notes": [],
+   "source_sha256": "c9dee1a70952c0fc7b276eaad1f8c5faf22efff418d0cbd6d1128e8f4f84236d"
+  },
+  "16.33": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Waqid ibn Amr ibn Sa'd ibn Mu'adh, from Nafi ibn Jubayr ibn Mut'im, from Mas'ud ibn al-Hakam, from Ali ibn Abi Talib, that the Messenger of Allah, may Allah bless him and grant him peace, used to stand up at funerals, and then afterwards he sat."
+   ],
+   "notes": [],
+   "source_sha256": "2d365ba8ea6a1850dda7878b4e7617388f729f6d53610465acac830745926cf5"
+  },
+  "16.34": {
+   "text": [
+    "He related to me from Malik that it had reached him that Ali ibn Abi Talib used to rest his head on graves and lie down on them. Malik said: “Sitting on graves was forbidden, as we see it, only when it is to relieve oneself.”"
+   ],
+   "notes": [],
+   "source_sha256": "2a6f50c012d076fe84082e53fd5630118e61ac2c147d57edf56c49dff3f015e9"
+  },
+  "16.35": {
+   "text": [
+    "He related to me from Malik, from Abu Bakr ibn Uthman ibn Sahl ibn Hunayf, that he heard Abu Umama ibn Sahl ibn Hunayf say: “We used to attend funerals, and the last of the people would not sit down until they were given leave.”"
+   ],
+   "notes": [
+    "The unvowelled verb can mean “until they were given leave” or “until they were notified”."
+   ],
+   "source_sha256": "3a42cf4abf072e4d481fc106764b4a78e4ca1099b3410da10016e52144b4216b"
+  },
+  "16.36": {
+   "text": [
+    "Yahya related to me, from Malik, from Abdullah ibn Abdullah ibn Jabir ibn Atik, from Atik ibn al-Harith, who is the grandfather of Abdullah ibn Abdullah ibn Jabir, his mother's father, that he told him that Jabir ibn Atik told him that the Messenger of Allah, may Allah bless him and grant him peace, came to visit Abdullah ibn Thabit in his illness and found that he had been overcome. He called out to him and he did not answer him. The Messenger of Allah, may Allah bless him and grant him peace, said, “We belong to Allah and to Him we return,” and said: “We have been overcome in your case, Abu al-Rabi.” The women cried out and wept, and Jabir began to quiet them. The Messenger of Allah, may Allah bless him and grant him peace, said: “Leave them. But when it falls due, let no woman weep.” They said: “Messenger of Allah, what is the falling due?” He said: “When he dies.” His daughter said: “By Allah, I had hoped that you would be a martyr, for you had finished getting your equipment ready.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Allah has made his reward fall to him according to his intention. And what do you count as martyrdom?” They said: “Being killed in the way of Allah.” The Messenger of Allah, may Allah bless him and grant him peace, said: “The martyrs are seven, apart from being killed in the way of Allah: the one who dies of the plague is a martyr, the one who drowns is a martyr, the one who dies of pleurisy is a martyr, the one who dies of a sickness of the belly is a martyr, the one who is burned is a martyr, the one who dies under a fallen building is a martyr, and the woman who dies with child is a martyr.”"
+   ],
+   "notes": [
+    "The Arabic has one verb for saying “We belong to Allah and to Him we return”; the words are supplied.",
+    "The words “in his illness” are supplied; the Arabic verb means visiting the sick.",
+    "“The woman who dies with child” renders an expression, literally “dies with a gathering”, that is also explained as a woman who dies a virgin."
+   ],
+   "source_sha256": "bb1e01a69d78f1fb0c7c014ddee94e20f2bce332f612b01dff535b4ea50a5cee"
+  },
+  "16.37": {
+   "text": [
+    "He related to me from Malik, from Abdullah ibn Abi Bakr, from his father, from Amra bint Abd al-Rahman, that she told him that she heard A'isha, the Mother of the Believers, say, when it was mentioned to her that Abdullah ibn Umar says “The dead man is punished for the weeping of the living”: “May Allah forgive Abu Abd al-Rahman. He has certainly not lied, but he has forgotten or made a mistake. The Messenger of Allah, may Allah bless him and grant him peace, only passed by a Jewish woman whose family were weeping over her, and he said: ‘You are weeping over her, and she is being punished in her grave.’”"
+   ],
+   "notes": [],
+   "source_sha256": "4cdff0080c64e1c8966886b5c984fb7087a675c8bcb291998201f47b4b32af9f"
+  },
+  "16.38": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Sa'id ibn al-Musayyab, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “No Muslim has three of his children die and is then touched by the Fire, except to fulfil the oath.”"
+   ],
+   "notes": [],
+   "source_sha256": "b44478d15acde58167f2bfdff921268d9434006f90e364d95c15e2c088d51f47"
+  },
+  "16.39": {
+   "text": [
+    "He related to me from Malik, from Muhammad ibn Abi Bakr ibn Amr ibn Hazm, from his father, from Abu al-Nadr al-Salami, that the Messenger of Allah, may Allah bless him and grant him peace, said: “No Muslim has three of his children die and looks to Allah for the reward of losing them, but they will be a shield for him from the Fire.” A woman who was with the Messenger of Allah, may Allah bless him and grant him peace, said: “Messenger of Allah, or two?” He said: “Or two.”"
+   ],
+   "notes": [],
+   "source_sha256": "aa69f2a8bfc9a5c3c994126feceef04aa19b3db2e893143a317261f131020b69"
+  },
+  "16.40": {
+   "text": [
+    "He related to me from Malik that it had reached him from Abu al-Hubab Sa'id ibn Yasar, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The believer goes on being afflicted in his children and his close kin until he meets Allah with no sin upon him.”"
+   ],
+   "notes": [],
+   "source_sha256": "d1464c2169f330040bc37c1e5576d2b9ee2350d0cf7cbb3d0051f24d81542186"
+  },
+  "16.41": {
+   "text": [
+    "Yahya related to me, from Malik, from Abd al-Rahman ibn al-Qasim ibn Muhammad ibn Abi Bakr, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Let the Muslims be consoled in their misfortunes by the misfortune of losing me.”"
+   ],
+   "notes": [
+    "Literally “the misfortune in me”; “of losing” is supplied."
+   ],
+   "source_sha256": "d504235c17fea92c74bc98fa2376ad3207e784d2478c99841ff77821f3843b3f"
+  },
+  "16.42": {
+   "text": [
+    "He related to me from Malik, from Rabi'a ibn Abi Abd al-Rahman, from Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Whoever is struck by a misfortune and says, as Allah has commanded, ‘We belong to Allah and to Him we return’ [al-Baqara: 156], ‘O Allah, reward me in my misfortune and give me something better after it’, Allah will do that for him.” Umm Salama said: When Abu Salama died, I said that. Then I said: “And who is better than Abu Salama?” Then Allah gave her after him His Messenger, may Allah bless him and grant him peace, and he married her."
+   ],
+   "notes": [
+    "The Arabic itself shifts from “I said” to “gave her”."
+   ],
+   "source_sha256": "5fb9edeeaadd0b9438507801607746cadbbea4c30adedcd96f5ab6ed64b0f32c"
+  },
+  "16.43": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, from al-Qasim ibn Muhammad, that he said: A wife of mine died, and Muhammad ibn Ka'b al-Qurazi came to me to console me for her. He said: “There was among the Children of Israel a man who was learned in the law, knowing, devout and diligent, and he had a wife whom he admired and loved. She died, and he grieved for her intensely and sorrowed over her, until he withdrew into a house, locked himself in and hid himself from people, and no one would go in to him. A woman heard about him and came to him and said: ‘I have a need of him on which I seek his ruling, and nothing will do for me in it but to speak to him face to face.’ The people went away, but she kept to his door and said: ‘I cannot do without him.’ Someone said to him: ‘There is a woman here who wants to ask your ruling, and she has said: “I want nothing but to speak to him face to face.” The people have gone, and she will not leave the door.’ He said: ‘Let her in.’ She came in to him and said: ‘I have come to you to ask your ruling on a matter.’ He said: ‘What is it?’ She said: ‘I borrowed some jewellery from a neighbour of mine, and I wore it and lent it out for a time. Then they sent to me for it. Should I hand it back to them?’ He said: ‘Yes, by Allah.’ She said: ‘It has been with me for a time.’ He said: ‘That makes it all the more right for you to return it to them, since they lent it to you for a time.’ She said: ‘Just so, may Allah have mercy on you. Do you then grieve over what Allah lent you and then took from you, when He has more right to it than you?’” Then he saw the state he had been in, and Allah benefited him by her words."
+   ],
+   "notes": [],
+   "source_sha256": "0de9c7d38c4e8d532e5cba650a1dc4f152d728db48741001eb3087953c4febbe"
+  },
+  "16.44": {
+   "text": [
+    "Yahya related to me, from Malik, from Abu al-Rijal Muhammad ibn Abd al-Rahman, from his mother Amra bint Abd al-Rahman, that he heard her say: “The Messenger of Allah, may Allah bless him and grant him peace, cursed the man who digs up and the woman who digs up,” meaning the robber of graves."
+   ],
+   "notes": [],
+   "source_sha256": "0108658bd20d694bcee806794874be4fc7c203bb91819559820429d314409f89"
+  },
+  "16.45": {
+   "text": [
+    "He related to me from Malik that it had reached him that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, used to say: “Breaking the bone of a Muslim when he is dead is like breaking it when he is alive.” She means in sin."
+   ],
+   "notes": [],
+   "source_sha256": "5c065177fffbdff6cb8f804cbe5f07bf6c062dbdb2ebad6e5e25a89840a90d7d"
+  },
+  "16.46": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, from Abbad ibn Abdullah ibn al-Zubayr, that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, told him that she heard the Messenger of Allah, may Allah bless him and grant him peace, before he died, while he was leaning against her breast and she bent her ear to him, say: “O Allah, forgive me and have mercy on me, and join me to the highest company.”",
+    "He related to me from Malik that it had reached him that A'isha said: The Messenger of Allah, may Allah bless him and grant him peace, said: “No prophet dies until he is given the choice.” She said: I heard him say: “O Allah, the highest company,” and I knew that he was going."
+   ],
+   "notes": [],
+   "source_sha256": "450ec7d0f88c64b41c7926f73d4db5b177e8e94244d8a5eeb00488ac5f2e90f2"
+  },
+  "16.47": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar said: The Messenger of Allah, may Allah bless him and grant him peace, said: “When one of you dies, his seat is shown to him in the morning and the evening. If he is one of the people of the Garden, then it is among the people of the Garden, and if he is one of the people of the Fire, then it is among the people of the Fire. He is told: ‘This is your seat until Allah raises you up for the Day of Resurrection.’”"
+   ],
+   "notes": [],
+   "source_sha256": "78f4f7073315884fde07afc48793c5f4726403959a6bc4a379b46466e729e636"
+  },
+  "16.48": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The earth eats all of the son of Adam except the tailbone. From it he was created, and on it he is put together.”"
+   ],
+   "notes": [],
+   "source_sha256": "5f5894237123d64853f6440b45f6975b482a3c6b20b5f5aab126fffc6975d5f7"
+  },
+  "16.49": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Abd al-Rahman ibn Ka'b ibn Malik al-Ansari, that he told him that his father, Ka'b ibn Malik, used to relate that the Messenger of Allah, may Allah bless him and grant him peace, said: “The soul of the believer is a bird that feeds in the trees of the Garden until Allah returns it to his body on the day He raises him.”"
+   ],
+   "notes": [
+    "The unvowelled verb can be read “feeds” or “hangs”."
+   ],
+   "source_sha256": "2a7d66f6300499ad231af1be5a9933f67a92cd1ba9949f229103978dd2616904"
+  },
+  "16.50": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: Allah, the Blessed and Exalted, said: “When My servant loves to meet Me, I love to meet him, and when he dislikes meeting Me, I dislike meeting him.”"
+   ],
+   "notes": [],
+   "source_sha256": "954998e004def791af485ba9981dd5ed1136ab956368c751fe583db344769e73"
+  },
+  "16.51": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: A man who had never done a good deed said to his family that when he died they should burn him and then scatter half of him on the land and half of him in the sea, “for by Allah, if Allah gets hold of him, He will punish him with a punishment with which He punishes no one else in all the worlds.” When the man died, they did what he had ordered them. Then Allah commanded the land and it gathered what was in it, and commanded the sea and it gathered what was in it. Then He said: “Why did you do this?” He said: “Out of fear of You, my Lord, and You know best.” He said: And He forgave him."
+   ],
+   "notes": [
+    "The man's words pass from direct to reported speech in the Arabic, and the translation follows it."
+   ],
+   "source_sha256": "1c82386bdc00a2c04a688cc3efa2ee06c0611301e7a922497e78bb79387d9aef"
+  },
+  "16.52": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “Every child is born in the natural state, and then his parents make him a Jew or make him a Christian, just as camels are born of a beast that is whole. Do you find among them any that is maimed?” They said: “Messenger of Allah, what do you say of one who dies while he is small?” He said: “Allah knows best what they would have done.”"
+   ],
+   "notes": [
+    "“The natural state” renders the Arabic fitra, the condition in which a person is created.",
+    "“Maimed” is literally an animal whose nose or ear has been cut off."
+   ],
+   "source_sha256": "f805b9e87e72a249822fbbcd6d29b7d2e89ae9222abba296d824e70883bf8058"
+  },
+  "16.53": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: “The Hour will not come until a man passes by the grave of another man and says: ‘If only I were in his place!’”"
+   ],
+   "notes": [],
+   "source_sha256": "169c63e96ca7744ad1764b31577edfb4c3650f245db733e56bf09b9ef73065a5"
+  },
+  "16.54": {
+   "text": [
+    "He related to me from Malik, from Muhammad ibn Amr ibn Halhala al-Dili, from Ma'bad ibn Ka'b ibn Malik, from Abu Qatada ibn Rib'i, that he used to relate that a bier was carried past the Messenger of Allah, may Allah bless him and grant him peace, and he said: “One who finds rest, and one from whom rest is found.” They said: “Messenger of Allah, what is the one who finds rest and the one from whom rest is found?” He said: “The believing servant finds rest from the toil and hurt of this world in the mercy of Allah. And the wicked servant is one from whom the people and the land, the trees and the beasts find rest.”",
+    "He related to me from Malik, from Abu al-Nadr, the freedman of Umar ibn Ubaydullah, that he said: The Messenger of Allah, may Allah bless him and grant him peace, said, when Uthman ibn Maz'un died and his bier was carried past: “You have gone, and you were not entangled in any of it.”"
+   ],
+   "notes": [
+    "“Any of it” is taken to refer to this world, which the sentence does not name."
+   ],
+   "source_sha256": "47183f27fdf32bf274adda111353ab5b5d17f9cd859eaeb31c6768fa9cc35f5c"
+  },
+  "16.55": {
+   "text": [
+    "Malik related to me, from Alqama ibn Abi Alqama, from his mother, that she said: I heard A'isha, the wife of the Prophet, may Allah bless him and grant him peace, say: The Messenger of Allah, may Allah bless him and grant him peace, got up one night, put on his clothes and then went out. She said: I ordered my slave girl Barira to follow him, and she followed him until he came to al-Baqi. He stood at its near edge for as long as Allah willed him to stand, and then he left. Barira got back before him and told me, and I mentioned nothing to him until morning. Then I mentioned that to him, and he said: “I was sent to the people of al-Baqi to pray for them.”"
+   ],
+   "notes": [
+    "Al-Baqi is the burial ground of Medina."
+   ],
+   "source_sha256": "9d4758af1b4ffd2d05ca75770060f1159cdc516c1e74c66527c6d765b1838564"
+  },
+  "16.56": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abu Hurayra said: “Make haste with your dead, for it is either good to which you are bringing him forward, or evil which you are putting down from your necks.”"
+   ],
+   "notes": [],
+   "source_sha256": "26c8887deacc6917e924d8dbeeccfad35ff2959cd71df61dcbb8a371b1c9b6ed"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}

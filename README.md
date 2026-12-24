@@ -118,5 +118,5 @@ python3 AnTT/replay.py --all --jobs 3 > replay.jsonl
 - The differences between the two printings are listed and not read. No comparison with the transmissions of Abu Mus'ab and al-Shaybani (both are under `sources/openiti`), or with the page scans of either printing.
 - The Beirut file names no editor in its header. The footnotes of al-A'zami's edition, where he gives his manuscript readings, are not in the OpenITI file.
 - No name index. The chain links are unreviewed spellings.
-- The English and Russian translation under `translations/` covers book 1 of 61. It is a machine translation that no scholar has reviewed, and nothing checks that it is right. See [translations/README.md](translations/README.md). The reader is at quran.town/muwatta.
+- The English and Russian translation under `translations/` covers all 61 books. It is a machine translation that no scholar has reviewed, and nothing checks that it is right. See [translations/README.md](translations/README.md). The reader is at quran.town/muwatta.
 - The files were taken from OpenITI's GitHub repository at the pinned revision. They have not been compared byte for byte with the Zenodo release archive on which the licence is stated.

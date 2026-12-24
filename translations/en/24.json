@@ -1,0 +1,83 @@
+{
+ "book": 24,
+ "language": "en",
+ "title": "The Book of Slaughtered Animals",
+ "chapters": {
+  "1": "What has come down about naming Allah over the slaughtered animal",
+  "2": "The kinds of slaughter that are permitted in a case of necessity",
+  "3": "What is disliked of the slaughtered animal in slaughtering",
+  "4": "The slaughter of what is in the belly of the slaughtered animal"
+ },
+ "reports": {
+  "24.1": {
+   "text": [
+    "Yahya related to me, from Malik, from Hisham ibn Urwa, from his father, that he said: The Messenger of Allah, may Allah bless him and grant him peace, was asked, and it was said to him: “Messenger of Allah, people from the desert bring us meat, and we do not know whether they named Allah over it or not.” The Messenger of Allah, may Allah bless him and grant him peace, said: “Name Allah over it and then eat it.” Malik said: “That was at the beginning of Islam.”"
+   ],
+   "notes": [],
+   "source_sha256": "5263aee26c6e14d307ec6888eadb876c262632f5c0bb319e79167786dfc0bcb3"
+  },
+  "24.2": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that Abdullah ibn Ayyash ibn Abi Rabi'a al-Makhzumi ordered a slave boy of his to slaughter an animal. When he was about to slaughter it, he said to him: “Name Allah.” The boy said to him: “I have named Him.” He said to him: “Name Allah, woe to you!” He said to him: “I have named Allah.” Abdullah ibn Ayyash said to him: “By Allah, I will never eat it.”"
+   ],
+   "notes": [],
+   "source_sha256": "1e0bd7f4373eb07d1d3f973869d63c987405f0adaaaef5fba4ee4af4fc92ecfa"
+  },
+  "24.3": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that a man of the Ansar, of the Banu Haritha, was pasturing a milch camel of his at Uhud when death came upon it, so he slaughtered it with a pointed stick. The Messenger of Allah, may Allah bless him and grant him peace, was asked about that and said: “There is no harm in it, so eat it.”"
+   ],
+   "notes": [
+    "“A pointed stick” renders a word for a sharpened wooden peg."
+   ],
+   "source_sha256": "2c78475e16fd7787297ec5093a9b0f29cfa2a701c292c0972475ca9eff2f7d7d"
+  },
+  "24.4": {
+   "text": [
+    "He related to me from Malik, from Nafi, from a man of the Ansar, from Mu'adh ibn Sa'd or Sa'd ibn Mu'adh, that a slave girl of Ka'b ibn Malik was pasturing some sheep of hers at Sal, and one of the sheep was stricken. She reached it and slaughtered it with a stone. The Messenger of Allah, may Allah bless him and grant him peace, was asked about that and said: “There is no harm in it, so eat it.”"
+   ],
+   "notes": [],
+   "source_sha256": "37dd3fffa23e7834862037a445f630521db72dc99a2a959c613c269510e452a8"
+  },
+  "24.5": {
+   "text": [
+    "He related to me from Malik, from Thawr ibn Zayd al-Dili, from Abdullah ibn Abbas, that he was asked about the animals slaughtered by the Christians of the Arabs. He said: “There is no harm in them,” and he recited this verse: ‘Whoever of you takes them as allies is one of them’ [al-Ma'ida: 51]."
+   ],
+   "notes": [],
+   "source_sha256": "649b78fc76726b13a32125c73e41ddd7efa2f0d0c599b3f309d9b4c8c4793cd1"
+  },
+  "24.6": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abdullah ibn Abbas used to say: “Whatever cuts through the jugular veins, eat it.”",
+    "He related to me from Malik, from Yahya ibn Sa'id, from Sa'id ibn al-Musayyab, that he used to say: “Whatever is used for slaughtering, if it cuts, there is no harm in it when you are compelled to use it.”"
+   ],
+   "notes": [
+    "In the first paragraph “it” in “eat it” is the animal slaughtered with such a tool."
+   ],
+   "source_sha256": "30e226ee906cb865f2f4155ca55edc8c5ea0ab920c7ca483c67710832fffe481"
+  },
+  "24.7": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Abu Murra, the freedman of Aqil ibn Abi Talib, that he asked Abu Hurayra about a sheep that was slaughtered and then part of it moved, and he told him to eat it.",
+    "Then he asked Zayd ibn Thabit about that, and he said: “A dead animal does move,” and he forbade him that. Malik was asked about a sheep that fell from a height and was broken, and its owner reached it and slaughtered it, and the blood flowed from it but it did not move. Malik said: “If he slaughtered it while its breath was still passing and it was blinking, let him eat it.”"
+   ],
+   "notes": [],
+   "source_sha256": "9ade4ffdb1eaab38ea8b949b777da37fdda84e5d36285de7960bede43603543d"
+  },
+  "24.8": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that he used to say: “When a she-camel is slaughtered, the slaughter of what is in her belly is included in her slaughter, if its form has been completed and its hair has grown. When it comes out of its mother's belly, it is slaughtered so that the blood comes out of its inside.”"
+   ],
+   "notes": [],
+   "source_sha256": "61f20a7f063352b8a2168e482294ad6f9d8ee9bc9bdba531828c088219d77f25"
+  },
+  "24.9": {
+   "text": [
+    "He related to me from Malik, from Yazid ibn Abdullah ibn Qusayt al-Laythi, from Sa'id ibn al-Musayyab, that he used to say: “The slaughter of what is in the belly of a slaughtered animal is included in the slaughter of its mother, if its form has been completed and its hair has grown.”"
+   ],
+   "notes": [],
+   "source_sha256": "1182caff25120984a10754170b3fef04c1ac7f46b03151296145404a19dd3b19"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}
