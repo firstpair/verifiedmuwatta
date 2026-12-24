@@ -103,6 +103,7 @@ python3 scripts/build_azami.py --check  # the same for al-A'zami's edition
 lake build                              # Lean 4.35.0 checks all 182 modules
 python3 scripts/export.py > .lake/statements.json   # every theorem is registered, axioms audited
 python3 AnTT/audit.py                   # reports decode to the witness; short statements match the translator
+python3 scripts/translations.py --check # each translated report is tied to the Arabic it was made from
 ```
 
 AnTT, on Linux with `antt` and `antt-core` from Rattle revision 3237c14 on PATH:
@@ -117,5 +118,5 @@ python3 AnTT/replay.py --all --jobs 3 > replay.jsonl
 - The differences between the two printings are listed and not read. No comparison with the transmissions of Abu Mus'ab and al-Shaybani (both are under `sources/openiti`), or with the page scans of either printing.
 - The Beirut file names no editor in its header. The footnotes of al-A'zami's edition, where he gives his manuscript readings, are not in the OpenITI file.
 - No name index. The chain links are unreviewed spellings.
-- No translation. The reader is at quran.town/muwatta.
+- The English and Russian translation under `translations/` covers book 1 of 61. It is a machine translation that no scholar has reviewed, and nothing checks that it is right. See [translations/README.md](translations/README.md). The reader is at quran.town/muwatta.
 - The files were taken from OpenITI's GitHub repository at the pinned revision. They have not been compared byte for byte with the Zenodo release archive on which the licence is stated.

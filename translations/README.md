@@ -1,0 +1,35 @@
+# Translations
+
+A new English and Russian translation of the Muwatta, made for this library from the Arabic of the Beirut printing in `index/books/`. It is a machine translation: the translator is Claude Fable 5.2, a language model. No scholar has reviewed it.
+
+It is published under the same terms as the Arabic it derives from, [CC BY-NC-SA 4.0](../LICENSE.md).
+
+## Why a new translation
+
+No published translation could be copied. Aisha Bewley's and Muhammad Rahimuddin's English translations and the Harvard translation by Mohammad Fadel and Connell Monette are in copyright, and none states terms that allow redistribution. No complete Russian translation was found. None of them was used as a source here.
+
+## Coverage
+
+Book 1 of 61, as a pilot: 30 of 1,891 reports and passages, in both languages. Run `python3 scripts/translations.py` for the current count.
+
+## Layout
+
+`<language>/NN.json` holds one book:
+
+- `title` and `chapters`: the translated headings, keyed by chapter number.
+- `reports`: for each address, `text` (one translated paragraph for each Arabic paragraph), `notes` (the translator's notes) and `source_sha256` (the SHA-256 of the Arabic paragraphs the translation was made from, joined by a newline).
+
+## Conventions
+
+- The translation follows the Arabic sentence by sentence and keeps each chain of transmitters in full.
+- The blessing on the Prophet is translated every time it occurs: "may God bless him and grant him peace", «да благословит его Аллах и приветствует».
+- The five prayers are named by their times: dawn, noon, afternoon, sunset and night.
+- Names are transliterated without diacritics. A name is a spelling, as in the Arabic. No person is identified.
+- A word that the translator supplied, or a reading that the unvowelled Arabic leaves open, is recorded in a note on that report.
+- Square brackets are used only where the Beirut file has them, such as a reference to the Quran.
+
+## What is checked
+
+`python3 scripts/translations.py --check` fails when an address, chapter or paragraph is missing or extra, when the Arabic of a report has changed since it was translated, when a translation holds text in the wrong script, or when the blessing on the Prophet occurs a different number of times in a paragraph and in its translation.
+
+These are checks of form. Nothing checks that a translation is right, and the translations are not part of what Lean or AnTT verify.

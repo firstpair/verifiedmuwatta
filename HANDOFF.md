@@ -23,5 +23,5 @@ State on 2026-12-23 (America/Los_Angeles), Capitola.
 
 - A reading of the 3,530 differences of wording between the two printings, and a statement in Lean of what the alignment says. Comparison with the other two transmissions and with the page scans.
 - Name identities for the 526 link spellings. An audit of `scripts/chains.py` report by report.
-- English. No translation with clear reuse terms was found.
+- Translation of books 2 to 61. No published English or Russian translation has reuse terms, so on 2026-12-23 the user chose a new machine translation into both, kept under `translations/` and checked by `scripts/translations.py`. Book 1 is the pilot, waiting for the user's judgment before the rest. No scholar has reviewed it.
 - A byte comparison of the witness files with the Zenodo release archive.

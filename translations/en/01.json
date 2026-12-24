@@ -1,0 +1,248 @@
+{
+ "book": 1,
+ "language": "en",
+ "title": "The Book of the Times of Prayer",
+ "chapters": {
+  "1": "The times of prayer",
+  "2": "The time of the Friday prayer",
+  "3": "One who catches a rak'a of the prayer",
+  "4": "What has come down about the declining of the sun and the darkening of the night",
+  "5": "The times, gathered together",
+  "6": "Sleeping through the prayer",
+  "7": "The prohibition of praying in the midday heat",
+  "8": "The prohibition of entering the mosque with the smell of garlic, and of covering the mouth"
+ },
+ "reports": {
+  "1.1": {
+   "text": [
+    "He said: Yahya ibn Yahya al-Laythi related to me, from Malik ibn Anas, from Ibn Shihab, that Umar ibn Abd al-Aziz delayed the prayer one day. Urwa ibn al-Zubayr came in to him and told him that al-Mughira ibn Shu'ba had delayed the prayer one day, when he was in Kufa, and Abu Mas'ud al-Ansari came in to him and said: \"What is this, Mughira? Do you not know that Gabriel came down and prayed, and the Messenger of God, may God bless him and grant him peace prayed; then he prayed, and the Messenger of God, may God bless him and grant him peace prayed; then he prayed, and the Messenger of God, may God bless him and grant him peace prayed; then he prayed, and the Messenger of God, may God bless him and grant him peace prayed; then he prayed, and the Messenger of God, may God bless him and grant him peace prayed?\" Then he said: \"This is what I was commanded.\" Umar ibn Abd al-Aziz said: \"Be sure of what you are relating, Urwa. Was it really Gabriel who set the time of the prayer for the Messenger of God, may God bless him and grant him peace?\" Urwa said: \"That is how Bashir ibn Abi Mas'ud al-Ansari used to relate it from his father.\""
+   ],
+   "notes": [
+    "The unvowelled Arabic of \"This is what I was commanded\" can also be read \"This is what you were commanded.\""
+   ],
+   "source_sha256": "b8462751fa67d7cae09adb08892597ab258e0f9a4594d41c98722c94b7785d37"
+  },
+  "1.2": {
+   "text": [
+    "Urwa said: \"And A'isha, the wife of the Prophet, may God bless him and grant him peace, related to me that the Messenger of God, may God bless him and grant him peace, used to pray the afternoon prayer while the sunlight was in her room, before it had climbed out of it.\""
+   ],
+   "notes": [
+    "\"Before it had climbed out of it\" renders two Arabic words, literally \"before it appears\" or \"before it rises\". The words \"out of it\" are supplied."
+   ],
+   "source_sha256": "1ccbee70d4bec713fcd1d4dca61d248f6868e2e053f31cedbac3de402fe1732c"
+  },
+  "1.3": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that he said: A man came to the Messenger of God, may God bless him and grant him peace, and asked him about the time of the dawn prayer. He said: The Messenger of God, may God bless him and grant him peace, gave him no answer. Then, the next day, he prayed the dawn prayer when dawn broke, and the day after that he prayed the dawn prayer after it had grown light. Then he said: \"Where is the man who asked about the time of the prayer?\" He said: \"Here I am, Messenger of God.\" He said: \"The time is between these two.\""
+   ],
+   "notes": [],
+   "source_sha256": "675f9bd334d1ff101bcefba552f62f458904b524926d91f72e17d43e8240f2ac"
+  },
+  "1.4": {
+   "text": [
+    "Yahya related to me, from Malik, from Yahya ibn Sa'id, from Amra bint Abd al-Rahman, from A'isha, the wife of the Prophet, may God bless him and grant him peace, that she said: \"The Messenger of God, may God bless him and grant him peace, would pray the dawn prayer, and the women would leave wrapped in their cloaks, unrecognised in the darkness before daybreak.\""
+   ],
+   "notes": [],
+   "source_sha256": "334a1b8335a8d6cb6a23d3c8d855e43bfd99e5f04839f526c3ed1ceba3a4f1e8"
+  },
+  "1.5": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, and from Busr ibn Sa'id, and from al-A'raj, all of them relating it to him from Abu Hurayra, that the Messenger of God, may God bless him and grant him peace, said: \"Whoever catches one rak'a of the dawn prayer before the sun rises has caught the dawn prayer, and whoever catches one rak'a of the afternoon prayer before the sun sets has caught the afternoon prayer.\""
+   ],
+   "notes": [],
+   "source_sha256": "9bd7c6dc2f07c1815afa975dbd598bfe3fa97be1d01028fc43e8e1cb8124450c"
+  },
+  "1.6": {
+   "text": [
+    "He related to me from Malik, from Nafi, the freedman of Abdullah ibn Umar, that Umar ibn al-Khattab wrote to his governors: \"The most important of your affairs in my eyes is the prayer. Whoever keeps it and is constant in it has kept his religion, and whoever neglects it will neglect everything else still more.\" Then he wrote: \"Pray the noon prayer from when the afternoon shadow is a cubit long until the shadow of each of you is as long as he is. And the afternoon prayer while the sun is high, white and clear, with time for a rider to travel two or three farsakhs before sunset. And the sunset prayer when the sun has set. And the night prayer from when the twilight has gone until a third of the night has passed. Whoever sleeps, may his eye not sleep! Whoever sleeps, may his eye not sleep! Whoever sleeps, may his eye not sleep!\" And the dawn prayer while the stars are out and thickly clustered."
+   ],
+   "notes": [
+    "A farsakh is a measure of distance, about three miles.",
+    "The closing quotation mark stands before the last sentence in the Beirut file, and the translation follows it."
+   ],
+   "source_sha256": "fb7d1f2926b9835a8e40415c394e0f1a5db3dc181b539c463cc1663332175abf"
+  },
+  "1.7": {
+   "text": [
+    "He related to me from Malik, from his paternal uncle Abu Suhayl, from his father, that Umar ibn al-Khattab wrote to Abu Musa: \"Pray the noon prayer when the sun has passed its height; the afternoon prayer while the sun is white and clear, before any yellow enters it; the sunset prayer when the sun has set; and delay the night prayer as long as you do not sleep. Pray the dawn prayer while the stars are out and thickly clustered, and recite in it two long suras from the Mufassal.\""
+   ],
+   "notes": [
+    "The Mufassal is the last part of the Quran, made up of its shorter suras."
+   ],
+   "source_sha256": "8f456dc2f762672922ee06e0cb4bd023d077aa364ec73f3f0c3db894ed295087"
+  },
+  "1.8": {
+   "text": [
+    "He related to me from Malik, from Hisham ibn Urwa, from his father, that Umar ibn al-Khattab wrote to Abu Musa al-Ash'ari: \"Pray the afternoon prayer while the sun is white and clear, with time for a rider to travel three farsakhs, and pray the night prayer at any time up to a third of the night. If you delay it, then up to the middle of the night, and do not be one of the heedless.\""
+   ],
+   "notes": [],
+   "source_sha256": "23865fd66b5026d5744361141ed327fe41109a965460b87e8e62bb76201ad12b"
+  },
+  "1.9": {
+   "text": [
+    "He related to me from Malik, from Yazid ibn Ziyad, from Abdullah ibn Rafi, the freedman of Umm Salama, the wife of the Prophet, may God bless him and grant him peace, that he asked Abu Hurayra about the time of the prayer. Abu Hurayra said: \"I will tell you. Pray the noon prayer when your shadow is as long as you are, the afternoon prayer when your shadow is twice as long as you are, the sunset prayer when the sun has set, the night prayer at any time up to a third of the night, and pray the dawn prayer in the ghabash,\" meaning the darkness before daybreak."
+   ],
+   "notes": [],
+   "source_sha256": "3a423f8e5f4388385298fb3fe65f11616ff2dfd3401baae163ae01d6c2f18b40"
+  },
+  "1.10": {
+   "text": [
+    "He related to me from Malik, from Ishaq ibn Abdullah ibn Abi Talha, from Anas ibn Malik, that he said: \"We used to pray the afternoon prayer, and then a person would go out to the Banu Amr ibn Awf and find them praying the afternoon prayer.\""
+   ],
+   "notes": [],
+   "source_sha256": "4e785023d4f1013fc3b54a5c1e63512a67962a42b3ad1f82a21653041dd0b0f7"
+  },
+  "1.11": {
+   "text": [
+    "He related to me from Malik, from Ibn Shihab, from Anas ibn Malik, that he said: \"We used to pray the afternoon prayer, and then someone would go to Quba and reach them while the sun was still high.\""
+   ],
+   "notes": [],
+   "source_sha256": "46eb249d11d4656efd0d129e42cdd4649e5e9aa661e10c3bbdecf21665a67774"
+  },
+  "1.12": {
+   "text": [
+    "He related to me from Malik, from Rabi'a ibn Abi Abd al-Rahman, from al-Qasim ibn Muhammad, that he said: \"I never found the people doing anything but praying the noon prayer in the later part of the day.\""
+   ],
+   "notes": [],
+   "source_sha256": "f76e3ffa7c5e441f13f46c4d45d874c13148b69b569a315ceea7959501b8d9ac"
+  },
+  "1.13": {
+   "text": [
+    "Yahya related to me, from Malik, from his paternal uncle Abu Suhayl ibn Malik, from his father, that he said: \"I used to see a rug belonging to Aqil ibn Abi Talib laid out on Fridays against the western wall of the mosque. When the shadow of the wall had covered the whole rug, Umar ibn al-Khattab would come out and pray the Friday prayer.\" Malik, the father of Abu Suhayl, said: \"Then we would go back after the Friday prayer and take our late-morning rest.\""
+   ],
+   "notes": [],
+   "source_sha256": "aa03255f10ede089fbb57495cf88dcefb831219383b7291f55e8fee078e2c17a"
+  },
+  "1.14": {
+   "text": [
+    "He related to me from Malik, from Amr ibn Yahya al-Mazini, from Ibn Abi Salit, that Uthman ibn Affan prayed the Friday prayer in Medina and prayed the afternoon prayer at Malal. Malik said: \"That was through praying at the start of midday and travelling fast.\""
+   ],
+   "notes": [
+    "\"Praying at the start of midday\" renders one Arabic word, tahjir, which means doing something at midday or setting out in the midday heat."
+   ],
+   "source_sha256": "c3385c836ea938a67652f413bb308559c3019e10a39a3767cdd3b451c919ded7"
+  },
+  "1.15": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Abu Salama ibn Abd al-Rahman, from Abu Hurayra, that the Messenger of God, may God bless him and grant him peace, said: \"Whoever catches one rak'a of the prayer has caught the prayer.\""
+   ],
+   "notes": [],
+   "source_sha256": "5130790d081522739ca9c0e95daf47b5ff3b6dd644510947058be94e176558b5"
+  },
+  "1.16": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar ibn al-Khattab used to say: \"If you have missed the bowing, you have missed the prostration.\""
+   ],
+   "notes": [
+    "The Arabic word here is rak'a, the same word translated \"rak'a\" in the report before. In this saying and the next two it is taken as the bowing within a rak'a."
+   ],
+   "source_sha256": "d6e721ab71de6487e3e6a3ed36bc31de1f6c60812a2f2791a1bc8d08aee09ac9"
+  },
+  "1.17": {
+   "text": [
+    "He related to me from Malik that it had reached him that Abdullah ibn Umar and Zayd ibn Thabit used to say: \"Whoever catches the bowing has caught the prostration.\""
+   ],
+   "notes": [],
+   "source_sha256": "d49d612684c4b629fa5d24bdd26e1dfe3a5a6d79a0d7ec600876982404d54dd9"
+  },
+  "1.18": {
+   "text": [
+    "Yahya related to me, from Malik, that it had reached him that Abu Hurayra used to say: \"Whoever catches the bowing has caught the prostration, and whoever misses the recitation of the Mother of the Quran has missed much good.\""
+   ],
+   "notes": [
+    "The Mother of the Quran is its first sura, the Fatiha."
+   ],
+   "source_sha256": "f05e5804eb0c181f191eb74e9093a3fec853e79d214f89db9e662547e6458000"
+  },
+  "1.19": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, that Abdullah ibn Umar used to say: \"The declining of the sun is its leaning from its height.\""
+   ],
+   "notes": [
+    "This report and the next explain two phrases of Quran 17:78, the declining (duluk) of the sun and the darkening (ghasaq) of the night."
+   ],
+   "source_sha256": "af5dfe307584919f72585b6cfd66c6148ef0616d6d149bd8fc4cea0e49745e79"
+  },
+  "1.20": {
+   "text": [
+    "From Dawud ibn al-Husayn, who said: An informant told me that Abdullah ibn Abbas used to say: \"The declining of the sun is when the afternoon shadow turns back, and the darkening of the night is the gathering of the night and its darkness.\""
+   ],
+   "notes": [],
+   "source_sha256": "f7bb4023b053ee330c023bc73a0cf6e56176c030d2808d821860354014ff4818"
+  },
+  "1.21": {
+   "text": [
+    "Yahya related to me, from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger of God, may God bless him and grant him peace, said: \"One who misses the afternoon prayer is as though he had been robbed of his family and his property.\""
+   ],
+   "notes": [],
+   "source_sha256": "58cc5b47815fb81a0fa5a976dd60311fed93dec0cd9e481960061086d48687e0"
+  },
+  "1.22": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that Umar ibn al-Khattab left the afternoon prayer and met a man who had not attended it. Umar said: \"What kept you from the afternoon prayer?\" The man gave him an excuse, and Umar said: \"You have given short measure.\" Yahya said: Malik said: \"It is said that everything has a full measure and a short measure.\""
+   ],
+   "notes": [],
+   "source_sha256": "5d2c285ff612a9b5d22078e3f36d0ee67634f756063d6d9ab4f97498321f9b73"
+  },
+  "1.23": {
+   "text": [
+    "He related to me from Malik, from Yahya ibn Sa'id, that he used to say: \"A person may pray the prayer before its time has passed, and yet what he has let pass of its time is greater, or better, than his family and his property.\" Yahya said: Malik said: \"Someone whom the time of a prayer reaches while he is travelling, and who delays the prayer through inattention or forgetfulness until he comes home to his family: if he comes home while it is still within the time, he should pray the prayer of a resident, and if he comes after the time has gone, he should pray the prayer of a traveller, because he is only making up the like of what he owed.\" Malik said: \"This is what I found the people and the men of knowledge in our city doing.\" And Malik said: \"The twilight is the redness in the west. When the redness has gone, the night prayer has become due and you have left the time of the sunset prayer.\""
+   ],
+   "notes": [],
+   "source_sha256": "41a9e06dcc671325591f39fc45e4b75361dbbe9850880b9f087a34c24d3411e3"
+  },
+  "1.24": {
+   "text": [
+    "He related to me from Malik, from Nafi, that Abdullah ibn Umar lost consciousness and his mind was gone, and he did not make up the prayer. Malik said: \"That, in our view, and God knows best, was because the time had gone. As for one who comes to within the time, he prays.\""
+   ],
+   "notes": [],
+   "source_sha256": "21e84379466fa11667a08a9f20b2c8772bc563823d0abd47cca0bd533c40fd0a"
+  },
+  "1.25": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Sa'id ibn al-Musayyab, that the Messenger of God, may God bless him and grant him peace, when he was returning from Khaybar, travelled by night until, towards the end of the night, he halted to rest and said to Bilal: \"Keep watch for the dawn for us.\" The Messenger of God, may God bless him and grant him peace, and his companions slept, and Bilal kept watch for as long as was decreed for him. Then he leaned against his riding camel, facing the dawn, and his eyes overcame him. Neither the Messenger of God, may God bless him and grant him peace, nor Bilal nor anyone in the party woke until the sun struck them. The Messenger of God, may God bless him and grant him peace, was alarmed, and Bilal said: \"Messenger of God, what took hold of your soul took hold of mine.\" The Messenger of God, may God bless him and grant him peace, said: \"Lead them on.\" So they roused their mounts and led them on a little way. Then the Messenger of God, may God bless him and grant him peace, gave Bilal the order and he called for the prayer to begin, and the Messenger of God, may God bless him and grant him peace, led them in the dawn prayer. When he had finished the prayer he said: \"Whoever forgets a prayer should pray it when he remembers it, for God, the Blessed and Exalted, says in His Book: 'Establish the prayer for My remembrance' [Ta Ha: 14].\""
+   ],
+   "notes": [
+    "The reference in square brackets stands in the Beirut file. Al-A'zami's edition does not have it in the text."
+   ],
+   "source_sha256": "5be356607a4f6bed37821e3abfb182757229c292bd445185cba7fa23cf8d9838"
+  },
+  "1.26": {
+   "text": [
+    "He related to me from Malik, from Zayd ibn Aslam, that he said: The Messenger of God, may God bless him and grant him peace, halted to rest one night on the road to Mecca and charged Bilal with waking them for the prayer. Bilal slept and they slept, until they woke when the sun had already risen over them. The people woke in alarm. The Messenger of God, may God bless him and grant him peace, ordered them to ride until they were out of that valley, and said: \"This is a valley with a devil in it.\" So they rode until they were out of that valley. Then the Messenger of God, may God bless him and grant him peace, ordered them to dismount and perform their ablution, and ordered Bilal to give the call to prayer, or the call for it to begin. The Messenger of God, may God bless him and grant him peace, led the people in prayer. Then he turned to them, having seen their alarm, and said: \"People, God took our souls, and had He willed He would have returned them to us at some other time than this. So if one of you sleeps through a prayer or forgets it, and then hurries to it in alarm, let him pray it as he would have prayed it in its time.\" Then the Messenger of God, may God bless him and grant him peace, turned to Abu Bakr and said: \"The devil came to Bilal while he was standing in prayer and made him lie down, and kept on soothing him, as a child is soothed, until he slept.\" Then the Messenger of God, may God bless him and grant him peace, called Bilal, and Bilal told the Messenger of God, may God bless him and grant him peace, the same as the Messenger of God, may God bless him and grant him peace, had told Abu Bakr. Abu Bakr said: \"I bear witness that you are the Messenger of God.\""
+   ],
+   "notes": [],
+   "source_sha256": "33b8a19e33971762dc69b4eae034ef32c90f10affec2516ee6eeb88315dcae7f"
+  },
+  "1.27": {
+   "text": [
+    "Yahya related to me, from Malik, from Zayd ibn Aslam, from Ata ibn Yasar, that the Messenger of God, may God bless him and grant him peace, said: \"The fierceness of the heat is from the blast of Hell, so when the heat is fierce, wait for the cool before you pray.\" And he said: \"The Fire complained to its Lord and said: 'Lord, part of me has consumed part of me.' So He allowed it two breaths each year: a breath in winter and a breath in summer.\""
+   ],
+   "notes": [],
+   "source_sha256": "5e7b0ba05cf2454f64113465a6e66a9575c5ba2c24a58a899c5486b7121c9e83"
+  },
+  "1.28": {
+   "text": [
+    "Malik related to us, from Abdullah ibn Yazid, the freedman of al-Aswad ibn Sufyan, from Abu Salama ibn Abd al-Rahman, and from Muhammad ibn Abd al-Rahman ibn Thawban, from Abu Hurayra, that the Messenger of God, may God bless him and grant him peace, said: \"When the heat is fierce, wait for the cool before you pray, for the fierceness of the heat is from the blast of Hell.\" And he mentioned that the Fire complained to its Lord, and He allowed it two breaths each year: a breath in winter and a breath in summer."
+   ],
+   "notes": [],
+   "source_sha256": "d62ec6f694f61e596e022a81bcd0387b11ee291afd7263331fa12cf181dbfe32"
+  },
+  "1.29": {
+   "text": [
+    "He related to me from Malik, from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of God, may God bless him and grant him peace, said: \"When the heat is fierce, wait for the cool before you pray, for the fierceness of the heat is from the blast of Hell.\""
+   ],
+   "notes": [],
+   "source_sha256": "64fe99b0998ff5ed9b21dc8c47b85bcaeba4c2073b75f982298f0a6b2cda61ff"
+  },
+  "1.30": {
+   "text": [
+    "Yahya related to me, from Malik, from Ibn Shihab, from Sa'id ibn al-Musayyab, that the Messenger of God, may God bless him and grant him peace, said: \"Whoever eats from this plant should not come near our mosques, troubling us with the smell of garlic.\"",
+    "He related to me from Malik, from Abd al-Rahman ibn al-Mujabbar, that he used to see Salim ibn Abdullah, when he saw a person covering his mouth while praying, pull the cloth from his mouth with a hard tug until he had taken it off his mouth."
+   ],
+   "notes": [],
+   "source_sha256": "10b6d6aed1dcddade556f96c820d8a56c5600af942d7734bbbfc4652efb0a0e0"
+  }
+ },
+ "version": "muwatta-translations-v1"
+}
