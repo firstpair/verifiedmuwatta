@@ -28,7 +28,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "translations"
 VERSION = "muwatta-translations-v1"
-BLESSING = {"en": "may God bless him and grant him peace", "ru": "да благословит его Аллах и приветствует"}
+BLESSING = {"en": "may Allah bless him and grant him peace", "ru": "да благословит его Аллах и приветствует"}
 ARABIC = re.compile("[\u0600-\u06ff]")
 LETTERS = {"en": re.compile("[\u0400-\u04ff]"), "ru": re.compile("[A-Za-z]")}
 EDGE = re.compile("^[^\u0621-\u063a\u0641-\u064a\u0671-\u06d3]+|[^\u0621-\u063a\u0641-\u064a\u0671-\u06d3]+$")

@@ -22,8 +22,9 @@ Book 1 of 61, as a pilot: 30 of 1,891 reports and passages, in both languages. R
 ## Conventions
 
 - The translation follows the Arabic sentence by sentence and keeps each chain of transmitters in full.
-- The blessing on the Prophet is translated every time it occurs: "may God bless him and grant him peace", «да благословит его Аллах и приветствует».
+- The blessing on the Prophet is translated every time it occurs: "may Allah bless him and grant him peace", «да благословит его Аллах и приветствует».
 - The five prayers are named by their times: dawn, noon, afternoon, sunset and night.
+- The divine name is kept as "Allah" in English and «Аллах» in Russian, as in the Quran translations of the reader this library serves.
 - Names are transliterated without diacritics. A name is a spelling, as in the Arabic. No person is identified.
 - A word that the translator supplied, or a reading that the unvowelled Arabic leaves open, is recorded in a note on that report.
 - Square brackets are used only where the Beirut file has them, such as a reference to the Quran.
